@@ -16,7 +16,7 @@ Here are the instructions for getting started using our scripts. We hope to auto
   * Yourname-otherthing.yaml are settings that will be imported if you provide an extra argument to a script. e.g. ;crossing-training otherthing
 1. We have some existing characters' config files in the same location as base.yaml. Make sure to rename the file to match your character if you'd like to use one:
   * Barbarian: Sheltim-setup.yaml
-  * Bard: Thurmond-setup.yaml
+  * Bard: Thurmond-setup.yaml, Medellia-setup.yaml
   * Cleric: Menacra-setup.yaml
   * Empath: Selanas-setup.yaml
   * Moon Mage: Mooselurk-setup.yaml
