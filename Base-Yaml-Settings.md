@@ -1,94 +1,85 @@
-* [Aim Fillers](#aim_fillers)
-* [Lootables](#lootables)
-* [Trash Nouns](#trash_nouns)
+## Combat
+aim_fillers
+stances
+skinning
+charged_maneuvers
+dance_threshold
+dance_skill
+dance_actions
+manipulate_threshold
+training_abilities
+fatigue_regen_threshold
+fatigue_regen_action
+summoned_weapons
+summoned_weapons_element
 
-### aim_fillers
+## Hunting
+escort_zones
+hunting_zones
 
-### lootables
+## Repairing
+repair_withdrawal_amount
 
-### trash_nouns
+## Safe room
+safe_room_id
+safe_room_take
+safe_room_give
+safe_room_tip_threshold
+safe_room_tip_amount
+safe_room_empath
 
-### stances
+## Spellcasting
+cambrinth
+cambrinth_cap
+held_cambrinth
+stored_cambrinth
+prep_messages
+cast_messages
+prep_scaling_factor
+khri_preps
 
-### skinning
+## Looting
+lootables
+trash_nouns
 
-### cambrinth
+## Non-combat
+exp_timers
+listen
+safe_room
+hide_to_steal
+hand_armor
+exit_on_skills_capped
+crossing_training_sorcery
+crossing_training_sorcery_room
+crossing_training_requires_movement
+braid_item
+forage_item
 
-### cambrinth_cap
+## Crafting
+crafting_container
+forge_hammer
+forging_tools
+knitting_tools
+shaping_tools
+work_order_disciplines
+train_workorders
 
-### held_cambrinth
+## Mining
+mining_buddy_rooms
+mining_buddy_mine_every_room
+mining_buddy_vein_list
+mine_implement
+mine_use_packet
 
-### stored_cambrinth
+## Lockpicking
+stop_pick_on_mindlock
+use_lockpick_ring
+lockpick_type
+harvest_traps
+picking_box_source
+picking_box_storage
 
-### cast_messages
-
-### prep_messages
-
-### khri_preps
-
-### charged_maneuvers
-
-### dance_threshold
-
-### dance_skill
-
-### dance_actions
-
-### training_abilities
-
-### fatigue_regen_threshold
-
-### fatigue_regen_action
-
-### exp_timers
-
-### prep_scaling_factor
-
-### listen
-
-### crafting_container
-
-### forge_hammer
-
-### safe_room
-
-### hide_to_steal
- MOVE TO CHARACTER YAML
-
-### hand_armor
-  MOVE TO CHARACTER YAML
-
-
-### exit_on_skills_capped
-
-### crossing_training_sorcery
-
-### stop_pick_on_mindlock
-### use_lockpick_ring
-### lockpick_type
-### harvest_traps
-### picking_box_source
-### picking_box_storage
-
-### escort_zones
-
-### hunting_zones
-
-### repair_withdrawal_amount
-
-### safe_room_id
-### safe_room_take
-### safe_room_give
-### safe_room_tip_threshold
-### safe_room_tip_amount
-### safe_room_empath
-
-### mining_buddy_rooms
-### mining_buddy_mine_every_room
-### mining_buddy_vein_list
-### mine_implement
-### mine_use_packet
-
-### forging_tools
-### knitting_tools
-### shaping_tools
+## Sell loot
+sell_loot_pouch
+sell_loot_bundle
+sell_loot_money_on_hand
