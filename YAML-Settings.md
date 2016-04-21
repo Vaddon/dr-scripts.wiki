@@ -1,18 +1,23 @@
 ## Introduction to YAML files
 
+What is the YAML format? Note importance of spacing.
+
+## Loading YAML files
+
 YAML files are loaded in a predefined order. `base.yaml` is loaded first, then `YourCharacterName-setup.yaml`. If any arguments are given to a script (for example, `;combat-trainer BacktrainWeapons`), then `YourCharacterName-BacktrainWeapons.yaml` will be loaded last.
 
 If the same setting occurs in multiple YAML files, then the last version of that setting is used. For example, you could define `dance_threshold` to be 1 in `YourCharacterName-setup.yaml` and then redefine it to be 0 in `YourCharacterName-BacktrainWeapons.yaml`.
 
 `base.yaml` provides defaults for many (but not all) of the settings. You should never modify `base.yaml` directly; instead override settings in `YourCharacterName-setup.yaml` or `YourCharacterName-SomethingElse.yaml`. If you think something should be changed in `base.yaml`, please contact us in-game or [open a pull request](https://github.com/rpherbig/dr-scripts/pulls). We welcome all feedback and suggestions.
 
-## Combat settings (style 1)
-* aim_fillers, stances, skinning (skin, arrange_all, arrange_count, tie_bundle), charged_maneuvers, dance_threshold, dance_skill, dance_actions, manipulate_threshold, training_abilities, fatigue_regen_threshold, fatigue_regen_action, summoned_weapons, summoned_weapons_element, buff_spells, offensive_spells
-* See [[Combat settings|YAML Settings for Combat]] for details
-
-## Combat settings (style 2)
-* `aim_fillers`: Actions to take to fill time while aiming. `combattrainer` will interrupt the action list as soon as the best possible shot message is seen.
+## Combat settings
+* `aim_fillers`: Actions to take to fill time while aiming. `combat-trainer` will interrupt the action list as soon as the best possible shot message is seen.
 * `stances`: Custom stances to use for certain weapon skills. This will prevent trying to parry with ranged weapons.
+* `skinning`: If you do not have a bundle, `combat-trainer` will attempt to use a bundling rope. If that fails, skins will be dropped to the ground. This setting has several sub-settings:
+ * `skin`: Whether or not to skin dead mobs
+ * `arrange_all`: Whether or not to use the arrange all command
+ * `arrange_count`: The number of times to arrange before skinning (should be 0 to 5)
+ * `tie_bundle`: Whether or not to use a tied (i.e. tight) bundle
 * `charged_maneuvers`
 * `dance_threshold`: Number of enemies in the room before trying to kill one.
 * `dance_skill`: Weapon skill to use while dancing
@@ -26,13 +31,8 @@ If the same setting occurs in multiple YAML files, then the last version of that
  * The default element is stone/earth/earthen
  * Other possible elements are electric, fire/fiery, ice/icy
  * See https://elanthipedia.play.net/mediawiki/index.php/Elemental_weapon#Syntax for more information
-* `buff_spells`
-* `offensive_spells`
-* `skinning`: If you do not have a bundle, `combat-trainer` will attempt to use a bundling rope. If that fails, skins will be dropped to the ground. This setting has several sub-settings:
- * `skin`: Whether or not to skin dead mobs
- * `arrange_all`: Whether or not to use the arrange all command
- * `arrange_count`: The number of times to arrange before skinning (should be 0 to 5)
- * `tie_bundle`: Whether or not to use a tied (i.e. tight) bundle
+* `buff_spells`: Buff spells to use while hunting. See [[buff_spells]] for details.
+* `offensive_spells`: Offensive spells to use while hunting. See [[offensive_spells]] for details.
 
 ## Hunting settings
 * `escort_zones`
@@ -90,7 +90,7 @@ If the same setting occurs in multiple YAML files, then the last version of that
 * `mining_buddy_rooms`: The list of rooms in which to attempt to mine
 * `mining_buddy_mine_every_room`: Whether or not to mine every room possible (i.e. true means to ignore `mining_buddy_vein_list`, false means to use that list)
 * `mining_buddy_vein_list`: Veins which indicate you should mine that room
-* `mine_implement`: The implement to use when mining (typically a shovel or axe)
+* `mine_implement`: The implement to use when mining (typically a shovel or an axe)
 * `mine_use_packet`: Whether or not to use a deed packet to store gathered material (i.e. false means to stow)
 
 ## Lockpicking settings
