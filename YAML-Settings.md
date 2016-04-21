@@ -1,6 +1,23 @@
-## Introduction to YAML files
+## What is YAML?
 
-What is the YAML format? Note importance of spacing.
+YAML is a human friendly format that we use to store settings. It's got a website and everything (http://yaml.org/), but there are only a few things you actually need to know:
+
+Indentation matters. Use two spaces for each level of indentation.
+
+If you see a line like `train_with_spells: true`, that means that the `train_with_spells` setting is being assigned a value of `true`. This may also be referred to as a hash in which `train_with_spells` is mapped to `true`. Values can be true/false, numbers, text, hashes, or arrays (see below).
+
+An array (or list) is a series of values. For example, this creates an array (named `lootables`) of item nouns:
+
+    lootables:
+    - bolt
+    - arrow
+    - coin
+    - map
+    - scroll
+
+A comment is any line that starts with a `#`. They are ignored when our scripts read your settings file. Comments are entirely for your own benefit (e.g. to leave yourself a note).
+
+Don't worry, it'll make more sense if you go look at a YAML file. Try taking a look at [some of these](https://github.com/rpherbig/dr-scripts/tree/master/profiles).
 
 ## Loading YAML files
 
