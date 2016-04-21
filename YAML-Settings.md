@@ -60,7 +60,7 @@ If the same setting occurs in multiple YAML files, then the last version of that
 * `hand_armor`: Noun of any armor that needs to be removed when braiding
 * `exit_on_skills_capped`: Whether or not `crossing-training` should exit the game when all skills are locked
 * `crossing_training_sorcery`: Action to use when training sorcery
-* `crossing_training_sorcery_room`: The room to use when training sorcery. MAKE SURE THIS ROOM IS LAWLESS`: type `justice`.
+* `crossing_training_sorcery_room`: The room to use when training sorcery. MAKE SURE THIS ROOM IS LAWLESS: type `justice`.
 * `crossing_training_requires_movement`: Skills which require movement as part of their training. This is used to avoid spamming the safe room with repeated entry/exit messages.
 * `braid_item`
 * `forage_item`
