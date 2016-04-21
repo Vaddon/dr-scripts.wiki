@@ -1,5 +1,7 @@
 Offensive spells to use while hunting.
 
+Cambrinth is not used for these spells.
+
 Supported options:
 * `skill`: The skill this spell trains; `combat-trainer` prioritizes skills with lower field exp
 * `name`: The spell name
@@ -28,3 +30,13 @@ This would prep Devolve (DE) with 14 mana harnessed. The spell would only be cas
       mana: 14
       expire: which evaporate quickly into the air
       harmless: true
+
+## Cyclic offensive spell
+This would prep Damaris' Lullaby (DALU) with 6 mana harnessed. The spell would not be recast since it is a cyclic:
+
+    - skill: Debilitation
+      name: Damaris' Lullaby
+      abbrev: DALU
+      mana: 6
+      cyclic: true
+      expire: this is a cyclic
