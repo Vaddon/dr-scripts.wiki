@@ -6,18 +6,18 @@ If the same setting occurs in multiple YAML files, then the last version of that
 
 `base.yaml` provides defaults for many (but not all) of the settings. You should never modify `base.yaml` directly; instead override settings in `YourCharacterName-setup.yaml` or `YourCharacterName-SomethingElse.yaml`. If you think something should be changed in `base.yaml`, please contact us in-game or [open a pull request](https://github.com/rpherbig/dr-scripts/pulls). We welcome all feedback and suggestions.
 
-## Combat
+## Combat settings
 * aim_fillers, stances, skinning (skin, arrange_all, arrange_count, tie_bundle), charged_maneuvers, dance_threshold, dance_skill, dance_actions, manipulate_threshold, training_abilities, fatigue_regen_threshold, fatigue_regen_action, summoned_weapons, summoned_weapons_element, buff_spells, offensive_spells
 * See [[Combat settings|YAML Settings for Combat]] for details
 
-## Hunting
+## Hunting settings
 * `escort_zones`
 * `hunting_zones`
 
-## Repairing
+## Repairing settings
 * `repair_withdrawal_amount`
 
-## Safe room
+## Safe room settings
 * `safe_room_id`: The room ID of your safe room
 * `safe_room_take`: Items to take from the safe room
 * `safe_room_give`: Items to drop in the safe room
@@ -25,7 +25,7 @@ If the same setting occurs in multiple YAML files, then the last version of that
 * `safe_room_tip_amount`: The amount to tip the empath on duty if you are above the threshold
 * `safe_room_empath`: The name of the empath on duty in the safe room. Leave blank to use the NPC empath (Dokt).
 
-## Spellcasting
+## Spellcasting settings
 * `cambrinth`: The noun for the cambrinth you use
 * `cambrinth_cap`: The maximum amount of mana your cambrinth can hold
 * `held_cambrinth`: Whether or not you need to hold your cambrinth to charge it
@@ -35,11 +35,11 @@ If the same setting occurs in multiple YAML files, then the last version of that
 * `prep_scaling_factor`: This scaling factor is multiplied by your discerned max mana for a spell. The mana to be removed is rounded up, so anything < 1.0 will always result in at least one mana removed.
 * `khri_preps`: If you use Khri for training, make sure their prep messages are recorded here
 
-## Looting
+## Looting settings
 * `lootables`: Nouns to pick up off the ground
 * `trash_nouns`: Nouns that can be thrown away without warning
 
-## Non-combat
+## Non-combat settings
 * `exp_timers`: Cooldown timers between attempts to train a given skill
 * `listen`: Whether or not you should attempt to listen to classes while training
 * `safe_room`
@@ -53,7 +53,7 @@ If the same setting occurs in multiple YAML files, then the last version of that
 * `forage_item`
 * `training_spells`
 
-## Crafting
+## Crafting settings
 * `crafting_container`
 * `forge_hammer`
 * `forging_tools`: Tools used for Blacksmithing (Forging) work orders
@@ -62,14 +62,14 @@ If the same setting occurs in multiple YAML files, then the last version of that
 * `work_order_disciplines`: Disciplines to train via workorders when training Trading
 * `train_workorders`: Disciplines to train via workorders when training that skill
 
-## Mining
+## Mining settings
 * `mining_buddy_rooms`: The list of rooms in which to attempt to mine
 * `mining_buddy_mine_every_room`: Whether or not to mine every room possible (i.e. true means to ignore `mining_buddy_vein_list`, false means to use that list)
 * `mining_buddy_vein_list`: Veins which indicate you should mine that room
 * `mine_implement`: The implement to use when mining (typically a shovel or axe)
 * `mine_use_packet`: Whether or not to use a deed packet to store gathered material (i.e. false means to stow)
 
-## Lockpicking
+## Lockpicking settings
 * `stop_pick_on_mindlock`
 * `use_lockpick_ring`
 * `lockpick_type`
@@ -77,7 +77,7 @@ If the same setting occurs in multiple YAML files, then the last version of that
 * `picking_box_source`
 * `picking_box_storage`
 
-## Sell loot
+## Sell loot settings
 * `sell_loot_pouch`: Whether or not to attempt to sell your gem pouch
 * `sell_loot_bundle`: Whether or not to attempt to sell your bundle
 * `sell_loot_money_on_hand`: How much money to keep on hand after selling loot
