@@ -4,9 +4,9 @@ YAML is a human friendly format that we use to store settings. It's got a websit
 
 Indentation matters. Use two spaces for each level of indentation.
 
-If you see a line like `train_with_spells: true`, that means that the `train_with_spells` setting is being assigned a value of `true`. This may also be referred to as a hash in which `train_with_spells` is mapped to `true`. Values can be true/false, numbers, text, hashes, or arrays (see below).
+If you see a line like `train_with_spells: true`, that means that the `train_with_spells` setting is being assigned a value of `true`. This may also be referred to as a hash in which `train_with_spells` is mapped to `true`. Values can be true/false, numbers, text, hashes, or lists (see below).
 
-An array (or list) is a series of values. For example, this creates an array (named `lootables`) of item nouns:
+A list (or array) is a series of values. For example, this creates a list (named `lootables`) of item nouns:
 
     lootables:
     - bolt
