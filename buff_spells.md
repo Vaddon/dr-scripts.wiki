@@ -10,7 +10,7 @@ Supported options:
 * `cast`: The cast message to use when a spell is fully prepared
 
 ## Basic example
-This would prep Instinct (INST) with 10 mana harnessed, charge your cambrinth with 5 mana, charge it a second time with 5 mana. The buff would only be recast when the spell has 1 minute left:
+This would prep Instinct (INST) with 10 mana harnessed, charge your cambrinth with 5 mana, and then charge your cambrinth a second time with 5 mana. The buff would only be recast when the spell has 1 minute left:
 
     Instinct:
       abbrev: INST
@@ -21,8 +21,8 @@ This would prep Instinct (INST) with 10 mana harnessed, charge your cambrinth wi
       - 5
 
 
-## Recast on expiration message
-This would prep Ethereal Fissure (ETF) with 20 mana harnessed, charge your cambrinth with 10 mana, charge it a second time with 5 mana. The buff would only recast when `fissure collapses in on itself, winking out of existence` is seen:
+## Recast when an expiration message is seen
+This would prep Ethereal Fissure (ETF) with 20 mana harnessed, charge your cambrinth with 10 mana, and then charge your cambrinth a second time with 5 mana. The buff would only recast when `fissure collapses in on itself, winking out of existence` is seen:
 
     Ethereal Fissure:
       abbrev: ETF
