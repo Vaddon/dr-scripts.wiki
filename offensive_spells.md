@@ -15,7 +15,7 @@ Supported options:
 * `cyclic`: Whether or not the spell is a cyclic
 
 ## Basic example
-This would prep Fists of Faenella (FF) with 12 mana harnessed. The spell would be cast repeatedly until your Targeted Magic skill is locked:
+This would prep Fists of Faenella (FF) with 12 mana harnessed. The spell would be cast repeatedly unless your Targeted Magic skill is locked or you are dancing.
 
     - skill: Targeted Magic
       name: Fists of Faenella
@@ -23,7 +23,7 @@ This would prep Fists of Faenella (FF) with 12 mana harnessed. The spell would b
       mana: 12
 
 ## Recast when an expiration message is seen
-This would prep Devolve (DE) with 14 mana harnessed. The spell would only be cast again when `which evaporate quickly into the air` is seen:
+This would prep Devolve (DE) with 14 mana harnessed. The spell would only be cast again when `which evaporate quickly into the air` is seen. Since this spell is marked as `harmless`, it can be cast while dancing.
 
     - skill: Debilitation
       name: Devolve
@@ -33,7 +33,7 @@ This would prep Devolve (DE) with 14 mana harnessed. The spell would only be cas
       harmless: true
 
 ## Cyclic offensive spell
-This would prep Damaris' Lullaby (DALU) with 6 mana harnessed. The spell would not be recast since it is a cyclic:
+This would prep Damaris' Lullaby (DALU) with 6 mana harnessed. The spell would not be recast since it is a cyclic.
 
     - skill: Debilitation
       name: Damaris' Lullaby
