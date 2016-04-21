@@ -1,20 +1,24 @@
-YAML files are loaded in a certain order. `base.yaml` is loaded first, then `YourCharacterName-setup.yaml`. If any arguments are given to a script (for example, `;combat-trainer BacktrainWeapons`), then `YourCharacterName-Argument.yaml` will be loaded last.
+YAML files are loaded in a predefined order. `base.yaml` is loaded first, then `YourCharacterName-setup.yaml`. If any arguments are given to a script (for example, `;combat-trainer BacktrainWeapons`), then `YourCharacterName-Argument.yaml` will be loaded last.
 
 If the same setting occurs in multiple YAML files, then the last version of that setting is used. For example, you could define `dance_threshold` to be 1 in `YourCharacterName-setup.yaml` and then redefine it to be 0 in `YourCharacterName-BacktrainWeapons.yaml`.
 
 ## Combat
-* aim_fillers
-* stances
-* skinning
+* aim_fillers: Actions to take to fill time while aiming. `combat-trainer` will interrupt the action list as soon as the best possible shot message is seen.
+* stances: Custom stances to use for certain weapon skills. This will prevent trying to parry with ranged weapons.
+* skinning: If you do not have a bundle, `combat-trainer` will attempt to use a bundling rope. If that fails, skins will be dropped to the ground.
+** skin: Whether or not to skin dead mobs
+** arrange_all: Whether or not to use the arrange all command
+** arrange_count: The number of times to arrange before skinning (should be 0 to 5)
+** tie_bundle: Whether or not to use a tied (i.e. tight) bundle
 * charged_maneuvers
-* dance_threshold
-* dance_skill
-* dance_actions
-* manipulate_threshold
+* dance_threshold: Number of enemies in the room before trying to kill one.
+* dance_skill: Weapon skill to use while dancing
+* dance_actions: Actions to use while dancing
+* manipulate_threshold: Number of enemies in the room before manipulating. Leave blank to not manipulate (e.g. if you are not an empath).
 * training_abilities
 * fatigue_regen_threshold
 * fatigue_regen_action
-* summoned_weapons
+* summoned_weapons: Weapon skills to train with summoned weapons (elemental or moonblade)
 * summoned_weapons_element
 
 ## Hunting
@@ -25,48 +29,48 @@ If the same setting occurs in multiple YAML files, then the last version of that
 * repair_withdrawal_amount
 
 ## Safe room
-* safe_room_id
-* safe_room_take
-* safe_room_give
-* safe_room_tip_threshold
-* safe_room_tip_amount
-* safe_room_empath
+* safe_room_id: The room ID of your safe room
+* safe_room_take: Items to take from the safe room
+* safe_room_give: Items to drop in the safe room
+* safe_room_tip_threshold: The amount of copper you must have before you will tip the empath on duty
+* safe_room_tip_amount: The amount to tip the empath on duty if you are above the threshold
+* safe_room_empath: The name of the empath on duty in the safe room. Leave blank to use the NPC empath (Dokt).
 
 ## Spellcasting
-* cambrinth
-* cambrinth_cap
-* held_cambrinth
-* stored_cambrinth
-* prep_messages
-* cast_messages
-* prep_scaling_factor
-* khri_preps
+* cambrinth: The noun for the cambrinth you use
+* cambrinth_cap: The maximum amount of mana your cambrinth can hold
+* held_cambrinth: Whether or not you need to hold your cambrinth to charge it
+* stored_cambrinth: Whether or not your cambrinth item is stored (false indicates worn)
+* prep_messages: If you cast spells for training, make sure their prep messages are recorded here
+* cast_messages: If you cast spells for training, make sure their cast messages are recorded here
+* prep_scaling_factor: This scaling factor is multiplied by your discerned max mana for a spell. The mana to be removed is rounded up, so anything < 1.0 will always result in at least one mana removed.
+* khri_preps: If you use Khri for training, make sure their prep messages are recorded here
 
 ## Looting
-* lootables
-* trash_nouns
+* lootables: Nouns to pick up off the ground
+* trash_nouns: Nouns that can be thrown away without warning
 
 ## Non-combat
-* exp_timers
-* listen
+* exp_timers: Cooldown timers between attempts to train a given skill
+* listen: Whether or not you should attempt to listen to classes while training
 * safe_room
 * hide_to_steal
-* hand_armor
-* exit_on_skills_capped
-* crossing_training_sorcery
-* crossing_training_sorcery_room
-* crossing_training_requires_movement
+* hand_armor: Noun of any armor that needs to be removed when braiding
+* exit_on_skills_capped: Whether or not `crossing-training` should exit the game when all skills are locked
+* crossing_training_sorcery: Action to use when training sorcery
+* crossing_training_sorcery_room: The room to use when training sorcery. MAKE SURE THIS ROOM IS LAWLESS: type `justice`.
+* crossing_training_requires_movement: Skills which require movement as part of their training. This is used to avoid spamming the safe room with repeated entry/exit messages.
 * braid_item
 * forage_item
 
 ## Crafting
 * crafting_container
 * forge_hammer
-* forging_tools
-* knitting_tools
-* shaping_tools
-* work_order_disciplines
-* train_workorders
+* forging_tools: Tools used for Blacksmithing (Forging) work orders
+* knitting_tools: Tools used for Tailoring (Outfitting) work orders
+* shaping_tools: Tools used for Shaping (Engineering) work orders
+* work_order_disciplines: Disciplines to train via workorders when training Trading
+* train_workorders: Disciplines to train via workorders when training that skill
 
 ## Mining
 * mining_buddy_rooms
