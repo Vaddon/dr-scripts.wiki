@@ -1,3 +1,5 @@
+## Introduction to YAML files
+
 YAML files are loaded in a predefined order. `base.yaml` is loaded first, then `YourCharacterName-setup.yaml`. If any arguments are given to a script (for example, `;combat-trainer BacktrainWeapons`), then `YourCharacterName-BacktrainWeapons.yaml` will be loaded last.
 
 If the same setting occurs in multiple YAML files, then the last version of that setting is used. For example, you could define `dance_threshold` to be 1 in `YourCharacterName-setup.yaml` and then redefine it to be 0 in `YourCharacterName-BacktrainWeapons.yaml`.
@@ -5,25 +7,7 @@ If the same setting occurs in multiple YAML files, then the last version of that
 `base.yaml` provides defaults for many (but not all) of the settings. You should never modify `base.yaml` directly; instead override settings in `YourCharacterName-setup.yaml` or `YourCharacterName-SomethingElse.yaml`. If you think something should be changed in `base.yaml`, please contact us in-game or [open a pull request](https://github.com/rpherbig/dr-scripts/pulls). We welcome all feedback and suggestions.
 
 ## Combat
-* `aim_fillers`: Actions to take to fill time while aiming. `combat-trainer` will interrupt the action list as soon as the best possible shot message is seen.
-* `stances`: Custom stances to use for certain weapon skills. This will prevent trying to parry with ranged weapons.
-* `skinning`: If you do not have a bundle, `combat-trainer` will attempt to use a bundling rope. If that fails, skins will be dropped to the ground.
-** `skin`: Whether or not to skin dead mobs
-** `arrange_all`: Whether or not to use the arrange all command
-** `arrange_count`: The number of times to arrange before skinning (should be 0 to 5)
-** `tie_bundle`: Whether or not to use a tied (i.e. tight) bundle
-* `charged_maneuvers`
-* `dance_threshold`: Number of enemies in the room before trying to kill one.
-* `dance_skill`: Weapon skill to use while dancing
-* `dance_actions`: Actions to use while dancing
-* `manipulate_threshold`: Number of enemies in the room before manipulating. Leave blank to not manipulate (e.g. if you are not an empath).
-* `training_abilities`
-* `fatigue_regen_threshold`
-* `fatigue_regen_action`
-* `summoned_weapons`: Weapon skills to train with summoned weapons (elemental or moonblade)
-* `summoned_weapons_element`
-* `buff_spells`
-* `offensive_spells`
+[[Combat settings|YAML Settings Combat]]
 
 ## Hunting
 * `escort_zones`
