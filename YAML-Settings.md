@@ -22,6 +22,8 @@ If the same setting occurs in multiple YAML files, then the last version of that
 * `fatigue_regen_action`
 * `summoned_weapons`: Weapon skills to train with summoned weapons (elemental or moonblade)
 * `summoned_weapons_element`
+* `buff_spells`
+* `offensive_spells`
 
 ## Hunting
 * `escort_zones`
@@ -64,6 +66,7 @@ If the same setting occurs in multiple YAML files, then the last version of that
 * `crossing_training_requires_movement`: Skills which require movement as part of their training. This is used to avoid spamming the safe room with repeated entry/exit messages.
 * `braid_item`
 * `forage_item`
+* `training_spells`
 
 ## Crafting
 * `crafting_container`
