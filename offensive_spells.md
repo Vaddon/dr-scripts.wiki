@@ -12,6 +12,7 @@ Supported options:
 * `cast`: Custom action to output instead of 'cast'
 * `after-message`: Action to take after the spell has been cast
 * `after-matches`: Text to watch for which indicates completion of the action
+* `cyclic`: Whether or not the spell is a cyclic
 
 ## Basic example
 This would prep Fists of Faenella (FF) with 12 mana harnessed. The spell would be cast repeatedly until your Targeted Magic skill is locked:
