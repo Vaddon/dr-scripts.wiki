@@ -73,11 +73,11 @@ If the same setting occurs in multiple YAML files, then the last version of that
 * `train_workorders`: Disciplines to train via workorders when training that skill
 
 ## Mining
-* `mining_buddy_rooms`
-* `mining_buddy_mine_every_room`
-* `mining_buddy_vein_list`
-* `mine_implement`
-* `mine_use_packet`
+* `mining_buddy_rooms`: The list of rooms in which to attempt to mine
+* `mining_buddy_mine_every_room`: Whether or not to mine every room possible (i.e. true means to ignore `mining_buddy_vein_list`, false means to use that list)
+* `mining_buddy_vein_list`: Veins which indicate you should mine that room
+* `mine_implement`: The implement to use when mining (typically a shovel or axe)
+* `mine_use_packet`: Whether or not to use a deed packet to store gathered material (i.e. false means to stow)
 
 ## Lockpicking
 * `stop_pick_on_mindlock`
@@ -88,6 +88,6 @@ If the same setting occurs in multiple YAML files, then the last version of that
 * `picking_box_storage`
 
 ## Sell loot
-* `sell_loot_pouch`
-* `sell_loot_bundle`
-* `sell_loot_money_on_hand`
+* `sell_loot_pouch`: Whether or not to attempt to sell your gem pouch
+* `sell_loot_bundle`: Whether or not to attempt to sell your bundle
+* `sell_loot_money_on_hand`: How much money to keep on hand after selling loot
