@@ -7,7 +7,8 @@ If the same setting occurs in multiple YAML files, then the last version of that
 `base.yaml` provides defaults for many (but not all) of the settings. You should never modify `base.yaml` directly; instead override settings in `YourCharacterName-setup.yaml` or `YourCharacterName-SomethingElse.yaml`. If you think something should be changed in `base.yaml`, please contact us in-game or [open a pull request](https://github.com/rpherbig/dr-scripts/pulls). We welcome all feedback and suggestions.
 
 ## Combat
-[[Combat settings|YAML Settings Combat]]
+* aim_fillers, stances, skinning (skin, arrange_all, arrange_count, tie_bundle), charged_maneuvers, dance_threshold, dance_skill, dance_actions, manipulate_threshold, training_abilities, fatigue_regen_threshold, fatigue_regen_action, summoned_weapons, summoned_weapons_element, buff_spells, offensive_spells
+* See [[Combat settings|YAML Settings for Combat]] for details
 
 ## Hunting
 * `escort_zones`
