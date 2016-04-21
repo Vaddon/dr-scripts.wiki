@@ -1,7 +1,16 @@
-## buff_spells
 Buff spells to use while hunting.
 
-Example, this setting would prep the Instinct spell (INST) with 10 mana harnessed, charge your cambrinth with 5 mana, charge it a second time with 5 mana, and recast when the spell has 1 minute left:
+Supported options:
+* `abbrev`: The spell abbreviation, or spell name if it does not have an abbreviation
+* `recast`: The time remaining on a buff before recasting it; -1 means to let it fade
+* `mana`: The amount to harness (via attunement)
+* `cambrinth`: An array of charge amounts; [5, 5] would charge your cambrinth by 5 mana twice
+* `cyclic`: Whether or not the spell is a cyclic (use -1 for `recast`)
+* `expire`: The message which will trigger recasting the buff (use -1 for `recast`)
+* `cast`: The cast message to use when a spell is fully prepared
+
+## Basic example
+This would prep Instinct (INST) with 10 mana harnessed, charge your cambrinth with 5 mana, charge it a second time with 5 mana. The buff would only be recast when the spell has 1 minute left:
 
     Instinct:
       abbrev: INST
@@ -11,10 +20,17 @@ Example, this setting would prep the Instinct spell (INST) with 10 mana harnesse
       - 5
       - 5
 
-Supported options:
-* `abbrev`: the spell abbreviation, or spell name if it does not have an abbreviation
-* `recast`: the time remaining on a buff before recasting it; -1 means to let it fade
-* `mana`: the amount to harness (via attunement)
-* `cambrinth`: an array of charge amounts; [5, 5] would charge your cambrinth by 5 mana twice
 
-## offensive_spells
+## Recast on expiration message
+This would prep Ethereal Fissure (ETF) with 20 mana harnessed, charge your cambrinth with 10 mana, charge it a second time with 5 mana. The buff would only recast when `fissure collapses in on itself, winking out of existence` is seen:
+
+    Ethereal Fissure:
+      abbrev: ETF
+      recast: -1
+      mana: 20
+      cambrinth:
+      - 10
+      - 5
+      expire: fissure collapses in on itself, winking out of existence
+      cast: cast fire
+
