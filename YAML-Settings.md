@@ -22,7 +22,10 @@ If the same setting occurs in multiple YAML files, then the last version of that
 * `fatigue_regen_threshold`
 * `fatigue_regen_action`
 * `summoned_weapons`: Weapon skills to train with summoned weapons (elemental or moonblade)
-* `summoned_weapons_element`
+* `summoned_weapons_element`: The element to use for summoned (elemental) weapons.
+ * The default element is stone/earth/earthen
+ * Other possible elements are electric, fire/fiery, ice/icy
+ * See https://elanthipedia.play.net/mediawiki/index.php/Elemental_weapon#Syntax for more information
 * `buff_spells`
 * `offensive_spells`
 * `skinning`: If you do not have a bundle, `combat-trainer` will attempt to use a bundling rope. If that fails, skins will be dropped to the ground. This setting has several sub-settings:
