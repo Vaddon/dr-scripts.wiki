@@ -36,3 +36,13 @@ This would prep Ethereal Fissure (ETF) with 20 mana harnessed, charge your cambr
       expire: fissure collapses in on itself, winking out of existence
       cast: cast fire
 
+
+## Cyclic buff spell
+This would prep Phoenix's Pyre (PYRE) with 5 mana harnessed. The spell would not be cast again since it is marked as a `cyclic`.
+
+    Phoenix's Pyre:
+      abbrev: PYRE
+      recast: -1
+      mana: 5
+      cyclic: true
+      expire: this is a cyclic
