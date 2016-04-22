@@ -64,7 +64,7 @@
 * `crossing_training_requires_movement`: Skills which require movement as part of their training. This is used to avoid spamming the safe room with repeated entry/exit messages.
 * `braid_item`
 * `forage_item`
-* `training_spells`
+* `training_spells`: Spells to use when training magic skills. See [[training_spells]] for details.
 
 ## Crafting settings
 * `crafting_container`
