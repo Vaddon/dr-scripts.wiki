@@ -1,6 +1,8 @@
 Spells to use when training magic skills out of combat.
 
-The amount of mana to use is automatically determined using `discern`. Your cambrinth settings will be used to minimize the amount of mana harnessed. If `symbiosis` is true, the discerned mana amount would be ignored and the spell cast at min-prep.
+The amount of mana used for the spell is automatically determined using `discern`, unless `symbiosis` is true. In that case, the spell will instead be cast at the minimum prep amount. If the script sees you are not getting at least two mind states per spell cast, the amount of mana used will be incremented until you learn enough.
+
+Your cambrinth settings will be used to minimize the amount of mana harnessed.
 
 Supported configuration options:
 * `abbrev`: The spell abbreviation, or spell name if it does not have an abbreviation
