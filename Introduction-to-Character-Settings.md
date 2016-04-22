@@ -29,4 +29,4 @@ If the same setting occurs in multiple YAML files, then the last version of that
 
 ## What all can I configure?
 
-Good question. Take a look at the [[List of YAML Settings]].
+That's a good question! Take a look at the [[List of All Character Settings]].
