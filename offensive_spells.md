@@ -33,7 +33,7 @@ This would prep Devolve (DE) with 14 mana harnessed. The spell would only be cas
       harmless: true
 
 ## Cyclic offensive spell
-This would prep Damaris' Lullaby (DALU) with 6 mana harnessed. The spell would not be recast since it is a cyclic.
+This would prep Damaris' Lullaby (DALU) with 6 mana harnessed. The spell would not be cast again since it is marked as a `cyclic`.
 
     - skill: Debilitation
       name: Damaris' Lullaby
