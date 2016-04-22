@@ -1,3 +1,5 @@
-[[Setup Process|Setup Process]]
+[[First Time Setup]]
 
-[[YAML Settings|YAML Settings]]
+[[Configuring Your Character]]
+
+[[YAML Settings Index]]
