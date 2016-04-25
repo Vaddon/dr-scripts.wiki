@@ -22,10 +22,13 @@
  * See https://elanthipedia.play.net/mediawiki/index.php/Elemental_weapon#Syntax for more information
 * `buff_spells`: Buff spells to use while hunting. See [[buff_spells]] for details.
 * `offensive_spells`: Offensive spells to use while hunting. See [[offensive_spells]] for details.
+* `aim_fillers_stealth`
+* `buff_nonspells`
 
 ## Hunting settings
 * `escort_zones`
 * `hunting_zones`
+* `training_manager_hunting_priority`
 
 ## Repairing settings
 * `repair_withdrawal_amount`
@@ -65,6 +68,7 @@
 * `braid_item`
 * `forage_item`
 * `training_spells`: Spells to use when training magic skills. See [[training_spells]] for details.
+* `train_with_spells`
 
 ## Crafting settings
 * `crafting_container`
