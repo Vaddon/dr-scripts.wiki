@@ -70,6 +70,8 @@
 * `forage_item`
 * `training_spells`: Spells to use when training magic skills. See [[training_spells]] for details.
 * `train_with_spells`
+* `listen`
+* `training_nonspells`
 
 ## Crafting settings
 * `crafting_container`
@@ -94,6 +96,7 @@
 * `harvest_traps`
 * `picking_box_source`
 * `picking_box_storage`
+* `lockpick_dismantle`
 
 ## Sell loot settings
 * `sell_loot_pouch`: Whether or not to attempt to sell your gem pouch
