@@ -24,6 +24,7 @@
 * `offensive_spells`: Offensive spells to use while hunting. See [[offensive_spells]] for details.
 * `aim_fillers_stealth`
 * `buff_nonspells`
+* `dance_actions_stealth`
 
 ## Hunting settings
 * `escort_zones`
