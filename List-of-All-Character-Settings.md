@@ -29,6 +29,8 @@
  * `necro`: Whether or not to use Necromancer-specific actions
  * `ritual_type`: The type of ritual to use when a mob dies - supported rituals are `preserve` and `harvest`
 * `weapon_training`
+* `combat_trainer_target_increment`
+* `combat_trainer_action_count`
 
 ## Hunting settings
 * `escort_zones`
