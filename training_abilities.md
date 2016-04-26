@@ -1,0 +1,27 @@
+Non-weapon skills to practice while in combat.
+
+Supported keys:
+* `Perc`: perceive
+* `PercMana`: perceive mana
+* `Perc Health`: perceive health
+* `Astro`: predict weather
+* `App`: appraise
+* `App Quick`: appraise quick
+* `App Careful`: appraise careful
+* `Tactics`: random one of weave bob circle
+* `Hunt`: hunt
+* `Pray`: pray meraud
+* `Scream`: scream concussive
+* `Khri Prowess`: khri prowess
+* `Stealth`: hide until hidden, then stalk
+
+For each key, sub-settings are necessary:
+* `check`: The skill for which this key will gain experience. Used to de-prioritize skills which are already mindlocked.
+* `cooldown`: The cooldown, in seconds, before this ability can be used again.
+
+## Example
+
+    training_abilities:
+      Hunt:
+        :check: Perception
+        :cooldown: 80
