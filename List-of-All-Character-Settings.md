@@ -12,7 +12,7 @@
 * `dance_skill`: Weapon skill to use while dancing
 * `dance_actions`: Actions to use while dancing
 * `manipulate_threshold`: Number of enemies in the room before manipulating. Leave blank to not manipulate (e.g. if you are not an empath).
-* `training_abilities`
+* `training_abilities`: Non-weapon skills to practice while in combat. See [[training_abilities]] for details.
 * `fatigue_regen_threshold`
 * `fatigue_regen_action`
 * `summoned_weapons`: Weapon skills to train with summoned weapons (elemental or moonblade)
