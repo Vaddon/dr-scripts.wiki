@@ -74,9 +74,9 @@
 * `forage_item`
 * `training_spells`: Spells to use when training magic skills. See [[training_spells]] for details.
 * `train_with_spells`
-* `listen`
 * `training_nonspells`
 * `crossing_training`
+* `use_research`: Whether or not to use research when training magic skills. Requires `train_with_spells` to be true.
 
 ## Crafting settings
 * `crafting_container`
