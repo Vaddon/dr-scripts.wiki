@@ -25,6 +25,10 @@
 * `aim_fillers_stealth`
 * `buff_nonspells`
 * `dance_actions_stealth`
+* `thanatology`: This contains settings related to Necromancer-specific actions. This setting has several sub-settings:
+ * `necro`: Whether or not to use Necromancer-specific actions
+ * `ritual_type`: The type of ritual to use when a mob dies - supported rituals are `preserve` and `harvest`
+* `weapon_training`
 
 ## Hunting settings
 * `escort_zones`
@@ -72,6 +76,7 @@
 * `train_with_spells`
 * `listen`
 * `training_nonspells`
+* `crossing_training`
 
 ## Crafting settings
 * `crafting_container`
