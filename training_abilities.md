@@ -8,7 +8,7 @@ Supported keys:
 * `App`: appraise
 * `App Quick`: appraise quick
 * `App Careful`: appraise careful
-* `Tactics`: random one of weave bob circle
+* `Tactics`: random use one of weave, bob, or circle
 * `Hunt`: hunt
 * `Pray`: pray meraud
 * `Scream`: scream concussive
