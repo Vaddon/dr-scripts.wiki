@@ -81,6 +81,8 @@
 * `training_nonspells`
 * `crossing_training`
 * `use_research`: Whether or not to use research when training magic skills. Requires `train_with_spells` to be true.
+* `water_holder`
+* `flint_lighter`
 
 ## Crafting settings
 * `crafting_container`
@@ -90,6 +92,8 @@
 * `shaping_tools`: Tools used for Shaping (Engineering) work orders
 * `work_order_disciplines`: Disciplines to train via workorders when training Trading
 * `train_workorders`: Disciplines to train via workorders when training that skill
+* `forge_container`
+* `carving_tools`
 
 ## Mining settings
 * `mining_buddy_rooms`: The list of rooms in which to attempt to mine
@@ -106,6 +110,7 @@
 * `picking_box_source`
 * `picking_box_storage`
 * `lockpick_dismantle`
+* `lockpick_buffs`
 
 ## Sell loot settings
 * `sell_loot_pouch`: Whether or not to attempt to sell your gem pouch
