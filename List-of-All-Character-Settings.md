@@ -32,6 +32,9 @@
 * `combat_trainer_target_increment`
 * `combat_trainer_action_count`
 * `combat_trainer_debug`
+* `dual_load`
+* `is_empath`
+* `use_stealth_attacks`
 
 ## Hunting settings
 * `escort_zones`
@@ -94,6 +97,8 @@
 * `train_workorders`: Disciplines to train via workorders when training that skill
 * `forge_container`
 * `carving_tools`
+* `forging_belt`
+* `engineering_belt`
 
 ## Mining settings
 * `mining_buddy_rooms`: The list of rooms in which to attempt to mine
