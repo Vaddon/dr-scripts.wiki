@@ -5,10 +5,8 @@ Here are the instructions for getting started using our scripts. We hope to auto
   * 'dependency.lic' is the the script that will download and keep up-to-date all of the rest of our scripts
 1. `;trust dependency`
   * This lets the trusted script make files on your hard drive and download stuff from the internet - make sure you trust us before running this command
-1. `;dependency`
-1. `;e migrate_scripts`
-  * Warning, if you have a shared gemstone 4 and DR lich install this migration will screw up your gemstone setups. You can manually perform this step by adding dependency to your autostart list for any DR characters and removing autostarts for any of our scripts. Then you'll want to use `;e get_script('name of script')` for each of our scripts
-1. `;e setup_profiles`
+1. `;dependency install`
+  * This downloads all of our scripts (and backs up any you had locally with the same name)
   * This made a new folder called profiles inside the script directory and copied in some default character profiles
   * Profiles holds a collection of yaml files. Yaml is a flat file format for expressing data (like xml or json).
   * base.yaml is data that will be loaded in for every character you run
@@ -26,8 +24,6 @@ Here are the instructions for getting started using our scripts. We hope to auto
   * Thief: Evissam-setup.yaml
   * Trader: Cidemon-setup.yaml
   * Warrior Mage: Torgro-setup.yaml
-1. Now you're ready to download and run any of our scripts. For each script you want (the full list is below), run:
-  * `;e get_script('script-name')`
 1. You'll probably want to add some scripts you download to run automatically when you log in
   * `;e autostart('script-name')` will start it for all of your characters
   * `;e autostart('script-name', false)` will start it for only this character
