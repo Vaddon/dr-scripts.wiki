@@ -35,11 +35,15 @@
 * `dual_load`
 * `is_empath`
 * `use_stealth_attacks`
+* `backstab`
+* `ambush`
 
 ## Hunting settings
 * `escort_zones`
 * `hunting_zones`
 * `training_manager_hunting_priority`
+* `training_manager_priority_skills`
+* `hunting_info`
 
 ## Repair settings
 * `repair_withdrawal_amount`
@@ -53,7 +57,7 @@
 * `safe_room_tip_amount`: The amount to tip the empath on duty if you are above the threshold
 * `safe_room_empath`: The name of the empath on duty in the safe room. Leave blank to use the NPC empath (Dokt).
 
-## Spellcasting settings
+## Spellcasting (and Khri) settings
 * `cambrinth`: The noun for the cambrinth you use
 * `cambrinth_cap`: The maximum amount of mana your cambrinth can hold
 * `held_cambrinth`: Whether or not you need to hold your cambrinth to charge it
