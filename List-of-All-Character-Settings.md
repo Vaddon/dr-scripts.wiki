@@ -37,6 +37,7 @@
 * `use_stealth_attacks`
 * `backstab`
 * `ambush`
+* `performance_monitor_weapons`
 
 ## Hunting settings
 * `escort_zones`
@@ -57,7 +58,7 @@
 * `safe_room_tip_amount`: The amount to tip the empath on duty if you are above the threshold
 * `safe_room_empath`: The name of the empath on duty in the safe room. Leave blank to use the NPC empath (Dokt).
 
-## Spellcasting (and Khri) settings
+## Spellcasting settings
 * `cambrinth`: The noun for the cambrinth you use
 * `cambrinth_cap`: The maximum amount of mana your cambrinth can hold
 * `held_cambrinth`: Whether or not you need to hold your cambrinth to charge it
@@ -65,7 +66,10 @@
 * `prep_messages`: If you cast spells for training, make sure their prep messages are recorded here
 * `cast_messages`: If you cast spells for training, make sure their cast messages are recorded here
 * `prep_scaling_factor`: This scaling factor is multiplied by your discerned max mana for a spell. The mana to be removed is rounded up, so anything < 1.0 will always result in at least one mana removed.
+
+## Khri settings
 * `khri_preps`: If you use Khri for training, make sure their prep messages are recorded here
+* `kneel_khri`
 
 ## Looting settings
 * `lootables`: Nouns to pick up off the ground
@@ -125,3 +129,9 @@
 * `sell_loot_pouch`: Whether or not to attempt to sell your gem pouch
 * `sell_loot_bundle`: Whether or not to attempt to sell your bundle
 * `sell_loot_money_on_hand`: How much money to keep on hand after selling loot
+
+## Misc settings
+* `storage_containers`
+* `gear`
+* `gear_sets`
+* `empath_healing`
