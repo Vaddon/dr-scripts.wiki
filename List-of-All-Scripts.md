@@ -1,4 +1,3 @@
-
 ## Training scripts
 These scripts are designed to train skills:
 * combat-trainer - trains combat skills
@@ -22,7 +21,7 @@ Does something specific and then exits, intended to be run by the user or anothe
 * setupaliases - adds a useful selection of aliases to the global list
 * gbox - gets all boxes from a container and gives them to a character
 * safe-room - heals at a PC or NPC empath and shares items between characters by dropping them in a safe room
-* mine (and danger) - mines a room and watches for dangerous events
+* mine, mine2, danger - mines a room and watches for dangerous events
 * smelt-deeds - combines deeds of like metals to save inventory space
 * workorders - completes a workorder for the given discipline
 
@@ -33,7 +32,7 @@ These run in the background to provide functionality to you, the user:
 * smartlisten - if someone teaches you an approved class you'll start listening
 * moonwatch - populates UserVars.moons with data related to the moons
 * afk - runs in the background to provide safety while you are afk
-* tendme (and tendother) - automatic wound tender
+* tendme, tendother - automatic wound tender
 * performance-monitor - logs combat data for later parsing
 
 ## Helper scripts
@@ -42,7 +41,7 @@ These run in the background to provide functionality to other scripts:
 * drinfomon
 * equipmanager
 * events
-* common
+* common, common-crafting, common-money, common-summoning, common-travel
 * spellmonitor
 
 ## Mapping assist scripts
