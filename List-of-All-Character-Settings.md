@@ -7,14 +7,14 @@
  * `arrange_all`: Whether or not to use the arrange all command
  * `arrange_count`: The number of times to arrange before skinning (should be 0 to 5)
  * `tie_bundle`: Whether or not to use a tied (i.e. tight) bundle
-* `charged_maneuvers`
+* `charged_maneuvers`: A hash of the form `WeaponSkill: ChargedManeuverName` of charged maneuvers to perform. There is a cooldown of 60 seconds; separate for each `ChargedManeuverName`
 * `dance_threshold`: Number of enemies to dance with, if more appear than this the script will return to normal combat.
 * `dance_skill`: Weapon skill to use while dancing
 * `dance_actions`: Actions to use while dancing
 * `manipulate_threshold`: Number of enemies in the room before manipulating. Leave blank to not manipulate (e.g. if you are not an empath).
 * `training_abilities`: Non-weapon skills to practice while in combat. See [[training_abilities]] for details.
-* `fatigue_regen_threshold`
-* `fatigue_regen_action`
+* `fatigue_regen_threshold`: The threshold below which your normal combat routine will be paused to regain fatigue
+* `fatigue_regen_action`: The action to take to regenerate fatigue
 * `summoned_weapons`: Weapon skills to train with summoned weapons (elemental or moonblade)
 * `summoned_weapons_element`: The element to use for summoned (elemental) weapons.
  * The default element is stone/earth/earthen
