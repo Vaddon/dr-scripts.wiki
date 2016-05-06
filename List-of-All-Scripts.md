@@ -38,6 +38,7 @@ These run in the background to provide functionality to you, the user:
 ## Helper scripts
 These run in the background to provide functionality to other scripts:
 * dependency
+* bootstrap
 * drinfomon
 * equipmanager
 * events
