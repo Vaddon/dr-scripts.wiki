@@ -31,7 +31,6 @@
 * `weapon_training`
 * `combat_trainer_target_increment`
 * `combat_trainer_action_count`
-* `combat_trainer_debug`
 * `dual_load`
 * `is_empath`
 * `use_stealth_attacks`
@@ -48,7 +47,6 @@
 
 ## Repair settings
 * `repair_withdrawal_amount`
-* `crossing_repair_debug`
 
 ## Safe room settings
 * `safe_room_id`: The room ID of your safe room
