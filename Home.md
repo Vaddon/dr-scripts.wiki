@@ -4,6 +4,8 @@
 
 [[Introduction to Character Settings]] - an introduction on how settings work
 
-[[List of All Character Settings]] - a list of all of the settings you can customize
+[[List of All Character Settings]] - a list of the settings you can customize
+
+[[List of All UserVars]] - a list of the UserVars used by these scripts
 
 If you have some feedback or suggestions, please contact us in-game or [open a pull request](https://github.com/rpherbig/dr-scripts/pulls). We look forward to hearing from you!
