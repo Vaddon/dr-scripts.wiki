@@ -1,5 +1,7 @@
 ## What are UserVars?
 
+## How do UserVars differ from YAML settings?
+
 ## How to set a UserVar
 
 ## List of UserVars
@@ -15,3 +17,10 @@
 * `athletics`: TODO: Is this even used?
 * `stealing_timers`
 * `song`
+* `autostart_scripts`
+* `track_exp`
+* `equipmanager_debug`
+* `healme_debug`
+* `lockpick_debug`
+* `listen_skills`
+* `debug`: TODO: see spellmonitor - was this intended to be used by more scripts?
