@@ -8,10 +8,8 @@ Here are the instructions for getting started using our scripts. We hope to auto
 1. `;dependency install`
   * This downloads all of our scripts (and backs up any you had locally with the same name)
   * This made a new folder called profiles inside the script directory and copied in some default character profiles
-  * Profiles holds a collection of yaml files. Yaml is a flat file format for expressing data (like xml or json).
-  * base.yaml is data that will be loaded in for every character you run
-  * Yourname-setup.yaml is settings for a single specific character, specified by Yourname
-  * Yourname-otherthing.yaml are settings that will be imported if you provide an extra argument to a script. e.g. `;crossing-training otherthing`
+  * Profiles holds a collection of YAML files.
+  * See [[Introduction-to-Character-Settings]] for more information on what YAML files are.
 1. We have some existing characters' config files in the same location as base.yaml. Make sure to rename the file to match your character if you'd like to use one:
   * Barbarian: Sheltim-setup.yaml
   * Bard: Thurmond-setup.yaml, Medellia-setup.yaml
