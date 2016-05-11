@@ -13,7 +13,7 @@ Supported options:
 * `after-message`: Action to take after the spell has been cast
 * `after-matches`: Text to watch for which indicates completion of the action
 * `cyclic`: Whether or not the spell is a cyclic
-* 'prep_type': Override the default behavior that choices to use tar or pre based on TM or Debil spell. 
+* `prep_type`: Override the default behavior that choices to use tar or pre based on TM or Debil spell. 
 
 ## Basic example
 This would prep Fists of Faenella (FF) with 12 mana harnessed. The spell would be cast repeatedly unless your Targeted Magic skill is locked or you are dancing.
