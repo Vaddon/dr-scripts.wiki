@@ -37,6 +37,7 @@
 * `backstab`
 * `ambush`
 * `performance_monitor_weapons`
+* `retreat_threshold`
 
 ## Hunting settings
 * `escort_zones`
@@ -105,6 +106,7 @@
 * `carving_tools`
 * `forging_belt`
 * `engineering_belt`
+* `outfitting_belt`
 
 ## Mining settings
 * `mining_buddy_rooms`: The list of rooms in which to attempt to mine
