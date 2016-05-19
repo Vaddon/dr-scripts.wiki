@@ -2,6 +2,7 @@
 ## Combat settings
 * `aim_fillers`: Actions to take to fill time while aiming. `combat-trainer` will interrupt the action list as soon as the best possible shot message is seen.
 * `stances`: Custom stances to use for certain weapon skills. This is commonly used to prevent trying to parry with ranged weapons.
+* `stance_override`: Ignores all stance logic and just sends "set stance <stance_override>"
 * `skinning`: If you do not have a bundle, `combat-trainer` will attempt to use a bundling rope. If that fails, skins will be dropped to the ground. This setting has several sub-settings:
  * `skin`: Whether or not to skin dead mobs
  * `arrange_all`: Whether or not to use the arrange all command
