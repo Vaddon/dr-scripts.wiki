@@ -8,6 +8,7 @@
  * `arrange_all`: Whether or not to use the arrange all command
  * `arrange_count`: The number of times to arrange before skinning (should be 0 to 5)
  * `tie_bundle`: Whether or not to use a tied (i.e. tight) bundle
+ * `arrange_types`: A hash of of the form `Mob_noun: Skinning action verb`, used to override the standard `skin` verb for certain types of mobs
 * `charged_maneuvers`: A hash of the form `WeaponSkill: ChargedManeuverName` of charged maneuvers to perform. There is a cooldown of 60 seconds; separate for each `ChargedManeuverName`
 * `dance_threshold`: Number of enemies to dance with, if more appear than this the script will return to normal combat.
 * `dance_skill`: Weapon skill to use while dancing
