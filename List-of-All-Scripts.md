@@ -24,6 +24,8 @@ Does something specific and then exits, intended to be run by the user or anothe
 * mine, mine2, danger - mines a room and watches for dangerous events
 * smelt-deeds - combines deeds of like metals to save inventory space
 * workorders - completes a workorder for the given discipline
+* spin - 
+* weave-cloth - 
 
 ## Miscellaneous background scripts
 These run in the background to provide functionality to you, the user:
