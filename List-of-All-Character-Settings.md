@@ -116,6 +116,8 @@
 * `mining_buddy_vein_list`: Veins which indicate you should mine that room
 * `mine_implement`: The implement to use when mining (typically a shovel or an axe)
 * `mine_use_packet`: Whether or not to use a deed packet to store gathered material (i.e. false means to stow)
+* `mining_rooms`: 
+* `mining_skip_populated`: 
 
 ## Lockpicking settings
 * `stop_pick_on_mindlock`
