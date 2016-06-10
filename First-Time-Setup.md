@@ -10,8 +10,8 @@ Here are the instructions for getting started using our scripts. We hope to auto
   * This made a new folder called profiles inside the script directory and copied in some default character profiles
   * Profiles holds a collection of YAML files.
   * See [[Introduction-to-Character-Settings]] for more information on what YAML files are.
-1. We have some existing characters' config files in the same location as base.yaml. Make sure to rename the file to match your character if you'd like to use one:
-  * Barbarian: Sheltim-setup.yaml
+1. We have some sample config files in the same location as base.yaml. Make sure to rename the file to match your character if you'd like to use one:
+  * Barbarian: SampleBarbarian-setup.yaml
   * Bard: Thurmond-setup.yaml, Medellia-setup.yaml
   * Cleric: Menacra-setup.yaml
   * Empath: Selanas-setup.yaml
@@ -21,7 +21,7 @@ Here are the instructions for getting started using our scripts. We hope to auto
   * Ranger: Etreu-setup.yaml
   * Thief: Evissam-setup.yaml
   * Trader: Cidemon-setup.yaml
-  * Warrior Mage: Torgro-setup.yaml
+  * Warrior Mage: SampleWarriorMage-setup.yaml
 1. You'll probably want to add some scripts you download to run automatically when you log in
   * `;e autostart('script-name')` will start it for all of your characters
   * `;e autostart('script-name', false)` will start it for only this character
