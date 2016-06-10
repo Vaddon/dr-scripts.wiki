@@ -17,7 +17,7 @@ Here are the instructions for getting started using our scripts. We hope to auto
   * Empath: Selanas-setup.yaml
   * Moon Mage: Mooselurk-setup.yaml
   * Necromancer: Aevul-setup.yaml
-  * Paladin: Tekronn-setup.yaml
+  * Paladin: SamplePaladin-setup.yaml
   * Ranger: Etreu-setup.yaml
   * Thief: Evissam-setup.yaml
   * Trader: Cidemon-setup.yaml
