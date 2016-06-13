@@ -81,6 +81,8 @@
 * `listen`: Whether or not you should attempt to listen to classes while training
 * `safe_room`
 * `hide_to_steal`
+* `bin_stolen`
+* `stealing_bag`
 * `hand_armor`: Noun of any armor that needs to be removed when braiding
 * `exit_on_skills_capped`: Whether or not `crossing-training` should exit the game when all skills are locked
 * `crossing_training_sorcery`: Action to use when training sorcery
@@ -93,6 +95,7 @@
 * `training_nonspells`
 * `crossing_training`
 * `use_research`: Whether or not to use research when training magic skills. Requires `train_with_spells` to be true.
+* `research_skills`
 * `water_holder`
 * `flint_lighter`
 
@@ -111,13 +114,14 @@
 * `outfitting_belt`
 
 ## Mining settings
+* `mining_rooms`: 
+* `mining_skip_populated`: 
 * `mining_buddy_rooms`: The list of rooms in which to attempt to mine
 * `mining_buddy_mine_every_room`: Whether or not to mine every room possible (i.e. true means to ignore `mining_buddy_vein_list`, false means to use that list)
 * `mining_buddy_vein_list`: Veins which indicate you should mine that room
-* `mine_implement`: The implement to use when mining (typically a shovel or an axe)
+* `mining_implement`: The implement to use when mining (typically a shovel or an axe)
 * `mine_use_packet`: Whether or not to use a deed packet to store gathered material (i.e. false means to stow)
-* `mining_rooms`: 
-* `mining_skip_populated`: 
+* `mine_while_training`: 
 
 ## Lockpicking settings
 * `stop_pick_on_mindlock`
