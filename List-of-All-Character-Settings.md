@@ -101,7 +101,6 @@
 
 ## Crafting settings
 * `crafting_container`
-* `forge_hammer`
 * `forging_tools`: Tools used for Blacksmithing (Forging) work orders
 * `knitting_tools`: Tools used for Tailoring (Outfitting) work orders
 * `shaping_tools`: Tools used for Shaping (Engineering) work orders
