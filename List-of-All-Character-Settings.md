@@ -44,7 +44,7 @@
 ## Hunting settings
 * `escort_zones`
 * `hunting_zones`
-* `training_manager_hunting_priority`
+* `training_manager_hunting_priority` Prioritizes hunting training over crossing/town related training
 * `training_manager_priority_skills`
 * `hunting_info`
 
