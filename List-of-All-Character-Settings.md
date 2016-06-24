@@ -44,8 +44,9 @@
 ## Hunting settings
 * `escort_zones`
 * `hunting_zones`
-* `training_manager_hunting_priority` Prioritizes hunting training over crossing/town related training
-* `training_manager_priority_skills`
+ *`duration` hunting timer in minutes. only works when training_manager_hunting_priority is False
+* `training_manager_hunting_priority` True/False - Will begin hunting if a skill in training_manager_priority_skills falls below threshold (currently 6/34). _This will disable the duration argument in hunting_zones._
+* `training_manager_priority_skills` List - A list of skills that will send you off into your hunting_zones if a skill falls below threshold and training_manager_hunting_priority is True
 * `hunting_info`
 
 ## Repair settings
