@@ -19,7 +19,7 @@ Here are the instructions for getting started using our scripts. We hope to auto
   * Necromancer: Aevul-setup.yaml
   * Paladin: SamplePaladin-setup.yaml
   * Ranger: Etreu-setup.yaml
-  * Thief: Evissam-setup.yaml
+  * Thief: SampleThief-setup.yaml
   * Trader: Cidemon-setup.yaml
   * Warrior Mage: SampleWarriorMage-setup.yaml
 1. You'll probably want to add some scripts you download to run automatically when you log in
