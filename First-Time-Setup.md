@@ -15,7 +15,7 @@ Here are the instructions for getting started using our scripts. We hope to auto
   * Bard: Thurmond-setup.yaml, Medellia-setup.yaml
   * Cleric: Menacra-setup.yaml
   * Empath: Selanas-setup.yaml
-  * Moon Mage: Mooselurk-setup.yaml
+  * Moon Mage: SampleMoonMage-setup.yaml
   * Necromancer: Aevul-setup.yaml
   * Paladin: SamplePaladin-setup.yaml
   * Ranger: Etreu-setup.yaml
