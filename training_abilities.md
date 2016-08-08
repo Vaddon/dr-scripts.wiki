@@ -15,13 +15,18 @@ Supported keys:
 * `Khri Prowess`: khri prowess
 * `Stealth`: hide until hidden, then stalk
 
-For each key, sub-settings are necessary:
+For each key, these sub-settings are deprecated and should not be used:
 * `check`: The skill for which this key will gain experience. Used to de-prioritize skills which are already mindlocked.
 * `cooldown`: The cooldown, in seconds, before this ability can be used again.
 
-## Example
+## Example (old)
 
     training_abilities:
       Hunt:
         :check: Perception
         :cooldown: 80
+
+## Example (new)
+
+    training_abilities:
+      Hunt: 80
