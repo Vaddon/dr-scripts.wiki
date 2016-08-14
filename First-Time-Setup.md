@@ -13,7 +13,7 @@ Here are the instructions for getting started using our scripts. We hope to auto
 1. Dependency is now set up and has downloaded all of our scripts, you do not need to use ;repos to access any of our scripts, and you won't need to ;trust any other scripts.
 1. We have some sample config files in the same location as base.yaml. Make sure to rename the file to match your character if you'd like to use one:
   * Barbarian: SampleBarbarian-setup.yaml
-  * Bard: Thurmond-setup.yaml, Medellia-setup.yaml
+  * Bard: SampleBard-setup.yaml
   * Cleric: Menacra-setup.yaml
   * Empath: Selanas-setup.yaml
   * Moon Mage: SampleMoonMage-setup.yaml
