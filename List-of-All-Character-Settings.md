@@ -29,7 +29,7 @@
 * `dance_actions_stealth`
 * `thanatology`: This contains settings related to Necromancer-specific actions. This setting has several sub-settings:
  * `necro`: Whether or not to use Necromancer-specific actions
- * `ritual_type`: The type of ritual to use when a mob dies - supported rituals are `preserve` and `harvest`
+ * `ritual_type`: The type of ritual to use when a mob dies - supported rituals are `preserve`, `dissect`, and `harvest`
 * `weapon_training`
 * `combat_trainer_target_increment`
 * `combat_trainer_action_count`
