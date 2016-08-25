@@ -14,12 +14,12 @@ Here are the instructions for getting started using our scripts. We hope to auto
 1. We have some sample config files in the same location as base.yaml. Make sure to rename the file to match your character if you'd like to use one:
   * Barbarian: SampleBarbarian-setup.yaml
   * Bard: SampleBard-setup.yaml
-  * Cleric: Menacra-setup.yaml
+  * Cleric: SampleCleric-setup.yaml
   * Empath: Selanas-setup.yaml
   * Moon Mage: SampleMoonMage-setup.yaml
   * Necromancer: Aevul-setup.yaml
   * Paladin: SamplePaladin-setup.yaml
-  * Ranger: Etreu-setup.yaml
+  * Ranger: SampleRanger-setup.yaml
   * Thief: SampleThief-setup.yaml
   * Trader: Cidemon-setup.yaml
   * Warrior Mage: SampleWarriorMage-setup.yaml
