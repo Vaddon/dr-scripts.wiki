@@ -80,6 +80,7 @@
 * `trash_nouns`: Nouns that can be thrown away without warning
 
 ## Non-combat settings
+* `dump_junk`: cleans room when 13 or more junk items have collected
 * `exp_timers`: Cooldown timers between attempts to train a given skill
 * `listen`: Whether or not you should attempt to listen to classes while training
 * `safe_room`
