@@ -61,6 +61,8 @@
 * `safe_room_empath`: The name of the empath on duty in the safe room. Leave blank to use the NPC empath (Dokt).
 
 ## Spellcasting settings
+* `min_threshold`: Minimum amount of enemies for spell to cast
+* `max_threshold`: Maximum amount of enemies for spell to cast
 * `cambrinth`: The noun for the cambrinth you use
 * `cambrinth_cap`: The maximum amount of mana your cambrinth can hold
 * `held_cambrinth`: Whether or not you need to hold your cambrinth to charge it
