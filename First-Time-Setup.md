@@ -12,7 +12,7 @@ Here are the instructions for getting started using our scripts. We hope to auto
   * Profiles holds a collection of YAML files.
   * See [[Introduction-to-Character-Settings]] for more information on what YAML files are.
 1. Dependency is now set up and has downloaded all of our scripts, you do not need to use ;repos to access any of our scripts, and you won't need to ;trust any other scripts.
-1. We have some sample config files in the same location as base.yaml. Make sure to rename the file to match your character if you'd like to use one:
+1. We have some sample config files in the Lich/scripts/profiles/ directory, the same location as base.yaml. Make sure to rename the file to match your character if you'd like to use one:
   * Barbarian: SampleBarbarian-setup.yaml
   * Bard: SampleBard-setup.yaml
   * Cleric: SampleCleric-setup.yaml
