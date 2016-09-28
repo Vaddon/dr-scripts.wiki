@@ -24,6 +24,7 @@ Does something specific and then exits, intended to be run by the user or anothe
 * mine, mine2, danger - mines a room and watches for dangerous events
 * smelt-deeds - combines deeds of like metals to save inventory space
 * workorders - completes a workorder for the given discipline
+* scroll-search - searches through a given container for all spell scrolls and labels them. Also, displays a list of recorded spell scrolls.
 * spin - 
 * weave-cloth - 
 
