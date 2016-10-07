@@ -1,7 +1,5 @@
 # Setting up your lich developer environment using the terminal
 
-This 
-
 ## Install lich
  
  Follow the instructions from https://lichproject.org/download.html
@@ -39,5 +37,13 @@ This
  This will disable script updates and you will have to update using `git fetch upstream` and `git merge upstream/master`
 
 ## Create a branch
+
+ As an example, lets say you want to update combat-trainer.lic to use chunky bacon. You should create a branch and make your chunky bacon related changes to this branch. This will separate your changes from the rest of the code and make it clear what you are changing.
+
+`git branch combat-trainer-chunky-bacon`
+
+`git checkout combat-trainer-chunky-bacon`
+
+![](http://poignant.guide/images/the.foxes-4c.png)
 
 ## Create a pull request
