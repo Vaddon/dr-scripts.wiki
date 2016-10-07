@@ -53,3 +53,7 @@ The general idea is to fork this repository, create a branch, make your changes,
 ## Create a pull request
 
 Instructions forthcoming
+
+# Setting up your lich developer environment using the GitHub Windows App
+
+## Instructions Forthcoming
