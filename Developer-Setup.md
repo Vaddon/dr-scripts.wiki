@@ -1,5 +1,7 @@
 # Setting up your lich developer environment using the terminal
 
+This 
+
 ## Install lich
  
  Follow the instructions from https://lichproject.org/download.html
@@ -16,8 +18,11 @@
 
 ## Add this repository as a remote repository
 
- Reference: https://help.github.com/articles/adding-a-remote/
+ `git remote add upstream git@github.com:rpherbig/dr-scripts.git`
+
  You will fetch updates from this repository and merge them to your fork
+
+ Read about adding a remote repository here: https://help.github.com/articles/adding-a-remote/
 
 ## Symlink your cloned repository to your lich scripts folder
 
