@@ -12,7 +12,7 @@ The general idea is to fork this repository, create a branch, make your changes,
    
  Forking creates a separate environment for you to change. You will need to make a pull request to have these changes deployed. 
 
- Click the "Fork" button in the top right 
+ Click the "Fork" button in the top right. You will only need to do this one time.
 
 ## Clone the repository to your local machine
 
@@ -28,7 +28,7 @@ The general idea is to fork this repository, create a branch, make your changes,
 
 ## Symlink your cloned repository to your lich scripts folder
 
-
+ Use the provided scripts `create_symlinks.sh` or `create_symlinks.bat`. Instructions for doing this manually are forthcoming.
 
 ## Run DR and toggle the development environment
 
@@ -51,3 +51,5 @@ The general idea is to fork this repository, create a branch, make your changes,
 ![](http://poignant.guide/images/the.foxes-4c.png)
 
 ## Create a pull request
+
+Instructions forthcoming
