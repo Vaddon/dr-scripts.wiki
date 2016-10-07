@@ -1,5 +1,9 @@
 # Setting up your lich developer environment using the terminal
 
+## Workflow
+
+The general idea is to fork this repository, create a branch, make your changes, make a pull request and have your code reviewed.
+
 ## Install lich
  
  Follow the instructions from https://lichproject.org/download.html
