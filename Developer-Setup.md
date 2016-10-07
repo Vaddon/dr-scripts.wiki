@@ -12,7 +12,7 @@
 
 ## Clone the repository to your local machine
 
- Cloning creates a local copy of a remote repository. Run `git clone git@github.com:rpherbig/dr-scripts.git` in whatever directory you like.
+ Cloning creates a local copy of a remote repository. Run `git clone git@github.com:YOURUSERNAME/dr-scripts.git` in whatever directory you like.
 
 ## Add this repository as a remote repository
 
