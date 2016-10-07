@@ -16,6 +16,12 @@
 
 5. Run DR and toggle the development environment
 
+ ```
+ >;e toggle_developer_mode
+ --- Lich: exec1 active.
+ [exec1: Developer mode now set to: true]
+ --- Lich: exec1 has exited.
+ ```
  This will disable script updates and you will have to update using `git fetch upstream` and `git merge upstream/master`
 
 6. Create a branch
