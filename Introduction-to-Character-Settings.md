@@ -30,3 +30,7 @@ If the same setting occurs in multiple YAML files, then the last version of that
 ## What all can I configure?
 
 That's a good question! Take a look at the [[List of All Character Settings]].
+
+## Debugging YAML files
+
+http://yaml-online-parser.appspot.com/
