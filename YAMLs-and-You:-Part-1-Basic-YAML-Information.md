@@ -28,7 +28,7 @@ Example:
 
 `  args:` - Note the two spaces used for indentation. This means this "args" section modifies the `- :zone: rats` section. What follows will be a list of "args", or arguments.
 
-`  - d0` - d3 means "dance threshold of 0". This means "dance with zero creatures". Or, "kill everything". For comparison, 
+`  - d0` - d0 means "dance threshold of 0". This means "dance with zero creatures". Or, "kill everything". For comparison, 
 `  - d1` would mean "dance threshold of 1", meaning "dance with one creature" or "kill everything until one remains". `  - d4` would mean "kill everything until 5 remain", but since you can only have 4 engaged creatures you would never attack 
 (useful for Empaths)
 
