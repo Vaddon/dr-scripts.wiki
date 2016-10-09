@@ -41,13 +41,15 @@ Breaking down a YAML into sections often makes handling the information more man
 ### YAML Strings and Values
 How would I know what is a valid `:zone:` for `hunting_info`? How would I know that `d#` means dance threshold, or that such a thing even exists?
 
-Most systems are documented in a manner that allows a user to find his or her own answers. With dr-scripts and Lich for dragonrealms, most information can be found in pre-existing YAML files under your Lich install profile directory. Viewing any of these files should provide meaningful information to help build out your own YAMLs. A brief list of useful YAMLs follows.
+Most systems are documented in a manner that allows a user to find his or her own answers. With dr-scripts and Lich for DragonRealms, most information can be found in pre-existing YAML files under your Lich install profile directory. Viewing any of these files should provide meaningful information to help build out your own YAMLs. A brief list of useful YAMLs follows.
 
 `base-hunting.yaml` - There are two main sections in this file: `escort_zones` and `hunting_zones`. Ignore `escort_zones` for the moment. Under `hunting_zones` you will find a series of entries labeled by each zone name, followed by a list of rooms using the dash-space format. For example, to set your YAML to hunt in louts, set  `:zone: louts`. The scripts will use the listed numbers (which are room numbers) to move you to your hunting area.
 
 `base-spells.yaml` - This file lists all supported prep and cast messaging, as well as khri, rituals, and other forms of magic. Note that you can edit your copy of these files if you feel a message is missing. Please file an issue with any missing messages, however, so that everyone can use your changes!
 
 `base.yaml` - This overwhelming document lists approximately all supported values for a YAML. Browsing base.yaml will provide useful examples of how a YAML should be setup, and what can be added or changed. 
+
+Individual script documentation exists at the [Lich script repository](https://elanthipedia.play.net/Lich_script_repository) on Elanthipedia. Simply expand a particular script's section to see detailed (in progress) documentation. In our example so far, documentation for dance and retreat thresholds will be under `combat-trainer`.
 
 ### YAML Inheritance
 You may notice that the provided [guild example YAMLs](https://github.com/rpherbig/dr-scripts/wiki/First-Time-Setup) (see section 5) do not include every value that is listed in `base.yaml`. Only values you want to change should be included in your Character-setup.yaml. For example, in base.yaml `stop_pick_on_mindlock` is set to true. If you want your character to simply pick through all boxes in your possession, in your Character-setup.yaml you would change that to `stop_pick_on_mindlock: false`. Again, only values you wish to change should be detailed in your character-specific YAML.
