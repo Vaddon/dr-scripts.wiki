@@ -53,3 +53,8 @@ Individual script documentation exists at the [Lich script repository](https://e
 
 ### YAML Inheritance
 You may notice that the provided [guild example YAMLs](https://github.com/rpherbig/dr-scripts/wiki/First-Time-Setup) (see section 5) do not include every value that is listed in `base.yaml`. Only values you want to change should be included in your Character-setup.yaml. For example, in base.yaml `stop_pick_on_mindlock` is set to true. If you want your character to simply pick through all boxes in your possession, in your Character-setup.yaml you would change that to `stop_pick_on_mindlock: false`. Again, only values you wish to change should be detailed in your character-specific YAML.
+
+### Putting It All Together
+If you took the time to browse the [Lich script repository](https://elanthipedia.play.net/Lich_script_repository) and expanded a few script sections (e.g., combat-trainer, crossing-training, crossing-repair) you might notice that the script-specific arguments appear in YAML files. This point is key:
+
+**Your YAML stores all settings for all scripts used by Lich.**
