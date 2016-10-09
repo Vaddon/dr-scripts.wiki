@@ -58,3 +58,5 @@ You may notice that the provided [guild example YAMLs](https://github.com/rpherb
 If you took the time to browse the [Lich script repository](https://elanthipedia.play.net/Lich_script_repository) and expanded a few script sections (e.g., combat-trainer, crossing-training, crossing-repair) you might notice that the script-specific arguments appear in YAML files. This point is key:
 
 **Your YAML stores all settings for all scripts used by Lich.**
+
+So while a complete YAML might seem overwhelming, it is merely a collection of much smaller sections.
