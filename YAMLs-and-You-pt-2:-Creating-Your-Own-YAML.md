@@ -201,6 +201,8 @@ Now we have a YAML that will, at minimum, hunt for 60 minutes (or until certain 
       :hinders_lockpicking: true
       :is_worn: true
 
+      ...rest of gear...
+      
       :adjective: short
       :name: sword
       :is_leather: false
@@ -208,6 +210,7 @@ Now we have a YAML that will, at minimum, hunt for 60 minutes (or until certain 
     gear_sets:
       standard:
       - cloth hood
+      ...rest of gear...
       stealing: []
 
 Our completed example YAML does not appear in the same order as the documentation suggests. Order of each group does not matter, only that each individual piece of a section remains together!
