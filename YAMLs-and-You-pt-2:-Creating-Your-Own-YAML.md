@@ -146,6 +146,8 @@ We have denoted that we wish to hunt for 60 minutes or until a set of skills are
     - Utility
     - Warding
 
+Documentation on supported skills and formatting appear under the crossing-training section at the [Lich script repository](https://elanthipedia.play.net/Lich_script_repository).
+
 ### Minimally Complete YAML
 Now we have a YAML that will, at minimum, hunt for 60 minutes (or until certain skills are locked) and then return to town, training a variety of skills including spell-casting using the cambrinth we defined earlier. Our YAML appears like this:
 
