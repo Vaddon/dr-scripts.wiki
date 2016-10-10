@@ -131,3 +131,36 @@ These two settings (`training_manager_hunting_priority: true` and `training_mana
 Combined with our `stop_on` list, here is what is happening:
 
 `training-manager` begins hunting (`training_manager_hunting_priority: true`) and stays in combat until 60 minutes have passed (`:duration: 60`) or until our three skills (`stop_on`) have reached acceptable learning rates. It then exits combat and begins training the skills listed in `crossing_training`. It will continue training those skills until **Small Edged**, **Parry Ability**, or **Shield Usage**  (`training_manager_priority_skills`) reaches a learning rate of 6/34 or below, at which point it will return to combat.
+
+### Optimizing Combat Versus Crossing Training Time
+Given the differences in absorption time across skill sets, configuring your `stop_on` and `training_manager_priority_skills` can have a large impact on time spent in and out of combat. Consider the following two examples of a Warrior Mage (Primary:Magic - Secondary:Weapons,Lore - Tertiary:Survival,Armor).
+
+stop_on:
+- Targeted Magic
+- Debilitation
+
+training_manager_priority_skills:
+- Plate Armor
+- Evasion
+
+...versus...
+
+stop_on:
+- Plate Armor
+- Evasion
+
+training_manager_priority_skills:
+- Targeted Magic
+- Debilitation
+
+What will be the difference? In the first grouping, time spent in combat will be very low due to magic skills locking very quickly, whereas time spent out of combat will be very long since tertiary skills drain so slowly.
+
+However, in the second grouping, time spent in combat will be very low due to armor and evasion locking quickly (additionally, faster due to tertiary skills having smaller pools), and time spent out of combat will be relatively quickly due to primary skill drain rate.
+
+It is generally accepted to set your `stop_on` to be skills that lock in a sufficient amount of time while also training any other incidentals you wish, and then setting your `training_manager_priority_skills` to skills that drain in such a time that allows your `crossing_training` list to successfully iterate at least once while still preventing all combat skills from completely draining (at least, from staying completely drained for too long).
+
+Furthermore, using these settings allows one to maintain some semblance of control over time spent in combat against creatures the character has soft-capped. For example, soft-capping Evasion as a Survival primary happens frequently. So, setting your `stop_on` to Evasion will mean you will never leave combat without manual intervention (assuming `:duration` is not set). 
+
+Thus, set `stop_on` to skills that train to mind lock quickly, but not so quickly that your other combat skills suffer.
+
+This is on a character-by-character basis, and will require continual upkeep and maintenance to ensure optimal timings.
