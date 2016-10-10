@@ -135,23 +135,23 @@ Combined with our `stop_on` list, here is what is happening:
 ### Optimizing Combat Versus Crossing Training Time
 Given the differences in absorption time across skill sets, configuring your `stop_on` and `training_manager_priority_skills` can have a large impact on time spent in and out of combat. Consider the following two examples of a Warrior Mage (Primary:Magic - Secondary:Weapons,Lore - Tertiary:Survival,Armor).
 
-stop_on:
-- Targeted Magic
-- Debilitation
-
-training_manager_priority_skills:
-- Plate Armor
-- Evasion
+    stop_on:
+    - Targeted Magic
+    - Debilitation
+    
+    training_manager_priority_skills:
+    - Plate Armor
+    - Evasion
 
 ...versus...
 
-stop_on:
-- Plate Armor
-- Evasion
-
-training_manager_priority_skills:
-- Targeted Magic
-- Debilitation
+    stop_on:
+    - Plate Armor
+    - Evasion
+    
+    training_manager_priority_skills:
+    - Targeted Magic
+    - Debilitation
 
 What will be the difference? In the first grouping, time spent in combat will be very low due to magic skills locking very quickly, whereas time spent out of combat will be very long since tertiary skills drain so slowly.
 
