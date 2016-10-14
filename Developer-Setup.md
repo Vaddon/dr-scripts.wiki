@@ -5,6 +5,7 @@
 The general idea is to fork this repository, create a branch, make your changes, make a pull request and have your code reviewed.
 
 ## Install Wine
+Reference: https://wiki.winehq.org/Ubuntu
 ```
 sudo dpkg --add-architecture i386 
 sudo add-apt-repository ppa:wine/wine-builds
