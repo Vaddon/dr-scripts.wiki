@@ -13,6 +13,8 @@ sudo apt-get update
 sudo apt-get install --install-recommends winehq-devel
 ```
 
+This isn't developer related, but the development version of Wine will fix some annoying errors related to running Stormfront in Linux.
+
 ## Install lich
  
  Follow the instructions from https://lichproject.org/download.html
