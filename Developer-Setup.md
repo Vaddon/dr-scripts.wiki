@@ -1,5 +1,7 @@
 # Setting up your lich developer environment using the terminal
 
+This guide assumes you are running Ubuntu some variant (Mint). If not your results may vary.
+
 ## Workflow
 
 The general idea is to fork this repository, create a branch, make your changes, make a pull request and have your code reviewed.
