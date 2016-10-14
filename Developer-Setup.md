@@ -6,7 +6,7 @@ This guide assumes you are running Ubuntu or some variant (Mint). If not your re
 
 The general idea is to fork this repository, create a branch, make your changes, make a pull request and have your code reviewed.
 
-## Install Wine
+## Optional: Install Wine-Development
 Reference: https://wiki.winehq.org/Ubuntu
 ```
 sudo dpkg --add-architecture i386 
@@ -16,6 +16,21 @@ sudo apt-get install --install-recommends winehq-devel
 ```
 
 This isn't developer related, but the development version of Wine will fix some annoying errors related to running Stormfront in Linux.
+
+## Optional: Install RVM
+Reference: https://rvm.io/
+
+This is useful for managing multiple versions of Ruby. Lich uses a relatively old version of Ruby, so it may be useful to install RVM so you can easily install multiple ruby versions as well as set which is the default.
+Set your terminal to "Run command as a login shell". This is done in "Edit|Profile Preferences" on gnome-terminal.
+```
+gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+\curl -sSL https://get.rvm.io | bash -s stable
+```
+Open a new terminal
+```
+rvm install 2.0.0
+rvm --default use 2.0.0
+```
 
 ## Install lich
  
