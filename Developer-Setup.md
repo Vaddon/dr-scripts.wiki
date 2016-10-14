@@ -33,9 +33,7 @@ To check your remotes: `git remote -v`
 
 ## Symlink your cloned repository to your lich scripts folder
 
- Back up your profiles folder by renaming it: `mv profiles profiles-backup`
-
- Delete your profiles directory: `rm -r profiles` 
+ Back up your profiles folder by renaming it: `mv profiles profiles-backup` 
 
  Use the provided scripts `create_symlinks.sh` or `create_symlinks.bat`. Instructions for doing this manually are forthcoming.
 
