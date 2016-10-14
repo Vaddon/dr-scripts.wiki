@@ -4,6 +4,14 @@
 
 The general idea is to fork this repository, create a branch, make your changes, make a pull request and have your code reviewed.
 
+## Install Wine
+```
+sudo dpkg --add-architecture i386 
+sudo add-apt-repository ppa:wine/wine-builds
+sudo apt-get update
+sudo apt-get install --install-recommends winehq-devel
+```
+
 ## Install lich
  
  Follow the instructions from https://lichproject.org/download.html
