@@ -34,6 +34,12 @@ The general idea is to fork this repository, create a branch, make your changes,
 
  Use the provided scripts `create_symlinks.sh` or `create_symlinks.bat`. Instructions for doing this manually are forthcoming.
 
+ Symlink your character profiles into profiles directory that the script created: 
+```
+cd profiles
+ln -s ../profiles-backup/MyCharacterName*
+```
+
 ## Run DR and toggle the development environment
 
  ```
