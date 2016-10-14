@@ -28,6 +28,10 @@ The general idea is to fork this repository, create a branch, make your changes,
 
 ## Symlink your cloned repository to your lich scripts folder
 
+ Back up your profiles folder by renaming it: `mv profiles profiles-backup`
+
+ Delete your profiles directory: `rm -r profiles` 
+
  Use the provided scripts `create_symlinks.sh` or `create_symlinks.bat`. Instructions for doing this manually are forthcoming.
 
 ## Run DR and toggle the development environment
