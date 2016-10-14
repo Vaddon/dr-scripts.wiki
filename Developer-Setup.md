@@ -1,6 +1,6 @@
 # Setting up your lich developer environment using the terminal
 
-This guide assumes you are running Ubuntu some variant (Mint). If not your results may vary.
+This guide assumes you are running Ubuntu or some variant (Mint). If not your results may vary.
 
 ## Workflow
 
