@@ -16,7 +16,9 @@ The general idea is to fork this repository, create a branch, make your changes,
 
 ## Clone the repository to your local machine
 
- Cloning creates a local copy of a remote repository. Run `git clone git@github.com:YOURUSERNAME/dr-scripts.git` in whatever directory you like.
+ Cloning creates a local copy of a remote repository. Run `git clone git@github.com:YOURUSERNAME/dr-scripts.git` in whatever directory you like. 
+
+Alternatively, you can use https: `git clone https://github.com/YOURUSERNAME/dr-scripts.git`
 
 Its highly suggested that you do not commit anything to the master branch and just use it to fetch updates.
 
