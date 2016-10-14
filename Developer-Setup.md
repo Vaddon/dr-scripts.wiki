@@ -20,9 +20,14 @@ The general idea is to fork this repository, create a branch, make your changes,
 
 ## Add this repository as a remote repository
 
- `git remote add upstream git@github.com:rpherbig/dr-scripts.git`
+```
+cd dr-scripts
+git remote add upstream git@github.com:rpherbig/dr-scripts.git
+```
 
- You will fetch updates from this repository and merge them to your fork
+You will fetch updates from this repository and merge them to your fork
+
+To check your remotes: `git remote -v`
 
  Read about adding a remote repository here: https://help.github.com/articles/adding-a-remote/
 
