@@ -73,18 +73,6 @@ To check your remotes: `git remote -v`
 
  Read about adding a remote repository here: https://help.github.com/articles/adding-a-remote/
 
-## Symlink your cloned repository to your lich scripts folder
-
- Back up your profiles folder by renaming it: `mv profiles profiles-backup` 
-
- Use the provided scripts `create_symlinks.sh` or `create_symlinks.bat`. Instructions for doing this manually are forthcoming.
-
- Symlink your character profiles into profiles directory that the script created: 
-```
-cd profiles
-ln -s ../profiles-backup/MyCharacterName*
-```
-
 ## Run DR and toggle the development environment
 
  ```
@@ -94,6 +82,18 @@ ln -s ../profiles-backup/MyCharacterName*
  --- Lich: exec1 has exited.
  ```
  This will disable script updates and you will have to update using `git fetch upstream` and `git merge upstream/master`
+
+## Symlink your cloned repository to your lich scripts folder
+
+ Back up your profiles folder by renaming it: `mv profiles profiles-backup` 
+
+ Use the provided scripts `create_symlinks.sh` or `create_symlinks.bat`. Instructions for doing this manually are forthcoming.
+
+ Symlink your character profiles into profiles directory that the script created: 
+```
+cd profiles
+ln -s ../profiles-backup/MyCharacterName-* .
+```
 
 ## Create a branch
 
