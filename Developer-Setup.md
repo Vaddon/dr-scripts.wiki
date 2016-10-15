@@ -73,7 +73,10 @@ To check your remotes: `git remote -v`
 
  Read about adding a remote repository here: https://help.github.com/articles/adding-a-remote/
 
-## Run DR and toggle the development environment
+## Run DR and Install Dependency
+See instructions elsewhere on this wiki for this
+
+## Toggle the development environment
 
  ```
  >;e toggle_developer_mode
