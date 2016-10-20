@@ -1,3 +1,13 @@
+# ATTENTION
+
+There is currently an issue with a missing cert that comes with Ruby's package manager. If you see either of the following two errors when installing lich or running dependency for the first time please follow the [[instructions here|Solving-RubyGems-Error]] to resolve the error.
+
+`--- Lich: error: Could not find a valid gem 'rest-firebase' (~> 1.1.0) locally or in a repository`
+
+`Unable to download data from https://rubygems.org/ - SSL_connect returned=1 errno=0 state=SSLv3 read server certificate B: certificate verify failed`
+
+# ATTENTION
+
 ## Getting started
 Here are the instructions for getting started using our scripts. We hope to automate some of these steps soon. These should all be onetime steps.
 
