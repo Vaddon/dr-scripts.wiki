@@ -1,6 +1,9 @@
 # Specific YAML Configurations
 
 ## Items that transform into weapons
+
+This example illustrates how to use a worn steel tailband which transforms into a steel katavdar
+
 ```
 weapon_training:
   Heavy Thrown: steel katavdar
