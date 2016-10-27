@@ -23,15 +23,15 @@ Before Lich can determine which weapons to use while hunting, what armor to wear
 
 Each item you wish to list (armor, weapons, brawling gear, shields) should include its own grouping of the following options under your `gear` setting.
 
-    :adjective: cloth
-    :name: hood
-    :is_leather: true
-    :hinders_lockpicking: true
-    :is_worn: true
+    - :adjective: cloth
+      :name: hood
+      :is_leather: true
+      :hinders_lockpicking: true
+      :is_worn: true
 
-    :adjective: short
-    :name: sword
-    :is_leather: false
+    - :adjective: short
+      :name: sword
+      :is_leather: false
 
 Any option not included will default to off, or false. Examples can be found in any number of character YAMLs.
 
@@ -195,7 +195,7 @@ Now we have a YAML that will, at minimum, hunt for 60 minutes (or until certain 
     - Warding
 
     gear:
-      :adjective: cloth
+    - :adjective: cloth
       :name: hood
       :is_leather: true
       :hinders_lockpicking: true
@@ -203,7 +203,7 @@ Now we have a YAML that will, at minimum, hunt for 60 minutes (or until certain 
 
       ...rest of gear...
       
-      :adjective: short
+    - :adjective: short
       :name: sword
       :is_leather: false
 
