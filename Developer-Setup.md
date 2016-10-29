@@ -36,6 +36,8 @@ rvm --default use 2.0.0
  Reference: https://lichproject.org/download.html
 
 Its probably best to follow the directions in the above reference, but the following is provided assuming you installed RVM and Wine-development
+
+Open a new terminal
 ```
 gem install sqlite3 
 gem install gtk2 -v 3.0.7
