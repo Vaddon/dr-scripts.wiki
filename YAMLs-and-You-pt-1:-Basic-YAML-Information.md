@@ -60,3 +60,5 @@ If you took the time to browse the [Lich script repository](https://elanthipedia
 **Your YAML stores all settings for all scripts used by Lich.**
 
 So while a complete YAML might seem overwhelming, it is merely a collection of much smaller sections.
+
+[[Continue to page 2]](https://github.com/rpherbig/dr-scripts/wiki/YAMLs-and-You-pt-2:-Creating-Your-Own-YAML)
