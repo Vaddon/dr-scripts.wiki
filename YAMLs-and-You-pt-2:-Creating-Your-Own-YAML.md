@@ -214,3 +214,5 @@ Now we have a YAML that will, at minimum, hunt for 60 minutes (or until certain 
       stealing: []
 
 Our completed example YAML does not appear in the same order as the documentation suggests. Order of each group does not matter, only that each individual piece of a section remains together!
+
+[[Continue to page 3]](https://github.com/rpherbig/dr-scripts/wiki/YAMLs-and-You-pt-3:-Intermediate-Character-YAML-Concepts)
