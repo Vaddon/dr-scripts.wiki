@@ -16,9 +16,9 @@ Supported keys:
 * `Stealth`: hide until hidden, then stalk
 
 ## Barbarian ONLY:
-* `Research Augmentation`: meditate research <barb_research_skills: ability>
-* `Research Warding`: meditate research <barb_research_skills: ability>
-* `Research Debilitation`: meditate research <barb_research_skills: ability>
+* `Research Augmentation`: meditate research skill
+* `Research Warding`: meditate research skill
+* `Research Debilitation`: meditate research skill
 
 Barb Meditate Research was introduced in Magic 3.1. You need to set up skills in your YAML as such:
 >   barb_research_skills:
