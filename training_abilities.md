@@ -15,7 +15,7 @@ Supported keys:
 * `Khri Prowess`: khri prowess
 * `Stealth`: hide until hidden, then stalk
 
-BARB ONLY:
+Barbarian ONLY:
 * `Research Augmentation`: meditate research <barb_research_skills: ability>
 * `Research Warding`: meditate research <barb_research_skills: ability>
 * `Research Debilitation`: meditate research <barb_research_skills: ability>
