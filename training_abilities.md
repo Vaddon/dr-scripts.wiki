@@ -15,7 +15,7 @@ Supported keys:
 * `Khri Prowess`: khri prowess
 * `Stealth`: hide until hidden, then stalk
 
-Barbarian ONLY:
+#Barbarian ONLY:
 * `Research Augmentation`: meditate research <barb_research_skills: ability>
 * `Research Warding`: meditate research <barb_research_skills: ability>
 * `Research Debilitation`: meditate research <barb_research_skills: ability>
@@ -26,7 +26,7 @@ Barb Meditate Research was introduced in Magic 3.1. You need to set up skills in
     Debilitation: earthquake
     Augmentation: monkey
 
-For each key, these sub-settings are deprecated and should not be used:
+#For each key, these sub-settings are deprecated and should not be used:
 * `check`: The skill for which this key will gain experience. Used to de-prioritize skills which are already mindlocked.
 * `cooldown`: The cooldown, in seconds, before this ability can be used again.
 
