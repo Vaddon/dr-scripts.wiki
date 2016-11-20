@@ -21,7 +21,7 @@ Supported keys:
 * `Research Debilitation`: meditate research skill
 
 Barb Meditate Research was introduced in Magic 3.1. You need to set up skills in your YAML as such:  
-  barb_research_skills:  
+  barb_research_skills:
      Warding: turtle  
      Debilitation: earthquake  
      Augmentation: monkey  
