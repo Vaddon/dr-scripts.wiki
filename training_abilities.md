@@ -21,10 +21,10 @@ Barbarian ONLY:
 * `Research Debilitation`: meditate research <barb_research_skills: ability>
 
 Barb Meditate Research was introduced in Magic 3.1. You need to set up skills in your YAML as such:
-`barb_research_skills:`
-  `Warding: turtle`
-  `Debilitation: earthquake`
-  `Augmentation: monkey`
+  barb_research_skills:
+    Warding: turtle
+    Debilitation: earthquake
+    Augmentation: monkey
 
 For each key, these sub-settings are deprecated and should not be used:
 * `check`: The skill for which this key will gain experience. Used to de-prioritize skills which are already mindlocked.
