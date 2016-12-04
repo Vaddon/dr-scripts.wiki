@@ -1,6 +1,7 @@
 Assuming you've seen the following error message 
 
 `--- Lich: error: Could not find a valid gem 'rest-firebase' (~> 1.1.0) locally or in a repository`
+
 `Unable to download data from https://rubygems.org/ - SSL_connect returned=1 errno=0 state=SSLv3 read server certificate B: certificate verify failed`
 
 This guide should walk you through resolving this issue.
