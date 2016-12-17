@@ -6,7 +6,7 @@ While looking through example YAMLs in the Lich profile directory (or in the [pr
 **N.B.** This document assumes a certain level of game knowledge. If you have questions pertaining to the game itself, please see [Elanthipedia](https://elanthipedia.play.net/Main_Page) and specifically the [new player guide](https://elanthipedia.play.net/Category:New_player_guides) for your chosen guild.
 
 ### Before we continue...
-Due to the formatting requirements articulated in the next section, you will likely require a more robust and YAML-friendly text editor over Notepad or Microsoft Word. A large portion of the Lich community uses Notepad++ or Sublime.
+Due to the formatting requirements articulated in the next section, you will likely require a more robust and YAML-friendly text editor over Notepad or Microsoft Word. A large portion of the Lich community uses [Notepad++](https://notepad-plus-plus.org/) or [Sublime](https://www.sublimetext.com/).
 
 You will need to know [how to convert spaces to tabs in Notepad++](https://stackoverflow.com/questions/455037/convert-tabs-to-spaces-in-notepad) or [how to convert spaces to tabs in Sublime](https://css-tricks.com/changing-spaces-tabs-sublime-text/).
 
