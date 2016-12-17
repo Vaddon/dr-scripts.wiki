@@ -43,6 +43,8 @@ Example:
 
 Breaking down a YAML into sections often makes handling the information more manageable.
 
+**Any attribute left blank or removed entirely will default to false or off or whatever is contextually sensible.**
+
 ### YAML Strings and Values
 How would I know what is a valid `:zone:` for `hunting_info`? How would I know that `d#` means dance threshold, or that such a thing even exists?
 
