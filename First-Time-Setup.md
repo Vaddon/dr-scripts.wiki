@@ -3,7 +3,6 @@ Here are the instructions for getting started using our scripts. We hope to auto
 
 1. `;repos download dependency.lic`
     * 'dependency.lic' is the the script that will download and keep up-to-date all of the rest of our scripts
-    * Do **NOT** download any other scripts from ;repository unless someone tells you to, some of them conflict with our scripts.
 1. `;trust dependency`
     * This lets the trusted script make files on your hard drive and download stuff from the internet - make sure you trust us before running this command
 1. `;dependency install`
