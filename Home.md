@@ -10,4 +10,10 @@
 
 [[List of All UserVars]] - a list of the UserVars used by these scripts
 
+Interested in developing for dr-scripts?
+
+[[Developer Setup]] - Get your development environment setup (Currently only documents Linux; Windows/Mac documentation is encouraged!)
+
+[Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide) - Suggested reading
+
 If you have some feedback or suggestions, please contact us in-game or [open a pull request](https://github.com/rpherbig/dr-scripts/pulls). We look forward to hearing from you!
