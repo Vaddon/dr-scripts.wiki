@@ -18,4 +18,6 @@ Interested in developing for dr-scripts?
 
 [Rubocop](https://github.com/bbatsov/rubocop) - Automatic style checking and correction program. Use `rubocop -a` in your dr-scripts directory to have rubocop autocorrect all scripts. 
 
+[Guide to forking, branches, and pull requests in github!](https://gist.github.com/Chaser324/ce0505fbed06b947d962)
+
 If you have some feedback or suggestions, please contact us in-game or [open a pull request](https://github.com/rpherbig/dr-scripts/pulls). We look forward to hearing from you!
