@@ -7,7 +7,6 @@ Here are the instructions for getting started using our scripts. We hope to auto
     * This lets the trusted script make files on your hard drive and download stuff from the internet - make sure you trust us before running this command
 1. `;dependency install`
     * This downloads all of our scripts (and backs up any you had locally with the same name)
-    * Did this step not work? Scroll up to the ATTENTION section at the top of this page for help.
     * This made a new folder called profiles inside the script directory and copied in some default character profiles
     * Profiles holds a collection of YAML files.
     * See [[Introduction-to-Character-Settings]] for more information on what YAML files are.
