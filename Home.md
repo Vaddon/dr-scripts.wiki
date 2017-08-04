@@ -20,4 +20,6 @@
 
 [[Developer Setup]] - Get your development environment setup (Currently only documents Linux; Windows/Mac documentation is encouraged!)
 
+***
+
 If you have some feedback or suggestions, please contact us in-game or [open a pull request](https://github.com/rpherbig/dr-scripts/pulls). We look forward to hearing from you!
