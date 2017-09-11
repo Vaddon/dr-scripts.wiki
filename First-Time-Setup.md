@@ -1,7 +1,7 @@
 ## Getting started
 Here are the instructions for getting started using our scripts. We hope to automate some of these steps soon. These should all be onetime steps.
 
-1. `;repos download dependency.lic`
+1. `;repository download dependency.lic`
     * 'dependency.lic' is the the script that will download and keep up-to-date all of the rest of our scripts
 1. `;trust dependency`
     * This lets the trusted script make files on your hard drive and download stuff from the internet - make sure you trust us before running this command
