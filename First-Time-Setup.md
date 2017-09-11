@@ -10,8 +10,8 @@ Here are the instructions for getting started using our scripts. We hope to auto
     * This made a new folder called profiles inside the script directory and copied in some default character profiles
     * Profiles holds a collection of YAML files.
     * See [[Introduction-to-Character-Settings]] for more information on what YAML files are.
-1. Dependency is now set up and has downloaded all of our scripts, you do not need to use ;repos to access any of our scripts, and you won't need to ;trust any other scripts.
-1. `;e use_lich_fork` use this command while in game to switch over to the fork with many fixes , including ;go2 ones specific to DR, fixing cleric issues, and adding other front end support.
+1. Dependency is now set up and has downloaded all of our scripts, you do not need to use `;repository` to access any of our scripts, and you won't need to `;trust` any other scripts.
+1. `;e use_lich_fork` use this command while in game to switch over to the fork with many fixes , including `;go2` ones specific to DR, fixing cleric issues, and adding other front end support.
 1. We have some sample config files in the Lich/scripts/profiles/ directory, the same location as base.yaml. Make sure to rename the file to match your character if you'd like to use one:
     * Barbarian: SampleBarbarian-setup.yaml
     * Bard: SampleBard-setup.yaml
