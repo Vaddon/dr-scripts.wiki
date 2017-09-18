@@ -23,6 +23,31 @@ Add the data for Manifest Force to the `prehunt_buffs` set now and try it out.
 
 `prehunt_buffs` is an example of a set used by another script. `;hunting-buddy` casts the spells in `prehunt_buffs` before it takes you hunting. 
 
+You can make up your own set names to use with `;buff`. For example:
+```yaml
+waggle_sets:
+  default:
+    Manifest Force:
+      mana: 10
+      cambrinth:
+      - 10
+    Lay Ward:
+      mana: 10
+      cambrinth:
+      - 10
+      - 10
+  prehunt_buffs:
+    Manifest Force:
+      mana: 10
+      cambrinth:
+      - 10
+  perception:
+    Clear Vision:
+      mana: 20   
+```
+
+Now I can run `;buff perception` to cast any spells I list in the `perception` set.
+
 # Waggle sets used by other scripts
 | Set Name      | Used by Scripts | Description                                                   |
 |---------------|-----------------|---------------------------------------------------------------|
