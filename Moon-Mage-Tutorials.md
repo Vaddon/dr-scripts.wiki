@@ -56,11 +56,15 @@ astrology_training:
 
 The above list will do the following in order: make an observation, use read the ripples, predict events, predict the weather, perceive the moons, and walk the astral plane. This is entirely too much, but just an example of all the possible options.
 
+#### Using divination tools
+Nothing here yet... currently only bones are supported.
+
 ### Training astrology via astral walking
 Nothing here yet...
 ### Training astrology with Read the Ripples
 * Make sure RtR and Piercing Gaze are in your `astrology` spell set. 
 * Add `rtr` to the `astrology_training` list.
+
 
 If you don't have an `astrology_training` list as shown above, then you'll need to make one. 
 
@@ -73,5 +77,13 @@ astrology_training:
 - moons
 ```
 
-### Using divination tools
-Nothing here yet...
+## Traveling using the astral plane
+
+This is supported via the `;bescort` script and requires no configuration. The usage is `;bescort ways <destination>`. To see the possible destinations, run `;bescort ways` without the destination argument.
+
+### Below 100th circle
+If you do not possess the 100th circle ability yet, then you will need to stand infront of a grazhir shard before running `;bescort`. Most of the shards are tagged with 'grazhir' so you can use `;go2 grazhir` to walk to the nearest one.
+
+### Above 100th circle
+The script will enter the ways from anywhere by casting grazhir. Just run the script to start walking.
+
