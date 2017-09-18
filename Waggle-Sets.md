@@ -53,4 +53,5 @@ Now I can run `;buff perception` to cast any spells I list in the `perception` s
 |---------------|-----------------|---------------------------------------------------------------|
 | astrology     | astrology       | List of buffs to casting before and during astrology training |
 | attunement    | attunement      | Buffs to cast before power-walking                            |
+| default       | buff            | Default waggle set used by ;buff with no arguments            |
 | prehunt_buffs | hunting-buddy   | Buffs to cast before hunting                                  |
