@@ -31,7 +31,25 @@ Please note that `PercMana` is not the same as `Perc` which the other guilds use
 Nothing here yet...
 
 ## Astrology training
+### Configuring
+
+Astrology training uses a waggle set called `astrology`. You'll need to make one to use the `;astrology` script with any effectiveness. Follow the tutorial on [[Waggle Sets]] if you've never set one up before. As a bare minimum, you will want Piercing Gaze in that set. Other useful spells include: Aura Sight, Read the Ripples, Destiny Cipher, and Clear Vision.
+
+You can optionally define a training routine if you want to do something like use Read the Ripples, predict events, or walk the astral plane. To do this make a list called `astrology_training`
+```yaml
+astrology_training:
+- observe
+- rtr
+- events
+- weather
+- moons
+- ways
+```
+
+The above list will do the following in order: make an observation, use read the ripples, predict events, predict the weather, perceive the moons, and walk the astral plane. This is entirely too much, but just an example of all the possible options.
 
 ### Training astrology via astral walking
 
 ### Training astrology with Read the Ripples
+* Make sure RtR and Piercing Gaze are in your `astrology` spell set. 
+* Add `rtr` to the `astrology_training` list.
