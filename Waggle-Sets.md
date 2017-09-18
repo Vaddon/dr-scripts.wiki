@@ -1,4 +1,4 @@
-Waggle sets is a set of spell data sets in your YAML settings file. Many scripts refer to this data to know which spells to cast and you can individually cast a waggle set by using the `;buff` script followed by the set name, e.g. `;waggle astrology` to cast the astrology waggle set. 
+Waggle sets is a set of spell data sets in your YAML settings file. Many scripts refer to this data to know which spells to cast. You can individually cast a waggle set by using the `;buff` script followed by the set name, e.g. `;buff astrology` to cast the astrology waggle set. 
 
 # Creating your first set
 Start by adding the following to your settings file:
@@ -17,7 +17,7 @@ waggle_sets:
       - 10
   prehunt_buffs:
 ```
-Lets test it out in-game. Release the spell if its active (release maf in the above case) and run the `;buff` script with no arguments. This should cast the Manifest Force spell. The `default` waggle set is used whenever the `;buff` is called without arguments. When you want to cast another set with `;buff` include the set name, so `;buff prehunt_buffs` would cast the prehunt_buffs set.
+Lets test it out in-game. Release the spell if its active (release maf in the above case) and run the `;buff` script with no arguments. This should cast the Manifest Force spell. The `default` waggle set is used whenever the `;buff` script is ran without arguments. When you want to cast another set with `;buff`, include the set name. ;buff prehunt_buffs` would cast the `prehunt_buffs` set.
 
 Add the data for Manifest Force to the `prehunt_buffs` set now and try it out.
 
@@ -46,7 +46,7 @@ waggle_sets:
       mana: 20   
 ```
 
-Now I can run `;buff perception` to cast any spells I list in the `perception` set.
+Now you can run `;buff perception` to cast any spells listed in the `perception` set.
 
 # Waggle sets used by other scripts
 | Set Name      | Used by Scripts | Description                                                   |
