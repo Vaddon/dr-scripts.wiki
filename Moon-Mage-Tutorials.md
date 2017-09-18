@@ -18,7 +18,8 @@ Invocation of the Spheres:
 
 The list called `stats` is specific to this spell. This is a list of stats you want to buff, in order. So, in this example the spell will attempt to cast on an agility buffing planet. If no planet is out that buffs agility, then it will try for a discipline planet. 
 
-## Training abilities in combat
+## Combat
+### Training abilities in combat
 You can train attunement and astrology with the following settings
 ```
 training_abilities:
@@ -27,15 +28,22 @@ training_abilities:
 ```
 Please note that `PercMana` is not the same as `Perc` which the other guilds use. `Perc` does not work via the scripts for Moon Mages. Also note that astrology is trained via predict weather, which teaches terribly or not at all beyond ~200 ranks.
 
-## Using moon weapons in combat
+### Using moon weapons in combat
 Nothing here yet...
 
-## Astrology training
-### Configuring
+## Astrology
+
+Astrology training is done via the `;astrology` script.
+
+### Configuring the script
+
+#### Setting up the spells
 
 Astrology training uses a waggle set called `astrology`. You'll need to make one to use the `;astrology` script with any effectiveness. Follow the tutorial on [[Waggle Sets]] if you've never set one up before. As a bare minimum, you will want Piercing Gaze in that set. Other useful spells include: Aura Sight, Read the Ripples, Destiny Cipher, and Clear Vision.
 
-You can optionally define a training routine if you want to do something like use Read the Ripples, predict events, or walk the astral plane. To do this make a list called `astrology_training`
+#### Defining a custom training routine
+
+You can optionally define a custom training routine if you want to do something other than the default routine (like use Read the Ripples, predict events, or walk the astral plane). To do this make a list called `astrology_training`
 ```yaml
 astrology_training:
 - observe
