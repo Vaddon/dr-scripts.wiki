@@ -58,6 +58,7 @@ Now you can run `;buff perception` to cast any spells listed in the `perception`
 
 # Spell settings
 The following spell settings can be used. If a value is left out of your spell data, then it is filled in with the default value. For example, you can leave out the `abbrev` setting and let it be filled in by the script.
+
 | Setting   | Description                                                           | Default Value              |
 |-----------|-----------------------------------------------------------------------|----------------------------|
 | mana      | Mana amount used in preparing the spell                               | Minimum Prep               |
