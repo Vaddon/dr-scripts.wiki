@@ -1,8 +1,10 @@
 # DR-Scripts Tutorials
 
-To get started with using dr-scripts, start with the introduction tutorial: [YAML and You](https://github.com/rpherbig/dr-scripts/wiki/YAMLs-and-You-pt-1:-Basic-YAML-Information). If you're trying to configure a script, see the script settings documentation here: [Lich Script Documentation](https://elanthipedia.play.net/Lich_script_repository)
+## Beginners
+To get started with using dr-scripts, start with the introduction tutorial: [YAML and You](https://github.com/rpherbig/dr-scripts/wiki/YAMLs-and-You-pt-1:-Basic-YAML-Information). 
 
+To become familiar with individual script settings see the [Lich Script Documentation](https://elanthipedia.play.net/Lich_script_repository) for a comprehensive list and brief description.
 ## Guild Tutorials
-Nothing here yet...
+[[Moon Mage Tutorials]]
 ## Crafting Tutorials
 Nothing here yet...
