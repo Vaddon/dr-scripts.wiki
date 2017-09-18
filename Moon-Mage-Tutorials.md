@@ -57,7 +57,7 @@ astrology_training:
 The above list will do the following in order: make an observation, use read the ripples, predict events, predict the weather, perceive the moons, and walk the astral plane. This is entirely too much, but just an example of all the possible options.
 
 ### Training astrology via astral walking
-
+Nothing here yet...
 ### Training astrology with Read the Ripples
 * Make sure RtR and Piercing Gaze are in your `astrology` spell set. 
 * Add `rtr` to the `astrology_training` list.
@@ -72,3 +72,6 @@ astrology_training:
 - rtr
 - moons
 ```
+
+### Using divination tools
+Nothing here yet...
