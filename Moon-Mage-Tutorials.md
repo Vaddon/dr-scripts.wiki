@@ -53,3 +53,5 @@ The above list will do the following in order: make an observation, use read the
 ### Training astrology with Read the Ripples
 * Make sure RtR and Piercing Gaze are in your `astrology` spell set. 
 * Add `rtr` to the `astrology_training` list.
+
+If you don't have an `astrology_training` list as shown above, then you'll need to make one. If you add `observe` before `rtr` then you will get a 'free' observation as RtR resets this observation timer once its cast. RtR, observe, and moons are more than enough to mind a moon mage.
