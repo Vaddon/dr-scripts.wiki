@@ -10,6 +10,8 @@
 
 [[List of All UserVars]] - a list of the UserVars used by these scripts
 
+[[DR-Scripts Tutorials]] - Player written guides for using and making the most out of these scripts
+
 ### Interested in developing for dr-scripts?
 
 [Guide to forking, branches, and pull requests in github!](https://gist.github.com/Chaser324/ce0505fbed06b947d962)
