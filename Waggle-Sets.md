@@ -55,6 +55,7 @@ Now you can run `;buff perception` to cast any spells listed in the `perception`
 | attunement    | attunement      | Buffs to cast before power-walking                            |
 | default       | buff            | Default waggle set used by ;buff with no arguments            |
 | prehunt_buffs | hunting-buddy   | Buffs to cast before hunting                                  |
+| zombie        | combat-trainer  | Spells related to necromancer arisen zombies. Not meant to be called via ;buff |
 
 # Spell settings
 The following spell settings can be used. If a value is left out of your spell data, then it is filled in with the default value. For example, you can leave out the `abbrev` setting and let it be filled in by the script.
