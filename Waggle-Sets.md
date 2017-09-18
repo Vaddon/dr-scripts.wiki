@@ -69,4 +69,4 @@ The following spell settings can be used. If a value is left out of your spell d
 | prepare   | Command used to prepare the spell (e.g. prepare)                      | Varies by spell            |
 | cast      | What to cast the spell at (e.g. cast katamba)                         | cast                       |
 | prep_time | Number of seconds to wait before casting. A value of 1 will snap cast | None                       |
-|           |                                                                       |                            |
+| cyclic    | set to `true` if the spell is cyclic                                  | `true` if the spell is cyclic                           |
