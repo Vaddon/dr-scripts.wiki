@@ -17,3 +17,12 @@ Invocation of the Spheres:
 ```
 
 The list called `stats` is specific to this spell. This is a list of stats you want to buff, in order. So, in this example the spell will attempt to cast on an agility buffing planet. If no planet is out that buffs agility, then it will try for a discipline planet. 
+
+## Training abilities in combat
+You can train attunement and astrology with the following settings
+```
+training_abilities:
+  PercMana: 60
+  Astrology: 300
+```
+Please note that `PercMana` is not the same as `Perc` which the other guilds use. `Perc` does not work via the scripts for Moon Mages. Also note that astrology is trained via predict weather, which teaches terribly or not at all beyond ~200 ranks.
