@@ -55,3 +55,17 @@ Now you can run `;buff perception` to cast any spells listed in the `perception`
 | attunement    | attunement      | Buffs to cast before power-walking                            |
 | default       | buff            | Default waggle set used by ;buff with no arguments            |
 | prehunt_buffs | hunting-buddy   | Buffs to cast before hunting                                  |
+
+# Spell settings
+The following spell settings can be used. If a value is left out of your spell data, then it is filled in with the default value. For example, you can leave out the `abbrev` setting and let it be filled in by the script.
+| Setting   | Description                                                           | Default Value              |
+|-----------|-----------------------------------------------------------------------|----------------------------|
+| mana      | Mana amount used in preparing the spell                               | Minimum Prep               |
+| cambrinth | A list of mana amounts to charge cambrinth with                       | None                       |
+| abbrev    | Spell abbreviation                                                    | Spell abbreviation         |
+| skill     | Magic skill used by spell (e.g. Warding)                              | Magic Skill                |
+| recast    | Minutes left on spell timer before spell is recast                    | Varies by spell, usually 1 |
+| prepare   | Command used to prepare the spell (e.g. prepare)                      | Varies by spell            |
+| cast      | What to cast the spell at (e.g. cast katamba)                         | cast                       |
+| prep_time | Number of seconds to wait before casting. A value of 1 will snap cast | None                       |
+|           |                                                                       |                            |
