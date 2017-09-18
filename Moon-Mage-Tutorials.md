@@ -26,3 +26,12 @@ training_abilities:
   Astrology: 300
 ```
 Please note that `PercMana` is not the same as `Perc` which the other guilds use. `Perc` does not work via the scripts for Moon Mages. Also note that astrology is trained via predict weather, which teaches terribly or not at all beyond ~200 ranks.
+
+## Using moon weapons in combat
+Nothing here yet...
+
+## Astrology training
+
+### Training astrology via astral walking
+
+### Training astrology with Read the Ripples
