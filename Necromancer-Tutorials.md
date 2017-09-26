@@ -2,7 +2,7 @@
 ## Combat
 ### Healing in Combat
 Here are some useful settings for using Devour in combat. This will properly prepare a corpse for consumption and cast Devour until you are free of wounds visible on HEALTH. You can replace Consume Flesh here, but it will only be cast once per corpse.
-```
+```yaml
 stop_hunting_if_bleeding: false  
 necromancer_healing:  
   Devour:  
@@ -13,7 +13,7 @@ necromancer_healing:
 ```
 ### Harvesting in Combat
 This will first PRESERVE then HARVEST corpses. It will discard any material harvested below mediocre quality, and check the container for material, stowing if less than the number indicated is found.
-```
+```yaml
 Thanatology:
   ritual_type: harvest
   heal: true
