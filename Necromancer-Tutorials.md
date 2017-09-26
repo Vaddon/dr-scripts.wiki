@@ -17,6 +17,9 @@ waggle_sets:
 ## Paranoia Mode
 Chill...
 ### Training Attunement
+
+Attunement gets trained with the `;attunement` script or with `- Attunement` listed in your crossing-training skills list. It powerwalks in town (usually).
+
 You can define your own attunement rooms for power walking. Make a list of room id's to have the attunement training script walk you through them.
 ```yaml
 attunement_rooms:                 
