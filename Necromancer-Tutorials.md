@@ -21,7 +21,7 @@ Thanatology:
   harvest_container: back   
   harvest_count: 5
 ```    
-#### Training Thanatology Efficiently
+### Training Thanatology Efficiently
 Use the cycle setting in `ritual_type`. This chooses between 'dissect', 'harvest' and 'preserve' depending on the mindstate of First Aid and Skinning. If both are nearly mind locked then preserve is done.
 
 ```yaml
@@ -33,10 +33,11 @@ Thanatology:
   harvest_count: 5
 ```    
 
-### Zombies
+### Using Zombies
 Using a zombie requires a waggle set called 'zombie' and some settings under the `zombie` heading in your settings file. If you have no idea about waggle sets then look at [[Waggle Sets]] for a tutorial.
+
 #### Defining the Spells
-You need a waggle set called 'zombie'. It needs to contain the CfB spell.
+You need a waggle set called 'zombie'. It needs to contain the CfB spell. In the future this might contain spells like Reverse Putrecation
 ```yaml
 waggle_sets:
   zombie:
@@ -44,6 +45,15 @@ waggle_sets:
       mana: 30         
       cambrinth:       
       - 32             
+```
+
+#### Defining Zombie Settings
+```yaml
+zombie:                  
+  make: false            # Make a zombie during combat? Uses CfB settings from the zombie spell set.
+  summon: false          # Summon zombie during combat? 
+  stance: offense        # Zombie stance to set once summoned
+  behavior: aggressive   # Zombie behavior to set once summoned
 ```
 ## Non-combat
 ### Training Attunement
