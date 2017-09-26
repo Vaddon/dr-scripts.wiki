@@ -21,6 +21,17 @@ Thanatology:
   harvest_container: back   
   harvest_count: 5
 ```    
+#### Training Thanatology Efficiently
+Use the cycle setting in `ritual_type`. This chooses between 'dissect', 'harvest' and 'preserve' depending on the mindstate of First Aid and Skinning. If both are nearly mind locked then preserve is done.
+
+```yaml
+Thanatology:
+  ritual_type: cycle
+  heal: true
+  store: true  
+  harvest_container: back   
+  harvest_count: 5
+```    
 
 ### Zombies
 Using a zombie requires a waggle set called 'zombie' and some settings under the `zombie` heading in your settings file. If you have no idea about waggle sets then look at [[Waggle Sets]] for a tutorial.
