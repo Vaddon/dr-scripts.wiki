@@ -18,6 +18,13 @@ waggle_sets:
 Chill...
 ### Training Attunement
 You can define your own attunement rooms for power walking. Make a list of room id's to have the attunement training script walk you through them.
+```yaml
+attunement_rooms:                 
+- 123
+- 1234
+- 12345                
+```
+This power-walks through each room in the list.
 
 You can also supply a waggle set called 'attunement' to precast any spells you'd like such as EotB or RoG before the walk starts.
 ```yaml
