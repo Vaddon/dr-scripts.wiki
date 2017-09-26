@@ -5,7 +5,7 @@ To get started with using dr-scripts, start with the introduction tutorial: [YAM
 
 To become familiar with individual script settings see the [Lich Script Documentation](https://elanthipedia.play.net/Lich_script_repository) for a comprehensive list and brief description.
 
-## Miscellaneous ##
+## General Tutorials ##
 [[Waggle Sets]]
 ## Guild Tutorials
 |Guild|
