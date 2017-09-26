@@ -8,6 +8,9 @@ To become familiar with individual script settings see the [Lich Script Document
 ## Miscellaneous ##
 [[Waggle Sets]]
 ## Guild Tutorials
-[[Moon Mage Tutorials]]
+|Guild|
+|---|
+|[[Moon Mage Tutorials]]|
+|[[Necromancer Tutorials]]|
 ## Crafting Tutorials
 Nothing here yet...
