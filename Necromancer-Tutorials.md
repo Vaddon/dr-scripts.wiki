@@ -2,15 +2,15 @@
 ## Combat
 ### Healing in Combat
 Here are some useful settings for using Devour in combat. This will properly prepare a corpse for consumption and cast Devour until you are free of wounds visible on HEALTH. You can replace Consume Flesh here, but it will only be cast once per corpse.
-
-`stop_hunting_if_bleeding: false`  
-`necromancer_healing:`  
-  `Devour:`  
-    `abbrev: devo`  
-    `mana: 20`  
-    `cambrinth:`  
-    `- 10`  
-
+```
+stop_hunting_if_bleeding: false  
+necromancer_healing:  
+  Devour:  
+    abbrev: devo  
+    mana: 20   
+    cambrinth:   
+    - 10  
+```
 ### Harvesting in Combat
 This will first PRESERVE then HARVEST corpses. It will discard any material harvested below mediocre quality, and check the container for material, stowing if less than the number indicated is found.
 ```
