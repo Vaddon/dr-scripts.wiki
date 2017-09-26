@@ -16,3 +16,20 @@ waggle_sets:
 ```
 ## Paranoia Mode
 Chill...
+### Training Attunement
+You can define your own attunement rooms for power walking. Make a list of room id's to have the attunement training script walk you through them.
+
+You can also supply a waggle set called 'attunement' to precast any spells you'd like such as EotB or RoG before the walk starts.
+```yaml
+waggle_sets:
+  attunement:
+    Eyes of the Blind:    
+      abbrev: eotb        
+      cambrinth:          
+      - 48   
+  zombie:
+    Call from Beyond:  
+      mana: 30         
+      cambrinth:       
+      - 32                      
+```
