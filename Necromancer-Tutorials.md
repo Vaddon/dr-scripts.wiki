@@ -14,8 +14,7 @@ waggle_sets:
       cambrinth:       
       - 32             
 ```
-## Paranoia Mode
-Chill...
+## Non-combat
 ### Training Attunement
 
 Attunement gets trained with the `;attunement` script or with `- Attunement` listed in your crossing-training skills list. It powerwalks in town (usually).
