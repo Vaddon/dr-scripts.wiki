@@ -3,22 +3,22 @@
 ### Healing in Combat
 Here are some useful settings for using Devour in combat. This will properly prepare a corpse for consumption and cast Devour until you are free of wounds visible on HEALTH. You can replace Consume Flesh here, but it will only be cast once per corpse.
 
-stop_hunting_if_bleeding: false
+```stop_hunting_if_bleeding: false
 necromancer_healing:
   Devour:
     abbrev: devo
     mana: 20
     cambrinth:
-    - 10
+    - 10```
 ### Harvesting in Combat
 This will first PRESERVE then HARVEST corpses. It will discard any material harvested below mediocre quality, and check the container for material, stowing if less than the number indicated is found.
 
-Thanatology:
+```Thanatology:
   ritual_type: harvest
   heal: true
   store: true
   harvest_container: back
-  harvest_count: 5
+  harvest_count: 5```
 ### Zombies
 Using a zombie requires a waggle set called 'zombie' and some settings under the `zombie` heading in your settings file. If you have no idea about waggle sets then look at [[Waggle Sets]] for a tutorial.
 #### Defining the Spells
