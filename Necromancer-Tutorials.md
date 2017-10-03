@@ -34,7 +34,7 @@ Thanatology:
 ```    
 
 ### Using Zombies
-Using a zombie requires a waggle set called 'zombie' and some settings under the `zombie` heading in your settings file. If you have no idea about waggle sets then look at [[Waggle Sets]] for a tutorial.
+Using a zombie requires a waggle set called 'zombie' and some settings under the `zombie` heading in your settings file. If you have no idea about waggle sets then look at [[Waggle Sets]] for a tutorial. Zombies are always unsummoned at the end of a hunt.
 
 #### Defining the Spells
 You need a waggle set called 'zombie'. It needs to contain the CfB spell. In the future this might contain spells like Reverse Putrecation
