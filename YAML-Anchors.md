@@ -1,4 +1,4 @@
-# Anchors
+# YAML Anchors
 Anchors are an easy way to duplicate your content across your setup file. Use `&` to make an anchor and `*` to refer to it. You can only use them for dictionaries and values, _not lists_. The anchor needs to appear above your reference.
 
 *Anchor:* `&my_anchor`
