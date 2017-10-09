@@ -17,7 +17,7 @@ outfitting_room: *my_safe_room
 
 The next time you update your `safe_room`, you don't have to update the other settings that refer to it!
 
-## Adother Example
+## Another Example
 
 You can use anchors to merge a dictionary into another.
 
