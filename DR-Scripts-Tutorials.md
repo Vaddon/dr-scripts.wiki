@@ -7,6 +7,8 @@ To become familiar with individual script settings see the [Lich Script Document
 
 ## General Tutorials ##
 [[Waggle Sets]]
+
+[YAML Anchors - Whats the deal with &, * and << : * ]()
 ## Guild Tutorials
 |Guild|
 |---|
