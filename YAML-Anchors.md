@@ -19,7 +19,7 @@ The next time you update your `safe_room`, you don't have to update the other se
 
 ## Another Example
 
-You can use anchors to merge a dictionary into another.
+You can use anchors to merge a set of values into another. You can merge a dictionary into another dictionary.
 
 A dictionary looks like this:
 ```yaml
