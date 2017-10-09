@@ -7,7 +7,7 @@ Anchors are an easy way to duplicate your content across your setup file. Use `&
 
 ## Example
 
-You designate an anchor with the `&` character. The ampersand acts as a label, referred to with the `*` character.
+You designate an anchor with the `&` character. The ampersand(&) acts as a label, referred to with the `*` character.
 
 ```yaml
 safe_room: &my_safe_room 1234
