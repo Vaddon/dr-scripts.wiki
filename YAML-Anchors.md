@@ -82,13 +82,5 @@ waggle_sets:
       mana: 1
       abbrev: SoS
 ```
-   
-```yaml
-reviews:
-<< : *pizza_review
-chicago_hotdogs:
-  has_ketchup: unacceptable
-  without_ketchup: acceptable
-  stereotype: true
-```
+
 
