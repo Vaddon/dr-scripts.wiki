@@ -84,7 +84,7 @@ waggle_sets:
       abbrev: SoS
 ```
 
-## Real Examples
+## More Examples
 
 https://github.com/rpherbig/dr-scripts/blob/master/profiles/Crannach-setup.yaml#L264
 
