@@ -84,6 +84,34 @@ waggle_sets:
       abbrev: SoS
 ```
 
+## Mechanical Lore Example
+
+The script `;mech-lore.lic` uses the setting `hand_armor: gloves` to figure out how to remove your hand armor to not be hindered while braiding. You can use the anchor/reference system to make this easy. I've named the anchor 'hand_armor' because its the same as the setting that's using it.
+
+```yaml
+gear:
+gear:                          
+### Weapons                    
+- :name: spike                 
+  :adjective: throwing         
+  :swappable: true             
+- :name: shortbow              
+  :adjective: Nisha            
+  :is_leather: true            
+  :is_worn: true               
+- :name: crossbow              
+  :adjective: battle           
+  :is_worn: true               
+### Armor                      
+- :name: sipar                 
+  :adjective: round            
+  :is_worn: true               
+- :name: &hand_armor gloves    
+  :adjective: ring             
+  :is_worn: true               
+hand_armor: *hand_armor
+```
+
 ## More Examples
 
 https://github.com/rpherbig/dr-scripts/blob/master/profiles/Crannach-setup.yaml#L264
