@@ -90,25 +90,10 @@ The script `;mech-lore.lic` uses the setting `hand_armor: gloves` to figure out 
 
 ```yaml
 gear:
-gear:                          
-### Weapons                    
-- :name: spike                 
-  :adjective: throwing         
-  :swappable: true             
-- :name: shortbow              
-  :adjective: Nisha            
-  :is_leather: true            
-  :is_worn: true               
-- :name: crossbow              
-  :adjective: battle           
-  :is_worn: true               
-### Armor                      
-- :name: sipar                 
-  :adjective: round            
-  :is_worn: true               
 - :name: &hand_armor gloves    
   :adjective: ring             
-  :is_worn: true               
+  :is_worn: true
+       
 hand_armor: *hand_armor
 ```
 
