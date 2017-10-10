@@ -21,7 +21,7 @@ The list called `stats` is specific to this spell. This is a list of stats you w
 ## Combat
 ### Training abilities in combat
 You can train attunement and astrology with the following settings
-```
+```yaml
 training_abilities:
   PercMana: 60
   Astrology: 300
