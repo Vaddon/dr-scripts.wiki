@@ -86,7 +86,9 @@ waggle_sets:
 
 ## Mechanical Lore Example
 
-The script `;mech-lore.lic` uses the setting `hand_armor: gloves` to figure out how to remove your hand armor to not be hindered while braiding. You can use the anchor/reference system to make this easy. I've named the anchor 'hand_armor' because its the same as the setting that's using it.
+The script `;mech-lore.lic` uses the setting `hand_armor: gloves` to figure out how to remove your hand armor to not be hindered while braiding. You can use the anchor/reference system to make this easier to change in the future. If you change hand armor, the mech lore setting automatically updates. 
+
+I've named the anchor 'hand_armor' because its the same as the setting that's using it.
 
 ```yaml
 gear:
