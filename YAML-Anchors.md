@@ -97,6 +97,13 @@ gear:
   :is_worn: true
        
 hand_armor: *hand_armor
+
+You can verify this correct by echoing the `get_settings` command in-game:
+```
+>;en echo get_settings.hand_armor  
+--- Lich: exec1 active.            
+[exec1: gloves]                    
+--- Lich: exec1 has exited.
 ```
 
 ## More Examples
