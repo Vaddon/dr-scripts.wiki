@@ -97,6 +97,7 @@ gear:
   :is_worn: true
        
 hand_armor: *hand_armor
+```
 
 You can verify this correct by echoing the `get_settings` command in-game:
 ```
