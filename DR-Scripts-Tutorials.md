@@ -8,7 +8,7 @@ To become familiar with individual script settings see the [Lich Script Document
 ## General Tutorials ##
 [[Waggle Sets]]
 
-[YAML Anchors - Whats the deal with &, * and << : * ]()
+[YAML Anchors - Whats the deal with &, * and << : * ](https://github.com/rpherbig/dr-scripts/wiki/YAML-Anchors)
 ## Guild Tutorials
 |Guild|
 |---|
