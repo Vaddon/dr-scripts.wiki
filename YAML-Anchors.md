@@ -62,7 +62,7 @@ waggle_sets:
   spell_set2:
     << : *another_anchor
     << : *anchor1
-    Some_other_spell:
+    some_other_spell:
       mana: 1
       abbrev: SoS
 ```
@@ -79,9 +79,9 @@ waggle_sets:
       abbrev: spell2
     spell_1: &anchor1
       mana: 12
-  Some_other_spell:
-    mana: 1
-    abbrev: SoS
+    some_other_spell:
+      mana: 1
+      abbrev: SoS
 ```
 
 
