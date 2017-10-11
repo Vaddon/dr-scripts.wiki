@@ -5,7 +5,7 @@ Anchors are an easy way to duplicate your content across your setup file. Use `&
 
 *Anchor reference:* `*my_anchor`
 
-## Example
+## Value Copying
 
 You designate an anchor with the `&` character. The ampersand(&) acts as a label, referred to with the `*` character.
 
@@ -13,11 +13,14 @@ You designate an anchor with the `&` character. The ampersand(&) acts as a label
 safe_room: &my_safe_room 1234
 crossing_training_sorcery_room: *my_safe_room
 outfitting_room: *my_safe_room
+
+some_setting: &some_setting_anchor hunter2
+another_setting: *hunter2
 ```
 
 The next time you update your `safe_room`, you don't have to update the other settings that refer to it!
 
-## Another Example
+## Dictionary Merging
 
 You can use anchors to merge a set of values into another. You can merge a dictionary into another dictionary.
 
