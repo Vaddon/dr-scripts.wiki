@@ -15,7 +15,7 @@ crossing_training_sorcery_room: *my_safe_room
 outfitting_room: *my_safe_room
 
 some_setting: &some_setting_anchor hunter2
-another_setting: *hunter2
+another_setting: *some_setting_anchor
 ```
 
 The next time you update your `safe_room`, you don't have to update the other settings that refer to it!
