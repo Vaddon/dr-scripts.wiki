@@ -105,8 +105,8 @@ ln -s ../profiles-backup/MyCharacterName-* .
  As an example, lets say you want to update combat-trainer.lic to use chunky bacon. You should create a branch and make your chunky bacon related changes to this branch. This will separate your changes from the rest of the code and make it clear what you are changing.
 
 ```
-git branch combat-trainer-chunky-bacon
-git checkout combat-trainer-chunky-bacon
+git checkout -B combat-trainer-chunky-bacon
+
 ```
 ![](http://poignant.guide/images/the.foxes-4c.png)
 
