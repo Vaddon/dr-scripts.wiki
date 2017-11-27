@@ -14,5 +14,6 @@ To become familiar with individual script settings see the [Lich Script Document
 |---|
 |[[Moon Mage Tutorials]]|
 |[[Necromancer Tutorials]]|
+|[[Empath Tutorials]]|
 ## Crafting Tutorials
 Nothing here yet...
