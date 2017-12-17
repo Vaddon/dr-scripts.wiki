@@ -27,6 +27,10 @@ If the same setting occurs in multiple YAML files, then the last version of that
 
 `base.yaml` provides defaults for many (but not all) of the settings. You should never modify `base.yaml` directly; instead override settings in `YourCharacterName-setup.yaml` or `YourCharacterName-SomethingElse.yaml`. If you think something should be changed in `base.yaml`, please contact us in-game or [open a pull request](https://github.com/rpherbig/dr-scripts/pulls). We welcome all feedback and suggestions.
 
+## What if I want more help starting out?
+
+[[YAMLs-and-You-pt-1:-Basic-YAML-Information]]
+
 ## What all can I configure?
 
 That's a good question! Take a look at the [[List of All Character Settings]].
