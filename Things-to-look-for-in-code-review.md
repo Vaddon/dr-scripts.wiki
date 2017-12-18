@@ -12,3 +12,15 @@ See https://github.com/rpherbig/dr-scripts/pull/2231/commits/74a463e49beec670e4a
 
 # avoid use of fput (in favor of bput) whenever possible
 TODO: Find example
+
+# setupalias additions need double escaping
+
+See https://github.com/rpherbig/dr-scripts/pull/2013
+
+# subkeys in base.yaml are not inherited if the key already exists and need safeguards
+
+necromancer_healing:
+  wound_level_threshold: 1 # 1 - 8
+  
+was added to base.yaml. but most necromancers already had a necromancer_healing: defined and did not pick up the new subkey causing errors.
+See https://github.com/rpherbig/dr-scripts/pull/1998
