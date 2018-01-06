@@ -10,6 +10,9 @@ See https://github.com/rpherbig/dr-scripts/pull/2192#issue-280696904
 # missing module reference in common* functions
 See https://github.com/rpherbig/dr-scripts/pull/2231/commits/74a463e49beec670e4aa4b15af607b3366d4fd9f
 
+# missing reference in custom_require
+See https://github.com/rpherbig/dr-scripts/pull/2292/files#r160014027
+
 # avoid use of fput (in favor of bput) whenever possible
 TODO: Find example
 
