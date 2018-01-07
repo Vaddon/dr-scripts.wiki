@@ -28,3 +28,11 @@ necromancer_healing:
 ```
 was added to base.yaml. but most necromancers already had a necromancer_healing: defined and did not pick up the new subkey causing errors.
 See https://github.com/rpherbig/dr-scripts/pull/1998
+
+# All settings should have a default value defined in `base.yaml`
+
+Self explanatory maybe?
+
+# If a new setting is created that is an array or hash, it needs a corresponding entry in `base-empty.yaml`
+
+See https://github.com/rpherbig/dr-scripts/pull/2311#discussion_r160055168
