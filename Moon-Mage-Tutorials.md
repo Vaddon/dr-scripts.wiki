@@ -75,11 +75,11 @@ astrology_training:
 - rtr
 - events
 - weather
-- moons
+- attunement
 - ways
 ```
 
-The above list will do the following in order: make an observation, use read the ripples, predict events, predict the weather, perceive the moons, and walk the astral plane. This is entirely too much, but just an example of all the possible options.
+The above list will do the following in order: make an observation, use read the ripples, predict events, predict the weather, train attunement (and astrology), and walk the astral plane. This is entirely too much, but just an example of all the possible options.
 
 #### Using divination tools
 Nothing here yet... currently only bones are supported.
