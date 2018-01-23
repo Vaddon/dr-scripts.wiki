@@ -29,7 +29,32 @@ training_abilities:
 Please note that `PercMana` is not the same as `Perc` which the other guilds use. `Perc` does not work via the scripts for Moon Mages. Also note that astrology is trained via predict weather, which teaches terribly or not at all beyond ~200 ranks.
 
 ### Using moon weapons in combat
-Nothing here yet...
+To use moonblades in combat you need to make three modifications to your settings:
+  1. Add moonblade to `buff_spells`
+  2. Add moonblade/moonstaff to the appropriate skill in `weapon_training`
+  3. Add the weapon skills to `summoned_weapons`
+
+Here is an example of those settings:
+```yaml
+buff_spells: 
+  Moonblade:
+    recast_every: 1400
+    cambrinth:
+    - 48
+
+summoned_weapons:
+  - name: Staves
+  - name: Twohanded Edged
+  - name: Small Edged
+  - name: Large Edged
+
+weapon_training:
+  Small Edged: moonblade
+  Staves: moonstaff
+  Twohanded Edged: moonblade
+  Large Edged: moonblade
+```
+
 
 ## Astrology
 
