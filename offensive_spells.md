@@ -14,14 +14,21 @@ Supported options:
 * `after-matches`: Text to watch for which indicates completion of the action
 * `cyclic`: Whether or not the spell is a cyclic
 * `prep_type`: Override the default behavior that choices to use tar or pre based on TM or Debil spell. 
-
-## Basic example
+* `use_auto_mana`: Uses discern to decide on the mana and cambrinth options.
+## Basic examples
 This would prep Fists of Faenella (FF) with 12 mana harnessed. The spell would be cast repeatedly unless your Targeted Magic skill is locked or you are dancing.
 
     - skill: Targeted Magic
       name: Fists of Faenella
       abbrev: FF
       mana: 12
+
+This is exactly the same as above except mana and cambrinth options will be automatically decided by the discern command. 
+
+    - skill: Targeted Magic
+      name: Fists of Faenella
+      abbrev: FF
+      use_auto_mana: true
 
 ## Recast when an expiration message is seen
 This would prep Devolve (DE) with 14 mana harnessed. The spell would only be cast again when `which evaporate quickly into the air` is seen. Since this spell is marked as `harmless`, it can be cast while dancing.
