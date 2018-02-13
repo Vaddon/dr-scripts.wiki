@@ -10,7 +10,7 @@ Supported options:
 * `cyclic`: Whether or not the spell is a cyclic (use -1 for `recast`)
 * `expire`: Text which will trigger recasting the spell (use -1 for `recast`)
 * `cast`: Custom action to output instead of 'cast'
-* `use_auto_mana`: Uses discern to decided on the mana and cambrinth options.
+* `use_auto_mana`: Uses discern to decide on the mana and cambrinth options.
 
 ## Basic examples
 This would prep Instinct (INST) with 10 mana harnessed, charge your cambrinth with 5 mana, and then charge your cambrinth a second time with 5 mana. The spell would only be recast when the spell has 1 minute left.
