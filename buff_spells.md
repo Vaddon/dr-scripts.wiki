@@ -24,6 +24,7 @@ This would prep Instinct (INST) with 10 mana harnessed, charge your cambrinth wi
       - 5
 
 This would discern Instinct (INST) and prep it at appropriate harness followed by up to four charges of cambrinth. The spell would only be recast when the spell has 1 minute left.
+
     Instinct:
       abbrev: INST
       recast: 1
