@@ -10,8 +10,9 @@ Supported options:
 * `cyclic`: Whether or not the spell is a cyclic (use -1 for `recast`)
 * `expire`: Text which will trigger recasting the spell (use -1 for `recast`)
 * `cast`: Custom action to output instead of 'cast'
+* `use_auto_mana`: Uses discern to decided on the mana and cambrinth options.
 
-## Basic example
+## Basic examples
 This would prep Instinct (INST) with 10 mana harnessed, charge your cambrinth with 5 mana, and then charge your cambrinth a second time with 5 mana. The spell would only be recast when the spell has 1 minute left.
 
     Instinct:
@@ -22,6 +23,11 @@ This would prep Instinct (INST) with 10 mana harnessed, charge your cambrinth wi
       - 5
       - 5
 
+This would discern Instinct (INST) and prep it at appropriate harness followed by up to four charges of cambrinth. The spell would only be recast when the spell has 1 minute left.
+    Instinct:
+      abbrev: INST
+      recast: 1
+      use_auto_mana: true
 
 ## Recast when an expiration message is seen
 This would prep Ethereal Fissure (ETF) with 20 mana harnessed, charge your cambrinth with 10 mana, and then charge your cambrinth a second time with 5 mana. Once fully prepared, the script would use `cast fire` instead of the default, `cast`. The spell would only be recast when `fissure collapses in on itself, winking out of existence` is seen.
