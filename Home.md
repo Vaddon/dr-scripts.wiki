@@ -12,8 +12,6 @@
 
 [[DR-Scripts Tutorials]] - Player written guides for using and making the most out of these scripts
 
-[[Bonus Points|https://chris.beams.io/posts/git-commit/]] - Tips on writing useful commit messages
-
 ### Interested in developing for dr-scripts?
 
 [Guide to forking, branches, and pull requests in github!](https://gist.github.com/Chaser324/ce0505fbed06b947d962)
@@ -23,6 +21,8 @@
 [Rubocop](https://github.com/bbatsov/rubocop) - Automatic style checking and correction program. Use `rubocop -a` in your dr-scripts directory to have rubocop autocorrect all scripts. 
 
 [[Developer Setup]] - Get your development environment setup (Currently only documents Linux; Windows/Mac documentation is encouraged!)
+
+[[Bonus Points|https://chris.beams.io/posts/git-commit/]] - Tips on writing useful commit messages
 
 ***
 
