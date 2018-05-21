@@ -13,7 +13,7 @@ Non-weapon skills to practice while in combat.
 ### Bard Only:
 * `Scream`: scream concussive
 
-### Bard Only:
+### Cleric Only:
 * `Pray`: pray meraud
 
 ### Empath Only:
