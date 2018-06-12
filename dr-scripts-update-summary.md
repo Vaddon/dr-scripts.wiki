@@ -1,3 +1,27 @@
+**20180605-20180612:**
+
+* jail-buddy now attempts to collect dust bunnies while waiting for the judge to learn some outdoors.
+
+* chained aim_filler actions were added, now it is is possible to grab a weapon offhand, lob it, attack with it, stow it, etc before firing with ranged weapons. example: https://github.com/rpherbig/dr-scripts/blob/master/profiles/Sarvatt-setup.yaml#L226
+
+* conviction added to expreset
+
+* attunement is now trained with perc mana while waiting for RtR pulses for moon mages.
+
+* theurgy was fixed to carve again.
+
+* crossing-repair.lic now takes a town argument so you can use it manually outside of your hometown.
+
+* new weararmor script was added, the gearset you want to wear is an argument. for example, ;weararmor stealing
+
+* smarttransfer now exits wheen someone has avoid !touch on.
+
+* combat-trainer is smarter about not spamming commands when dancing and not engaged and when a pet is out.
+
+* sew.lic (which workorders uses) now supports training magic while crafting when crafting_training_spells: is defined in your yaml. You do not want to use cambrinth usually, as it will slow down crafting. example: https://github.com/rpherbig/dr-scripts/blob/master/profiles/Sarvatt-setup.yaml#L548
+
+* all crafts will gain magic training support in the next 3 days when the common-arcana update propagates to everyone.
+
 **20180528-20180605:**
 
 * broken out performance.lic script now exists, can set the instrument: in your yaml.
