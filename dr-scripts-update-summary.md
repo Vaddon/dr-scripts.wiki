@@ -8,7 +8,7 @@
 
 * attunement is now trained with perc mana while waiting for RtR pulses for moon mages.
 
-* theurgy was fixed to carve again.
+* theurgy was fixed to carve again, it was broken for a few months because of a restock problem.
 
 * crossing-repair.lic now takes a town argument so you can use it manually outside of your hometown.
 
