@@ -1,3 +1,49 @@
+**20180612-20180623 changes:**
+
+* this summary was added to ;links
+
+* All crafting scripts had magic training added. You need a crafting_training_spells magic set in your yaml for it to work. Do not use cambrinth unless you want to slow down crafting. https://github.com/rpherbig/dr-scripts/blob/master/profiles/Sarvatt-setup.yaml#L548-L560
+
+* ;truffenyi-commune-quest was fixed to work again.
+
+* ;sorcery was changed to always cast 3 times when it's run instead of exiting when mana is under 45% so it trains better now. crossing-training uses this script.
+
+* ;rezz was fixed to not break when someones body is just about to decay.
+
+* shaping in crossing-training (not using workorders) was fixed, it was using balsa which was changed to maple a long time ago.
+
+* higher level recipes were added to crossing-training non-workorder forging.
+
+* ;validate no longer warns if conviction is a stop_on skill in your hunting_info.
+
+* khri fligiht and unyielding (in addition to athleticism) now add 10% to your athletics uservar which go2 uses so you can use them to pass athletics checks in the map.
+
+* some spell failure messages that were missing for traders were added so they will not time out
+
+* collect in training_abilities won't try to retreat if already retreating
+
+* ;athletics now runs ;performance in some cases such as climb_practice where you are not hiding and for the crossing walls.
+
+* 4 tiers of blue ghast hunting areas were added.
+
+* a bug was fixed where ;pick would always try to disarm careful scarab flea and teleport traps even if they were too hard.
+
+* a few new recipes were added to base-recipes such as military fork, square shovel, and a few different scissors and yardsticks, wood amulets and wood medallions.
+
+* muspar'i auto empath support was added to ;safe-room, and the bank room number was fixed in base-town.yaml
+
+* the buying from the shard alchemist will no longer fail, commonly used in ;theurgy to restock holy oil.
+
+* silverwater_ladded climbing target was changed to not hide so you use ;performance while climb practicing.
+
+* messaging was added to ;jail-buddy so it notices you are arrested by a shard gate guard. the citizen-only gates have guards that arrest you every time if you try to use them which go2 does if you have the Citizenship uservar set to Ilithi.
+
+* the combat_training_abilities_target: yaml setting now affects more things, such as cycle armors and stealth instead of their xp targets beinig hard-coded.
+
+* ;cleric-quest was fixed to be more rigorous about doing the level 3 eluned quest, you need to wait long enough after doing the previous tamsine level 2 one for it to work and it was failing in some cases if you did them too close together.
+
+* magic_exp_training_max_threshold: yaml setting was added, it lets you adjust how high you want to train magics defined in combat_spell_training:. Defaulting to 32/34 mindstate that it was hardcoded to previously.
+
 **20180605-20180612:**
 
 * jail-buddy now attempts to collect dust bunnies while waiting for the judge to learn some outdoors.
