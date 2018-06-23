@@ -111,3 +111,5 @@
 * shape and carve waggle sets were added.
 
 * research will no longer skip training if you have <40% mana in crossing-training.
+
+* aiming_trainables was added to combat-trainer. A weapon in the offhand requires the ability to use the weapon in the offhand, i.e., large weapons require weapon primary, so barbarians only, etc. We do not check guilds, ranks, stats, that's too much. You are responsible for the settings and what your characters can handle. Example located here: https://github.com/rpherbig/dr-scripts/blob/master/profiles/Chuno-setup.yaml#L187-L197
