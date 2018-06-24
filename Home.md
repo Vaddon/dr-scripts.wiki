@@ -1,3 +1,8 @@
+## Understand Dependency and Configuration
+[Lich Scritping Engine](https://elanthipedia.play.net/Lich_scripting_engine)
+
+[What is Dependency?](https://elanthipedia.play.net/Dependency)
+
 ### Setting up Dependency
 [[First Time Setup]] - step-by-step instructions for getting started with our scripts
 
