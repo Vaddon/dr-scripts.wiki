@@ -17,7 +17,7 @@
 
 [YAML Basics: Part 3 - Intermediate-Concepts](https://github.com/rpherbig/dr-scripts/wiki/YAML-Basics:-Part-3---Intermediate-Concepts)
 
-### Tutorials for Dependency scripts
+## Tutorials for Dependency scripts
 [[DR-Scripts Tutorials]] - player written guides for using and making the most out of the Dependency suite's scripts
 
 ## Interested in developing for Dependency?
