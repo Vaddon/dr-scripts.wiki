@@ -11,8 +11,6 @@
 
 [[Magic and Ability Training In Depth]] - in depth on magic and training spells
 
-[[List of All UserVars]] - a list of the UserVars used by these scripts
-
 ### YAMLs
 [[Introduction to Character Settings]] - an introduction on how settings work
 
