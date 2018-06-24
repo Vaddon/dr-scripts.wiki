@@ -12,8 +12,15 @@ To become familiar with individual script settings see the [Lich Script Document
 ## Guild Tutorials
 |Guild|
 |---|
+|[[Barbarian Tutorials]]|
+|[[Bard Tutorials]]|
+|[[Cleric Tutorials]]|
+|[[Empath Tutorials]]|
 |[[Moon Mage Tutorials]]|
 |[[Necromancer Tutorials]]|
-|[[Empath Tutorials]]|
+|[[Ranger Tutorials]]|
+|[[Thief Tutorials]]|
+|[[Trader Tutorials]]|
+|[[Warrior Mage Tutorials]]|
 ## Crafting Tutorials
 Nothing here yet...
