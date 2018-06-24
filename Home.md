@@ -8,7 +8,7 @@
 
 [[List of All Character Settings]] - a list of the settings you can customize
 
-[[DR-Scripts Tutorials]] - player written guides for using and making the most out of these scripts
+[[DR-Scripts Tutorials]] - player written guides for using and making the most out of the Dependency suite's scripts
 
 [[List of All UserVars]] - a list of the UserVars used by these scripts
 
