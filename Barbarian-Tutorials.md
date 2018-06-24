@@ -1,5 +1,5 @@
 # Combat Training
-Training a Barbarian in Dependency is pretty straight forward. Train all the weapons evenly, maintain stealth training (because it's easy), and climb the ladder. For a nearly-capped Barbarian example YAML, please check out Chuno's on the Github: https://github.com/rpherbig/dr-scripts/blob/master/profiles/Chuno-setup.yaml. 
+Training a Barbarian in Dependency is pretty straight forward. Train all the weapons evenly, maintain stealth training (because it's easy), and climb the ladder. For a nearly-capped Barbarian example YAML, please check out [Chuno's](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Chuno-setup.yaml) on the Github. 
 ## Weapons
 The biggest question to begin with is how to train your weapons. There are 3 basic options:
 1. Train all weapons in a single hunt (my personal recommendation). 
@@ -20,21 +20,21 @@ You're going to level/circle slowly anyway, so there's no reason to rush it. The
 3. Split the weapons into two hunts with 7 in one and 8 in the other.
 This is how I originally did it, and I wish I hadn't. If doing this method, you should split your throwing weapons and loadables up so that you don't get such huge RTs. This may be a moot point with the new offhand training during aiming though.
 ## Stealth
-Get Panther, do not neglect stealth!
+Get [Panther](https://elanthipedia.play.net/Panther_Form), do not neglect stealth!
 Early on the best way to train stealth is as a training_ability:
 ```
 training_abilities:
   Stealth: 30
 ```
-When you get 250 ranks of stealth or so, you'll minimum RT and be able to train with `use_stealth_attacks: true`. Both of these stop stealthing once you get above 31/34 stealth and just maintain that level over the rest of the hunt.
+When you get 250 ranks of stealth or so, you'll hit minimum RT and be able to train with `use_stealth_attacks: true`. Both of these stop stealthing once you get above 31/34 stealth and just maintain that level over the rest of the hunt.
 ## Dual Load
-You must maintain form Eagle for this to work, it's supported with the setting:
+You must maintain [Eagle Form](https://elanthipedia.play.net/Eagle_Form) for this to work, it's supported with the setting:
 ```
 dual_load: true
 ```
 ## Expertise
 ### Barbarian Analyze Combos
-Four combos are currently supported; we maintain the buffs and fill in with Analyze Flame, this helps maintain IF. Use `use_barb_combos: true` to automatically use them based on Expertise skill.
+Four [analyze](https://elanthipedia.play.net/Analyze_command) combos are currently supported; we maintain the buffs and fill in with Analyze Flame, this helps maintain IF. Use `use_barb_combos: true` to automatically use them based on Expertise skill.
 1. Flame (0 ranks)
 2. Accuracy (50 ranks)
 3. Damage (125 ranks)
@@ -48,8 +48,7 @@ training_abilities:
   Charged Maneuver: 30
 ```
 ## Whirlwinding
-For training whirlwind the requirements are found here: https://elanthipedia.play.net/Whirlwind_(ability)
-This is handled in Dependency using `whirlwind_trainables`. We don't currently support two-handed whirlwinding. Two handers are used to maintain Barbarian Analyze Combos. You must use 1 handed templates for Whirlwinding. Turn combos on, turn weak attacks off (these override combos), and list all the weapons you want to use for whirlwinding in the `whirlwind_trainables` section:
+For training whirlwind the requirements are found [here](https://elanthipedia.play.net/Whirlwind_(ability)). This is handled in Dependency using `whirlwind_trainables`. We don't currently support two-handed whirlwinding. Two handers are used to maintain Barbarian Analyze Combos. You must use 1 handed templates for Whirlwinding. Turn combos on, turn weak attacks off (these override combos), and list all the weapons you want to use for whirlwinding in the `whirlwind_trainables` section:
 ```
 use_barb_combos: true
 use_weak_attacks: false
@@ -77,7 +76,7 @@ aiming_trainables:
 - Polearms
 ```
 # Magic & Skill Selection
-It is highly suggested that you aim for obtaining Powermonger early as it helps gives time remaining numbers for the buffs and helps maintain better levels of IF. Mastery's Titan and Tribalist are also imperitive as they give even more IF maintainance with their ability to lower the cost of our skills. Eventually you'll be at the point where you can maintain 5 berserks, 5 forms, and 3 meditations. 
+It is highly suggested that you aim for obtaining Powermonger early as it helps gives time remaining numbers for the buffs and helps maintain better levels of IF. Mastery's [Titan](https://elanthipedia.play.net/Titan) and [Tribalist](Tribalist ) are also imperitive as they give even more IF maintainance with their ability to lower the cost of our skills. Eventually you'll be at the point where you can maintain 5 berserks, 5 forms, and 3 meditations. 
 ##Magic Training
 All of our skills are used in the `buff_nonspells` section. These skills are handled by doing the string on the timer. In the example below, the string `roar quiet wail` will be executed every 60 seconds.  You can literally put almost anything here and it will do that on the timer. `Chuno is my king: 30` is something I'm not opposed to. 👍 
 ```
