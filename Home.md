@@ -23,7 +23,7 @@ Dependency uses YAML files for customizing the scripts to your character. Start 
 
 [[YAML Basics: Part 3 - Intermediate Concepts]]
 
-[Advanced YAML](https://github.com/rpherbig/dr-scripts/wiki/YAML-Anchors)
+[YAML Basics: Part 4 - Advanced Concepts](https://github.com/rpherbig/dr-scripts/wiki/YAML-Anchors)
 
 [[Magic and Ability Training In Depth]] - in depth on magic and training spells
 
