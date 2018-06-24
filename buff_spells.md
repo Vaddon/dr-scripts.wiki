@@ -5,12 +5,16 @@ It is assumed that your cambrinth can be used while worn.
 Supported options:
 * `abbrev`: The spell abbreviation, or spell name if it does not have an abbreviation
 * `recast`: The time remaining on a buff before recasting it; -1 means to let it fade
+* `recast_every`: The spell will be cast every # seconds 
 * `mana`: The amount to harness (via attunement)
 * `cambrinth`: An array of charge amounts (each number indicating one use of `charge`)
 * `cyclic`: Whether or not the spell is a cyclic (use -1 for `recast`)
 * `expire`: Text which will trigger recasting the spell (use -1 for `recast`)
 * `cast`: Custom action to output instead of 'cast'
 * `use_auto_mana`: Uses discern to decide on the mana and cambrinth options.
+* `before`: actions used before casting, they require matching
+* `after`: actions used after casting, they require matching
+* `pet_type`: name of pet goes here; specifies the spell is for a pet, only 1 buff per pet is supported at this time; requires a recast_every timer as well
 
 ## Basic examples
 This would prep Instinct (INST) with 10 mana harnessed, charge your cambrinth with 5 mana, and then charge your cambrinth a second time with 5 mana. The spell would only be recast when the spell has 1 minute left.
@@ -53,3 +57,18 @@ This would prep Phoenix's Pyre (PYRE) with 5 mana harnessed. The spell would not
       mana: 5
       cyclic: true
       expire: this is a cyclic
+
+## Pet buff spell
+This would prep Vigor and cast it on the pet warrior.
+```
+vigpet:
+  Vigor:
+    pet_type: warrior
+    recast_every: 2100 # 35 minutes
+    cast: cast warrior
+    mana: 20
+    cambrinth:
+    - 20
+    - 20
+    - 20
+```
