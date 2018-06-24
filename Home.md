@@ -7,7 +7,7 @@
 [[First Time Setup]] - step-by-step instructions for getting started with our scripts
 
 ### Script Settings
-[[E-pedia script info|https://elanthipedia.play.net/mediawiki/index.php/Lich_script_repository]] - a listing of all the scripts and their associated settings
+[[Lich Script Respository on Elanthipedia|https://elanthipedia.play.net/mediawiki/index.php/Lich_script_repository]] - a listing of all the scripts and their associated settings
 
 [[Magic and Ability Training In Depth]] - in depth on magic and training spells
 
