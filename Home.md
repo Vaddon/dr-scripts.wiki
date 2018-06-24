@@ -1,6 +1,6 @@
 [[First Time Setup]] - step-by-step instructions for getting started with our scripts
 
-[[E-pedia script info|https://elanthipedia.play.net/mediawiki/index.php/Lich_script_repository]] - Script setting and listing on elanthipedia.
+[[E-pedia script info|https://elanthipedia.play.net/mediawiki/index.php/Lich_script_repository]] - This site lists scripts and their associated settings.
 
 [[List of All Scripts]] - a list of all the scripts in our repository and their function
 
