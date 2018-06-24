@@ -12,13 +12,13 @@
 [[Magic and Ability Training In Depth]] - in depth on magic and training spells
 
 ### YAMLs
-[[Introduction to Character Settings]] - an introduction on how settings work
+[[YAML Basics: Intro]] - an introduction on how settings work
 
-[YAML Basics: Part 1](https://github.com/rpherbig/dr-scripts/wiki/YAML-Basics:-Part-1)
+[[YAML Basics: Part 1]]
 
-[YAML Basics: Part 2 - Creating-Your-Own-YAML](https://github.com/rpherbig/dr-scripts/wiki/YAML-Basics:-Part-2---Creating-Your-Own-YAML)
+[[YAML Basics: Part-2 - Creating Your Own YAML]]
 
-[YAML Basics: Part 3 - Intermediate-Concepts](https://github.com/rpherbig/dr-scripts/wiki/YAML-Basics:-Part-3---Intermediate-Concepts)
+[[YAML Basics: Part 3 - Intermediate Concepts]]
 
 ## Tutorials for Dependency scripts
 [[DR-Scripts Tutorials]] - player written guides for using and making the most out of the Dependency suite's scripts
