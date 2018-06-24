@@ -38,4 +38,4 @@
 
 ***
 
-If you have some feedback or suggestions, please contact us in-game or [open a pull request](https://github.com/rpherbig/dr-scripts/pulls). We look forward to hearing from you!
+If you have some feedback or suggestions, please contact us in-game or [open an issue](https://github.com/rpherbig/dr-scripts/issues). We look forward to hearing from you!
