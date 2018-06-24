@@ -15,6 +15,10 @@ Supported options:
 * `cyclic`: Whether or not the spell is a cyclic
 * `prep_type`: Override the default behavior that choices to use tar or pre based on TM or Debil spell. 
 * `use_auto_mana`: Uses discern to decide on the mana and cambrinth options.
+* `min_threshold`: Minimum amount of critters in the room to cast this spell.
+* `max_threshold`: Maximum amount of critters in the room to cast this spell.
+* `recast_every`: Cast this spell on a timer! (In seconds)
+
 ## Basic examples
 This would prep Fists of Faenella (FF) with 12 mana harnessed. The spell would be cast repeatedly unless your Targeted Magic skill is locked or you are dancing.
 
@@ -49,3 +53,19 @@ This would prep Damaris' Lullaby (DALU) with 6 mana harnessed. The spell would n
       mana: 6
       cyclic: true
       expire: this is a cyclic
+
+# Minimum and Maximum Threshold
+This is very good for players that don't want to use big AOEs, say FOU, on a single target. You can make the spells work based on the critter count, i.e., FF with up to 2 critters, and FOU with at least 3. 
+```
+offensive_spells: 
+- name: Fists of Faenella
+  cast_only_to_train: true
+  max_threshold: 2
+  mana: 10
+  cambrinth:
+  - 10
+- name: Fire of Ushnish
+  cast_only_to_train: true
+  min_threshold: 3
+  mana: 30
+```
