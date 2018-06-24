@@ -18,6 +18,7 @@ To become familiar with individual script settings see the [Lich Script Document
 |[[Empath Tutorials]]|
 |[[Moon Mage Tutorials]]|
 |[[Necromancer Tutorials]]|
+|[[Paladin Tutorials]]|
 |[[Ranger Tutorials]]|
 |[[Thief Tutorials]]|
 |[[Trader Tutorials]]|
