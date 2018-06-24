@@ -1,5 +1,5 @@
 ## Understand Dependency and Configuration
-[Lich ScriptingEngine](https://elanthipedia.play.net/Lich_scripting_engine)
+[Lich Scripting Engine](https://elanthipedia.play.net/Lich_scripting_engine)
 
 [What is Dependency?](https://elanthipedia.play.net/Dependency)
 
