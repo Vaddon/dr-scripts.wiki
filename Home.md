@@ -23,6 +23,8 @@ Dependency uses YAML files for customizing the scripts to your character. Start 
 
 [[YAML Basics: Part 3 - Intermediate Concepts]]
 
+[Advanced YAML](https://github.com/rpherbig/dr-scripts/wiki/YAML-Anchors)
+
 [[Magic and Ability Training In Depth]] - in depth on magic and training spells
 
 [[Waggle Sets]] - in depth on using Waggle Sets for the `buff` script
