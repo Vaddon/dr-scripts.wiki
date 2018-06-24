@@ -9,7 +9,7 @@
 ### Script Settings
 [[E-pedia script info|https://elanthipedia.play.net/mediawiki/index.php/Lich_script_repository]] - a listing of all the scripts and their associated settings
 
-[[List of All Character Settings]] - a list of the settings you can customize
+[[Magic and Training Details]] - a list of the settings you can customize
 
 [[List of All UserVars]] - a list of the UserVars used by these scripts
 
