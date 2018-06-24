@@ -4,6 +4,8 @@
 
 [[List of All Scripts]] - a list of all the scripts in our repository and their function
 
+[YAML Basics](https://github.com/rpherbig/dr-scripts/wiki/YAML-Basics:-Part-1) - Player written guides for using and making the most out of these scripts
+
 [[Introduction to Character Settings]] - an introduction on how settings work
 
 [[List of All Character Settings]] - a list of the settings you can customize
@@ -11,6 +13,7 @@
 [[List of All UserVars]] - a list of the UserVars used by these scripts
 
 [[DR-Scripts Tutorials]] - Player written guides for using and making the most out of these scripts
+
 
 ### Interested in developing for dr-scripts?
 
