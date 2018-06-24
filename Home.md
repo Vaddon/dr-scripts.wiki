@@ -13,7 +13,9 @@
 [[Lich Script Respository on Elanthipedia|https://elanthipedia.play.net/mediawiki/index.php/Lich_script_repository]] - a listing of all the scripts and their associated settings
 
 ### YAMLs
-[[YAML Basics: Intro]] - Dependency uses YAML files for customizing the scripts to your character. Start here for where to put the settings you just learned about!
+Dependency uses YAML files for customizing the scripts to your character. Start here for where to put the settings you just learned about!
+
+[[YAML Basics: Intro]]
 
 [[YAML Basics: Part 1]]
 
