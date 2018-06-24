@@ -9,13 +9,13 @@
 ### Script Settings
 [[E-pedia script info|https://elanthipedia.play.net/mediawiki/index.php/Lich_script_repository]] - a listing of all the scripts and their associated settings
 
-[[Introduction to Character Settings]] - an introduction on how settings work
-
 [[List of All Character Settings]] - a list of the settings you can customize
 
 [[List of All UserVars]] - a list of the UserVars used by these scripts
 
 ### YAMLs
+[[Introduction to Character Settings]] - an introduction on how settings work
+
 [YAML Basics: Part 1](https://github.com/rpherbig/dr-scripts/wiki/YAML-Basics:-Part-1)
 
 [YAML Basics: Part 2 - Creating-Your-Own-YAML](https://github.com/rpherbig/dr-scripts/wiki/YAML-Basics:-Part-2---Creating-Your-Own-YAML)
