@@ -12,7 +12,7 @@
 [[Magic and Ability Training In Depth]] - in depth on magic and training spells
 
 ### YAMLs
-[[YAML Basics: Intro]]
+[[YAML Basics: Intro]] - Dependency uses YAML files for character settings, start here!
 
 [[YAML Basics: Part 1]]
 
