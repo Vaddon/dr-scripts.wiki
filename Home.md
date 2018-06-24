@@ -4,7 +4,7 @@
 [What is Dependency?](https://elanthipedia.play.net/Dependency)
 
 ### What's New with Dependency!
-[What's new!](https://github.com/rpherbig/dr-scripts/wiki/dr-scripts-update-summary)
+[[What's new!|(https://github.com/rpherbig/dr-scripts/wiki/dr-scripts-update-summary]] - Check out what's been recently updated, added, or removed from the Dependency suite. We try to update this weekly!
 
 ### Setting up Dependency
 [[First Time Setup]] - step-by-step instructions for getting started with our scripts
