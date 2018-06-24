@@ -23,7 +23,7 @@ Dependency uses YAML files for customizing the scripts to your character. Start 
 
 [[YAML Basics: Part 3 - Intermediate Concepts]]
 
-[YAML Basics: Part 4 - Advanced Concepts](https://github.com/rpherbig/dr-scripts/wiki/YAML-Anchors) - Anchors - Whats the deal with `&`, `*` and `<< : *`
+[YAML Basics: Part 4 - Advanced Concepts](https://github.com/rpherbig/dr-scripts/wiki/YAML-Anchors) - Anchors - Whats the deal with `&`, `*` and `<< : *`?
 
 **YAML Setup**
 
