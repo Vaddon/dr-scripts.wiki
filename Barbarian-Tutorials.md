@@ -1,0 +1,115 @@
+# Combat Training
+Training a Barbarian in Dependency is pretty straight forward. Train all the weapons evenly, maintain stealth training (because it's easy), and climb the ladder. For a nearly-capped Barbarian example YAML, please check out Chuno's on the Github: https://github.com/rpherbig/dr-scripts/blob/master/profiles/Chuno-setup.yaml. 
+## Weapons
+The biggest question to begin with is how to train your weapons. There are 3 basic options:
+1. Train all weapons in a single hunt (my personal recommendation). 
+You're going to level/circle slowly anyway, so there's no reason to rush it. The benefit of being a Barb at higher circles is that you can train all weapons in a single hunt using whirlwind. Another addition I added was the ability to train weapons in the offhand while aiming, this has greatly increased our learning rates. An example of this power is:
+```
+   Parry Ability:   1### 56% very riveted  (29/34)     Small Edged:   1### 85% scrutinizing  (17/34)
+     Large Edged:   1### 70% scrutinizing  (17/34) Twohanded Edged:   1### 67% very focused  (21/34)
+     Small Blunt:   1### 38% scrutinizing  (17/34)     Large Blunt:   1### 30% scrutinizing  (17/34)
+ Twohanded Blunt:   1### 83% analyzing     (18/34)          Slings:   1### 97% studious      (19/34)
+             Bow:   1### 46% intrigued     (16/34)        Crossbow:   1### 25% scrutinizing  (17/34)
+          Staves:   1### 11% scrutinizing  (17/34)        Polearms:   1### 43% scrutinizing  (17/34)
+    Light Thrown:   1### 70% studious      (19/34)    Heavy Thrown:   1### 42% studious      (19/34)
+        Brawling:   1### 78% analyzing     (18/34)  Offhand Weapon:   1### 76% riveted       (28/34)
+   Melee Mastery:   1### 71% riveted       (28/34) Missile Mastery:   1### 69% very riveted  (29/34)
+       Expertise:   1### 77% fascinated    (25/34)
+```
+2. Train 4 primary weapons (required for circling) in a main hunt, and train the other 11 in a second hunt.
+3. Split the weapons into two hunts with 7 in one and 8 in the other.
+This is how I originally did it, and I wish I hadn't. If doing this method, you should split your throwing weapons and loadables up so that you don't get such huge RTs. This may be a moot point with the new offhand training during aiming though.
+## Stealth
+Get Panther, do not neglect stealth!
+Early on the best way to train stealth is as a training_ability:
+```
+training_abilities:
+  Stealth: 30
+```
+When you get 250 ranks of stealth or so, you'll minimum RT and be able to train with `use_stealth_attacks: true`. Both of these stop stealthing once you get above 31/34 stealth and just maintain that level over the rest of the hunt.
+## Dual Load
+You must maintain form Eagle for this to work, it's supported with the setting:
+```
+dual_load: true
+```
+## Expertise
+### Barbarian Analyze Combos
+Four combos are currently supported; we maintain the buffs and fill in with Analyze Flame, this helps maintain IF. Use `use_barb_combos: true` to automatically use them based on Expertise skill.
+1. Flame (0 ranks)
+2. Accuracy (50 ranks)
+3. Damage (125 ranks)
+4. Balance (600 ranks)
+
+
+### Combat Manuevers
+You can also train it using Combat Maneuvers in `training_abilities`:
+```
+training_abilities:
+  Charged Maneuver: 30
+```
+## Whirlwinding
+For training whirlwind the requirements are found here: https://elanthipedia.play.net/Whirlwind_(ability)
+This is handled in Dependency using `whirlwind_trainables`. We don't currently support two-handed whirlwinding. Two handers are used to maintain Barbarian Analyze Combos. You must use 1 handed templates for Whirlwinding. Turn combos on, turn weak attacks off (these override combos), and list all the weapons you want to use for whirlwinding in the `whirlwind_trainables` section:
+```
+use_barb_combos: true
+use_weak_attacks: false
+whirlwind_trainables:
+  - Large Edged
+  - Small Edged
+  - Large Blunt
+  - Small Blunt
+  - Polearms
+  - Staves
+```
+## Training While Aiming
+This will train the lowest skill listed in the offhand. One of the benefits of Barbarians is that we can train large weapons in the offhand, so just put everything in there.
+```
+aiming_trainables:
+- Tactics
+- Brawling
+- Small Edged
+- Large Edged
+- Small Blunt
+- Large Blunt
+- Light Thrown
+- Heavy Thrown
+- Staves
+- Polearms
+```
+# Magic & Skill Selection
+It is highly suggested that you aim for obtaining Powermonger early as it helps gives time remaining numbers for the buffs and helps maintain better levels of IF. Mastery's Titan and Tribalist are also imperitive as they give even more IF maintainance with their ability to lower the cost of our skills. Eventually you'll be at the point where you can maintain 5 berserks, 5 forms, and 3 meditations. 
+##Magic Training
+All of our skills are used in the `buff_nonspells` section. These skills are handled by doing the string on the timer. In the example below, the string `roar quiet wail` will be executed every 60 seconds.  You can literally put almost anything here and it will do that on the timer. `Chuno is my king: 30` is something I'm not opposed to. 👍 
+```
+buff_nonspells:
+  roar quiet wail: 60
+  barb_buffs:
+  - Contemplation
+  - Tenacity
+  - Bastion
+  - Python
+  - Piranha
+  - Eagle
+  - Dragon
+  - Monkey
+  - Famine
+  - Tornado
+  - Earthquake
+  - Wildfire
+  - Landslide
+```
+##Barbarian Research
+This is helpful early until you get more skills, and late when skills don't teach as well. This section only trains when the skill associated with it is below 30. This does incur a good sized RT (like 4-8 seconds), but you can research any skill in the `training_abilities` section:
+```
+training_abilities:
+  Barb Research Warding: 120
+  Barb Research Augmentation: 120
+  Barb Research Debilitation: 120
+```
+# General Advice
+If you feel like you are taking too much damage and having an issue climbing up, set `priority_defense: Parry Ability`, this should help. I actually run it all the time without an issue. Being a Weapons Primary, we drain quickly so this should be kept as capped as possible. 
+
+It is imperative you train all weapons. Not doing so is a huge detriment to our guild. Lich is setup to do just that, take advantage of it. Don't be _that guy/girl_!
+
+
+
