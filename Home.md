@@ -9,8 +9,6 @@
 ### Script Settings
 [[Lich Script Respository on Elanthipedia|https://elanthipedia.play.net/mediawiki/index.php/Lich_script_repository]] - a listing of all the scripts and their associated settings
 
-[[Magic and Ability Training In Depth]] - in depth on magic and training spells
-
 ### YAMLs
 [[YAML Basics: Intro]] - Dependency uses YAML files for customizing the scripts to your character. Start here for where to put the settings you just learned about!
 
@@ -19,6 +17,8 @@
 [[YAML Basics: Part-2 - Creating Your Own YAML]]
 
 [[YAML Basics: Part 3 - Intermediate Concepts]]
+
+[[Magic and Ability Training In Depth]] - in depth on magic and training spells
 
 ## Tutorials for Dependency scripts
 [[DR-Scripts Tutorials]] - player written guides for using and making the most out of the Dependency suite's scripts
