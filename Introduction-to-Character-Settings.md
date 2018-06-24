@@ -33,7 +33,7 @@ If the same setting occurs in multiple YAML files, then the last version of that
 
 ## What all can I configure?
 
-That's a good question! Take a look at the [[List of All Character Settings]]. Note: This moved to epedia and lists every script shipped by this. Click expand next to each script name to get more info on each one.
+That's a good question! Take a look at the [the list of settings on Elanthipedia](https://elanthipedia.play.net/Lich_script_repository). Click `EXPAND` next to each script name to get more info on each one.
 
 ## Debugging YAML files
 
