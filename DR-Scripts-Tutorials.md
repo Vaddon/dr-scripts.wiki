@@ -1,4 +1,4 @@
-# Guild Tutorials and Examples
+## Guild Tutorials and Examples
 |Guild|
 |---|
 |[[Barbarian Tutorials]]|
