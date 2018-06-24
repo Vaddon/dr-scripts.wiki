@@ -12,7 +12,7 @@
 [[Magic and Ability Training In Depth]] - in depth on magic and training spells
 
 ### YAMLs
-[[YAML Basics: Intro]] - an introduction on how settings work
+[[YAML Basics: Intro]]
 
 [[YAML Basics: Part 1]]
 
