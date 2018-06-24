@@ -21,7 +21,7 @@ You're going to level/circle slowly anyway, so there's no reason to rush it. The
 This is how I originally did it, and I wish I hadn't. If doing this method, you should split your throwing weapons and loadables up so that you don't get such huge RTs. This may be a moot point with the new offhand training during aiming though.
 ## Stealth
 Get [Panther](https://elanthipedia.play.net/Panther_Form), do not neglect stealth!
-Early on the best way to train stealth is as a training_ability:
+Early on the best way to train stealth is as a `training_ability`:
 ```
 training_abilities:
   Stealth: 30
