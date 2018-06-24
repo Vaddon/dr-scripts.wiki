@@ -66,20 +66,27 @@ vigpet:
     pet_type: warrior
     recast_every: 2100 # 35 minutes
     cast: cast warrior
-    mana: 20
+    mana: 50
     cambrinth:
-    - 20
-    - 20
-    - 20
+    - 50
 ```
+# Befores and Afters
+The befores are actions done before casting and the afters are exactly the opposite. They require matches.
+```
+  Shadowling:
+    mana: 50
+    cambrinth:
+    - 50
+    after:
+    - message: invoke shadowling
+      matches: You gesture
+```
+
 # base-spells.yaml
 Please note that a lot of settings are in the base-spells.yaml. This means a lot of spells can just be listed with their name. Please check the lich/scripts/data/base-spells.yaml file for all the spells that are supported and what they have as default values. As with all settings, you can override any of them by including it in your YAMLs. 
 ```
 Vigor:
-  mana: 20
+  mana: 50
   cambrinth:
-  - 20
-  - 20
-  - 20
-  - 20
+  - 50
 ```
