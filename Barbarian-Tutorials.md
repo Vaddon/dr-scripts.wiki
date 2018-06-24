@@ -111,8 +111,3 @@ If you feel like you are taking too much damage and having an issue climbing up,
 
 It is imperative you train all weapons. Not doing so is a huge detriment to our guild. Lich is setup to do just that, take advantage of it. Don't be _that guy/girl_!
 
-***
-
-# Return to DR Scripts Tutorials:
-https://github.com/rpherbig/dr-scripts/wiki/DR-Scripts-Tutorials
-
