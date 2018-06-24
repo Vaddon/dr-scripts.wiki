@@ -29,7 +29,7 @@ If the same setting occurs in multiple YAML files, then the last version of that
 
 ## What if I want more help starting out?
 
-[[YAMLs-and-You-pt-1:-Basic-YAML-Information]]
+[YAML Basics: Part 1](https://github.com/rpherbig/dr-scripts/wiki/YAML-Basics:-Part-1)
 
 ## What all can I configure?
 
