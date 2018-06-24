@@ -28,7 +28,7 @@ training_abilities:
 ```
 When you get 250 ranks of stealth or so, you'll hit minimum RT and be able to train with `use_stealth_attacks: true`. Both of these stop stealthing once you get above 31/34 stealth and just maintain that level over the rest of the hunt.
 ## Dual Load
-You must maintain [Eagle Form](https://elanthipedia.play.net/Eagle_Form) for this to work, it's supported with the setting:
+Dual load is supported if you meet the [requirements](https://elanthipedia.play.net/Dual_load) using the below setting:
 ```
 dual_load: true
 ```
