@@ -62,6 +62,7 @@ whirlwind_trainables:
 ```
 ## Training While Aiming
 This will train the lowest skill listed in the offhand. One of the benefits of Barbarians is that we can train large weapons in the offhand, so just put everything in there.
+> Remember, the weapons must be one handed!
 ```
 aiming_trainables:
 - Tactics
