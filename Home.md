@@ -1,20 +1,22 @@
+### Setting up Dependency
 [[First Time Setup]] - step-by-step instructions for getting started with our scripts
 
+### Script Settings
 [[E-pedia script info|https://elanthipedia.play.net/mediawiki/index.php/Lich_script_repository]] - a listing of all the scripts and their associated settings
-
-[YAML Basics](https://github.com/rpherbig/dr-scripts/wiki/YAML-Basics:-Part-1) - player written guides for using and making the most out of these scripts
 
 [[Introduction to Character Settings]] - an introduction on how settings work
 
 [[List of All Character Settings]] - a list of the settings you can customize
 
-[[DR-Scripts Tutorials]] - player written guides for using and making the most out of the Dependency suite's scripts
-
 [[List of All UserVars]] - a list of the UserVars used by these scripts
 
+### YAMLs
+[YAML Basics](https://github.com/rpherbig/dr-scripts/wiki/YAML-Basics:-Part-1) - player written guides for using and making the most out of these scripts
 
-### Interested in developing for dr-scripts?
+### Tutorials for Dependency scripts
+[[DR-Scripts Tutorials]] - player written guides for using and making the most out of the Dependency suite's scripts
 
+## Interested in developing for Dependency?
 [[Developer Setup]] - Get your development environment setup (Currently only documents Linux; Windows/Mac documentation is encouraged!)
 
 [Guide to forking, branches, and pull requests in github!](https://gist.github.com/Chaser324/ce0505fbed06b947d962)
