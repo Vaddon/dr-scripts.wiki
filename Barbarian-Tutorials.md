@@ -76,7 +76,7 @@ aiming_trainables:
 - Staves
 - Polearms
 ```
-# Magic & Skill Selection
+# Magic Training, Buffing, & Skill Recommendations
 It is highly suggested that you aim for obtaining [Powermonger](https://elanthipedia.play.net/Powermonger) early as it gives the time remaining numbers for more accurate buffing, and helps maintain better levels of IF. Mastery's [Titan](https://elanthipedia.play.net/Titan) and [Tribalist](Tribalist ) are also imperitive as they give even more IF maintainance with their ability to lower the cost of our skills. Eventually you'll be at the point where you can maintain 5 berserks, 5 forms, and 3 meditations.
 
 You can train magics a couple ways, they are:
