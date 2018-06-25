@@ -21,3 +21,6 @@ Not supported by DR-scripts. Contributions are welcomed!
 Since Traders use lunar magic, they have most of the moon mage script functionality at their disposal.
 
 ## Managing Starlight Aura
+
+# Running a Trader Shop
+Running a trader shop has limited support through dr-scripts, however the restocking of wares can be done through restock-shop
