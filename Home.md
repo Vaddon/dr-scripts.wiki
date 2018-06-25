@@ -1,4 +1,4 @@
-## Understand Dependency and Configuration
+## Understanding DR-Scripts and Configuration
 [Lich Scripting Engine](https://elanthipedia.play.net/Lich_scripting_engine)
 
 [What is DR-Scripts?](https://elanthipedia.play.net/Dr-scripts)
