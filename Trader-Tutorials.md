@@ -23,4 +23,4 @@ Spell | Supported? | Example|
 ## Managing Starlight Aura
 
 # Running a Trader Shop
-Running a trader shop has limited support through dr-scripts, however the restocking of wares can be done through restock-shop
+Restocking your shop wares can be done with the `restock-shop` script.
