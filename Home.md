@@ -3,17 +3,17 @@
 
 [What is DR-Scripts?](https://elanthipedia.play.net/Dr-scripts)
 
-### What's New with Dependency!
-[What's new!](https://github.com/rpherbig/dr-scripts/wiki/dr-scripts-update-summary) - Check out what's been recently updated, added, or removed from the Dependency suite. We try to update this weekly!
+### What's New with DR-Scripts!
+[What's new!](https://github.com/rpherbig/dr-scripts/wiki/dr-scripts-update-summary) - Check out what's been recently updated, added, or removed from the DR-Scripts suite. We try to update this weekly!
 
-### Setting up Dependency
+### Setting up DR-Scripts
 [[First Time Setup]] - step-by-step instructions for getting started with our scripts
 
 ### Script Settings
 [[Lich Script Respository on Elanthipedia|https://elanthipedia.play.net/mediawiki/index.php/Lich_script_repository]] - a listing of all the scripts and their associated settings
 
 ### YAMLs and Guides
-Dependency uses YAML files for customizing the scripts to your character. Start here for where to put the settings you just learned about!
+DR-Scripts uses YAML files for customizing the scripts to your character. Start here for where to put the settings you just learned about!
 
 [[YAML Basics: Intro]]
 
@@ -31,10 +31,10 @@ Dependency uses YAML files for customizing the scripts to your character. Start 
 
 [[Waggle Sets]] - in depth on using Waggle Sets for the `buff` script
 
-## Tutorials for Dependency scripts
+## Tutorials for DR-Scripts scripts
 [[DR-Scripts Tutorials]] - player written guides for using and making the most out of the Dependency suite's scripts
 
-## Interested in developing for Dependency?
+## Interested in developing for DR-Scripts ?
 [[Developer Setup]] - Get your development environment setup (Currently only documents Linux; Windows/Mac documentation is encouraged!)
 
 [Guide to forking, branches, and pull requests in github!](https://gist.github.com/Chaser324/ce0505fbed06b947d962)
