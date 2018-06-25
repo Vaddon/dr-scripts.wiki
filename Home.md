@@ -1,7 +1,7 @@
 ## Understand Dependency and Configuration
 [Lich Scripting Engine](https://elanthipedia.play.net/Lich_scripting_engine)
 
-[What is Dependency?](https://elanthipedia.play.net/Dependency)
+[What is DR-Scripts?](https://elanthipedia.play.net/Dr-scripts)
 
 ### What's New with Dependency!
 [What's new!](https://github.com/rpherbig/dr-scripts/wiki/dr-scripts-update-summary) - Check out what's been recently updated, added, or removed from the Dependency suite. We try to update this weekly!
