@@ -71,10 +71,8 @@ Empaths now have access to combat pets called Alfar Warriors. They run the spell
 ```
 buff_spells:
   Guardian Spirit:
-    abbrev: gs
     mana: 6
     recast: 0
-    cyclic: true
     cast: cast custom
     command: warrior to behavior aggressive
     expire: appears suddenly less real
