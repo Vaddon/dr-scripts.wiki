@@ -1,5 +1,5 @@
 # Combat Training
-Training a Barbarian in Dependency is pretty straight forward. Train all the weapons evenly, maintain stealth training (because it's easy), and climb the ladder. For a nearly-capped Barbarian example YAML, please check out [Chuno's](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Chuno-setup.yaml) on the Github. 
+Training a Barbarian in DR-Scripts is pretty straight forward. Train all the weapons evenly, maintain stealth training (because it's easy), and climb the ladder. For a nearly-capped Barbarian example YAML, please check out [Chuno's](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Chuno-setup.yaml) on the Github. 
 ## Weapons
 The biggest question to begin with is how to train your weapons. There are 3 basic options:
 1. Train all weapons in a single hunt (my personal recommendation). 
@@ -48,7 +48,7 @@ training_abilities:
   Charged Maneuver: 30
 ```
 ## Whirlwinding
-Whirlwind is supported if you meet the [requirements](https://elanthipedia.play.net/Whirlwind_(ability)). This is handled in Dependency using `whirlwind_trainables`. We don't currently support two-handed whirlwinding. Two handers are used to maintain Barbarian Analyze Combos. You must use 1 handed templates for Whirlwinding. Turn combos on, turn weak attacks off (these override combos), and list all the weapons you want to use for whirlwinding in the `whirlwind_trainables` section:
+Whirlwind is supported if you meet the [requirements](https://elanthipedia.play.net/Whirlwind_(ability)). This is handled in DR-Scripts using `whirlwind_trainables`. We don't currently support two-handed whirlwinding. Two handers are used to maintain Barbarian Analyze Combos. You must use 1 handed templates for Whirlwinding. Turn combos on, turn weak attacks off (these override combos), and list all the weapons you want to use for whirlwinding in the `whirlwind_trainables` section:
 ```
 use_barb_combos: true
 use_weak_attacks: false
