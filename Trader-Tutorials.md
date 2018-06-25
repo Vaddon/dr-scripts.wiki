@@ -15,6 +15,11 @@ This is by far the quickest and easiest way to train trading, limited only by th
 # Magic
 Since Traders use lunar magic, they have most of the moon mage script functionality at their disposal.
 
+Given that Trader magic is brand new to DragonRealms, developing support for all the spells is on-going. Below you can find a table to see if the spell is supported and a settings example.
+
+Spell | Supported? | Example|
+------|------------|--------|
+
 ## Managing Starlight Aura
 
 # Running a Trader Shop
