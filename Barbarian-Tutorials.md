@@ -33,6 +33,8 @@ Dual load is supported if you meet the [requirements](https://elanthipedia.play.
 dual_load: true
 ```
 ## Expertise
+This skill can be trained two ways with dr-scripts.
+
 ### Barbarian Analyze Combos
 Four [analyze](https://elanthipedia.play.net/Analyze_command) combos are currently supported; we maintain the buffs and fill in with Analyze Flame, this helps maintain IF. Use `use_barb_combos: true` to automatically use them based on Expertise skill.
 1. Flame (0 ranks)
@@ -42,7 +44,7 @@ Four [analyze](https://elanthipedia.play.net/Analyze_command) combos are current
 
 
 ### Combat Manuevers
-You can also train it using Combat Maneuvers in `training_abilities`:
+Combat Maneuvers in `training_abilities:`, is another method of training Expertise. This will use a maneuver on a timer based on the current weapon being held. 
 ```
 training_abilities:
   Charged Maneuver: 30
