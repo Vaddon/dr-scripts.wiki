@@ -77,9 +77,16 @@ aiming_trainables:
 - Polearms
 ```
 # Magic & Skill Selection
-It is highly suggested that you aim for obtaining [Powermonger](https://elanthipedia.play.net/Powermonger) early as it gives the time remaining numbers for more accurate buffing, and helps maintain better levels of IF. Mastery's [Titan](https://elanthipedia.play.net/Titan) and [Tribalist](Tribalist ) are also imperitive as they give even more IF maintainance with their ability to lower the cost of our skills. Eventually you'll be at the point where you can maintain 5 berserks, 5 forms, and 3 meditations. 
-##Magic Training
-All of our skills are used in the `buff_nonspells` section. These skills are handled by doing the string on the timer. In the example below, the string `roar quiet wail` will be executed every 60 seconds.  You can literally put almost anything here and it will do that on the timer. `Chuno is my king: 30` is something I'm not opposed to. 👍 
+It is highly suggested that you aim for obtaining [Powermonger](https://elanthipedia.play.net/Powermonger) early as it gives the time remaining numbers for more accurate buffing, and helps maintain better levels of IF. Mastery's [Titan](https://elanthipedia.play.net/Titan) and [Tribalist](Tribalist ) are also imperitive as they give even more IF maintainance with their ability to lower the cost of our skills. Eventually you'll be at the point where you can maintain 5 berserks, 5 forms, and 3 meditations.
+
+You can train magics a couple ways, they are:
+
+## Magic Training
+All of our skills are used in the `buff_nonspells` section. These skills are handled by doing the string on the timer. In the example below, the string `roar quiet wail` will be executed every 60 seconds.  You can literally put almost anything here and it will do that on the timer. `yell Chuno is my king: 30` is something I'm not opposed to. 👍 
+
+Buff spells are also handled here. Using the `barb_buffs:` tag, you can list all of your abilities here. Most buffs are supported, some are not. Please see `lich/scripts/data/base-spells.yaml` for a list of supported Barb buffs. 
+> Note that while Tsunami is listed, it isn't really supported at this time due to how it works with only held non thrown and non-ranged weapons.
+
 ```
 buff_nonspells:
   roar quiet wail: 60
@@ -98,7 +105,8 @@ buff_nonspells:
   - Wildfire
   - Landslide
 ```
-##Barbarian Research
+
+## Barbarian Research
 This is helpful early until you get more skills, and late when skills don't teach as well. This section only trains when the skill associated with it is below 30. This does incur a good sized RT (like 4-8 seconds), but you can research any skill in the `training_abilities` section:
 ```
 training_abilities:
@@ -109,5 +117,5 @@ training_abilities:
 # General Advice
 If you feel like you are taking too much damage and having an issue climbing up, set `priority_defense: Parry Ability`, this should help. I actually run it all the time without an issue. Being a Weapons Primary, we drain quickly so this should be kept as capped as possible. 
 
-It is imperative you train all weapons. Not doing so is a huge detriment to our guild. Lich is setup to do just that, take advantage of it. Don't be _that guy/girl_!
+It is imperative you train all weapons. Not doing so is a huge detriment to our guild. Lich is setup to do just that, take advantage of it. Don't be _that_ Barb!
 
