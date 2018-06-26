@@ -4,7 +4,8 @@ Bards don't train abnormal from many other magic using guilds. The basics are st
 We're a little tricky due to our cyclics. BOS doesn't teach TM well, but PYRE does. DMRS teaches debil great, but it also stuns and knockdowns, so your defenses don't get trained as well. There are three ways to train that I can see.
 
 1. Probably the most efficient way, but requires a Fire Ball scroll. Run a cyclic debil, I just like DALU, with Fire Ball. Being Elemental, it just works well and trains with ease.
-2. You can run two offensive cyclics as such:
+
+2. You can run two offensive cyclics. this will swap between the cyclics and lock both skills. I normally run this method due to not wanting to find Fire Ball scrolls, etc... it's free.
 ```
 offensive_spells:
 - skill:  Debilitation
@@ -14,7 +15,7 @@ offensive_spells:
   name: Pheonix's Pyre
   cast_only_to_train: true
 ```
-This will swap between the cyclics and lock both skills. I normally run this method due to not wanting to find Fire Ball scrolls, etc... it's free.
+
 3. Thirdly, you can just run BOS with either a debil cyclic or DMRS. BOS doesn't train very well, but it does train.
 
 # Training Bardic Lore
