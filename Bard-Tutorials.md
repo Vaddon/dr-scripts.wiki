@@ -46,5 +46,5 @@ hunting_info:
   :duration: 30
   before:
   - go2 ROOMNUMBER
-  - Performance
+  - performance
 ```
