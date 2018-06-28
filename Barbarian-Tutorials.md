@@ -64,7 +64,7 @@ whirlwind_trainables:
 ```
 ## Training While Aiming
 This will train the lowest skill listed in the offhand. One of the benefits of Barbarians is that we can train large weapons in the offhand, so just put everything in there. Utilizes the setting `using_light_crossbow: true` which if set to true, opens up 'swinging' options in the trainer. 
-> Remember, the weapons must be one handed and not a swappable weapon!
+> Remember, the weapons must be one handed and not swappable!
 ```
 using_light_crossbow: true #only put true if true!
 aiming_trainables:
