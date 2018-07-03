@@ -1,6 +1,6 @@
 **20180624-20180703 changes:**
 
-* picking pet boxes in combat is now supported and used by adding Locks: 100 to your yaml, replacing 100 with however many seconds you want to between attempts.
+* picking pet boxes in combat is now supported and used by adding Locks: 100 to training_abilities: in your yaml, replacing 100 with however many seconds you want to between attempts.
 
 * a fork of go2 was accepted which fixes the drag feature in dragonrealms. Also more info was added to ;go2 targets such as nexus info. 
 
