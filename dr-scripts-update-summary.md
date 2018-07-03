@@ -26,7 +26,7 @@
 
 * a better elemental mana room was added to black_apes.
 
-* links.lic was cleaned up, and the wiki intro page was aksi cleaned up. some guild specific guides to using lich were added to it also. https://github.com/rpherbig/dr-scripts/wiki and https://github.com/rpherbig/dr-scripts/wiki/DR-Scripts-Tutorials
+* links.lic was cleaned up, and the wiki intro page was also cleaned up. some guild specific guides to using lich were added to it also. https://github.com/rpherbig/dr-scripts/wiki and https://github.com/rpherbig/dr-scripts/wiki/DR-Scripts-Tutorials
 
 * xalashar climbing was added to athletics.lic, callable with ;athletics xalashar
 
