@@ -32,11 +32,11 @@
 
 * buffing when using the forge.lic script (workorders does this) is supported now via a waggle set named forge:
 
-* devour called i necromancer_healing: in your yaml (aka in a safe room) now properly waits for the buff duration before recasting if you need it, instead of spamming it constantly.
+* devour called in necromancer_healing: in your yaml (aka in a safe room) now properly waits for the buff duration before recasting if you need it, instead of spamming it constantly.
 
-* sew now buys straight pins if you don't have any at the start, needed after cloth workorders were added
+* sew.lic now buys straight pins if you don't have any at the start, needed after cloth workorders were added and people didn't have them.
 
-* sell_loot_skip_exchange: yaml setting was added to keep other currencies instead of exchanging them.
+* sell_loot_skip_exchange: true yaml setting was added to keep other currencies instead of exchanging them.
 
 * sew.lic is now more defensive about crafting with other characters that have names that start with My in the room.
 
