@@ -10,7 +10,7 @@
 
 * a workorder_cash_on_hand: yaml option was added to customize how much you take out, needed for some high volume recipes like tables. defaults to 5000 if not set.
 
-* a bunch of cloth workorders were turned in for the ;workorders script for 401+ ranks when knitting starts getting hard to find, note that you will need to adjust your tools for this, adding outfitting_tools: to your yaml. Support for repairing sewing tools listed in that was also added.
+* a bunch of cloth workorders were turned on for the ;workorders script for 401+ ranks when knitting starts getting hard to find, note that you will need to adjust your tools for this, adding outfitting_tools: to your yaml. Support for repairing sewing tools listed in that was also added.
 
 * cleric-quest was fixed to always refresh stats for drinfomon when the script is run so it knows your proper level
 
