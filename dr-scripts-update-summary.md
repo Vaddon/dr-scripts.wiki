@@ -1,3 +1,54 @@
+**20180624-20180703 changes:**
+
+* picking pet boxes in combat is now supported and used by adding Locks: 100 to your yaml, replacing 100 with however many seconds you want to between attempts.
+
+* a fork of go2 was accepted which fixes the drag feature in dragonrealms. Also more info was added to ;go2 targets such as nexus info. 
+
+* an option to leave combat if a skill drops too low, so you can train athletics if it drops under 1/34 mindstates.
+
+* some non-workorder recipes in crossing-training were fixed.
+
+* a workorder_cash_on_hand: yaml option was added to customize how much you take out, needed for some high volume recipes like tables. defaults to 5000 if not set.
+
+* a bunch of cloth workorders were turned in for the ;workorders script for 401+ ranks when knitting starts getting hard to find, note that you will need to adjust your tools for this, adding outfitting_tools: to your yaml. Support for repairing sewing tools listed in that was also added.
+
+* cleric-quest was fixed to always refresh stats for drinfomon when the script is run so it knows your proper level
+
+* a bunch of new validate checks were added for things like Locks, crafting_training_spells
+
+* a bunch of fixes were added to aiming_training (which trains things offhand while aiming loadables), Also a new setting using_light_crossbow: true was added, which will allow using melee offhand instead of just thrown with crossbow. Heavy crossbows lose aim if you hold a weapon.
+
+* various missing recipes were added to base-recipes so they work with the crafting scripts.
+
+* restock now allows defining hometown: per item so you take out the correct local currency if you are using items in multiple provinces.
+
+* steal.lic was updated to not get stuck if you get a You haven't picked something to steal! message.
+
+* a better elemental mana room was added to black_apes.
+
+* links.lic was cleaned up, and the wiki intro page was aksi cleaned up. some guild specific guides to using lich were added to it also. https://github.com/rpherbig/dr-scripts/wiki and https://github.com/rpherbig/dr-scripts/wiki/DR-Scripts-Tutorials
+
+* xalashar climbing was added to athletics.lic, callable with ;athletics xalashar
+
+* buffing when using the forge.lic script (workorders does this) is supported now via a waggle set named forge:
+
+* devour called i necromancer_healing: in your yaml (aka in a safe room) now properly waits for the buff duration before recasting if you need it, instead of spamming it constantly.
+
+* sew now buys straight pins if you don't have any at the start, needed after cloth workorders were added
+
+* sell_loot_skip_exchange: yaml setting was added to keep other currencies instead of exchanging them.
+
+* sew.lic is now more defensive about crafting with other characters that have names that start with My in the room.
+
+* craft.lic was added. It crafts 1 item and does exactly what crossing-training does without workorders. So you can use craft outfitting for example as a before: instead of doing a full workorder.
+
+* performance training logic while using a textbook or compendium was moved out of crossing-training, so it works even just running first-aid on its own.
+
+* nexus support was added to setupalias.lic, rerun the script to update your aliases.
+
+* there were a substantial amount of commits refining and fixing up newer features in combat-trainer.
+
+
 **20180612-20180623 changes:**
 
 * this summary was added to ;links
