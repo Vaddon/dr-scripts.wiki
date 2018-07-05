@@ -4,7 +4,7 @@
 
 * a fork of go2 was accepted which fixes the drag feature in dragonrealms. Also more info was added to ;go2 targets such as nexus info. 
 
-* an option to leave combat if a skill drops too low stop_on_low: was added, so you can train athletics if it drops under 1/34 mindstates.
+* an option to leave combat if a skill drops too low stop_on_low: was added. As an example can leave to train combat if athletics drops below 1 mindstate.
 
 * some non-workorder recipes in crossing-training were fixed.
 
