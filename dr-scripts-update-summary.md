@@ -21,7 +21,7 @@
 
 * also, a script called sell-pouch was added for a trader to use just to train trading skill, by calling it in a before: for example.
 
-* shard athletics in athletics.lic got an overhaul with many more climbing spots at various ranks, instead of relying on peeople setting climbing_target. It also now swims in arthe dale instead of climbing the crossing walls for the first 30 ranks. This is just ;athletics not crossing-training, but it should be standardized soon.
+* shard athletics in athletics.lic got an overhaul with many more climbing spots at various ranks, instead of relying on people setting climbing_target. It also now swims in arthe dale instead of climbing the crossing walls for the first 30 ranks. This is just ;athletics not crossing-training, but it should be standardized soon.
 
 * smoke.lic was added to train smoke images, it requires a lighter for now.
 
