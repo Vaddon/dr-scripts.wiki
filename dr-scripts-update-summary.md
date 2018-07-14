@@ -11,7 +11,7 @@
 
 * all non-workorder crafting was gutted from crossing-training and it now uses craft.lic directly.
 
-* crossing-training had a number of fixes and improvements. combat lockpicking now works with whirlwinding and also with summoned weapons by lowering them to the ground, a fix was added for situations where you get searched out before backstabbing, spells can now have the use_stealth attribute to hide before casting, and various other bugfixes.
+* combat-trainer had a number of fixes and improvements. combat lockpicking now works with whirlwinding and also with summoned weapons by lowering them to the ground, a fix was added for situations where you get searched out before backstabbing, spells can now have the use_stealth attribute to hide before casting, and various other bugfixes.
 
 * theurgy now handles buying oil in hometown: Hib
 
