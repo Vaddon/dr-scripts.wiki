@@ -1,3 +1,35 @@
+**20180704-20180714 changes:**
+* remedy.lic now supports a buffing waggle set named remedy
+
+* nexus.lic was added that walks to a nexus point you decide and sacrifices. see ;nexus help for the options.
+
+* ;steal crowd-sourced data got a massive overhaul and more items should be available to steal.
+
+* dragging over a climb with go2 was fixed.
+
+* study-art now plays instruments directly instead of relying on crossing-training for zill support.
+
+* all non-workorder crafting was gutted from crossing-training and it now uses craft.lic directly.
+
+* crossing-training had a number of fixes and improvements. combat lockpicking now works with whirlwinding and also with summoned weapons by lowering them to the ground, a fix was added for situations where you get searched out before backstabbing, spells can now have the use_stealth attribute to hide before casting, and various other bugfixes.
+
+* theurgy now handles buying oil in hometown: Hib
+
+* the frost_angiswaerd hunting area was added to base-hunting
+
+* a script called gpouch was added to hand mass amounts of pouches to a trader to sell.
+
+* also, a script called sell-pouch was added for a trader to use just to train trading skill, by calling it in a before: for example.
+
+* shard athletics in athletics.lic got an overhaul with many more climbing spots at various ranks, instead of relying on peeople setting climbing_target. It also now swims in arthe dale instead of climbing the crossing walls for the first 30 ranks. This is just ;athletics not crossing-training, but it should be standardized soon.
+
+* smoke.lic was added to train smoke images, it requires a lighter for now.
+
+* performance.lic was changed to not clean zills during first aid, that was causing issues for some people.
+
+* the repair npc in shard was switched to Ylono for both metal and leather, no need to go to 2 npcs.
+
+
 **20180624-20180703 changes:**
 
 * picking pet boxes in combat is now supported and used by adding Locks: 100 to training_abilities: in your yaml, replacing 100 with however many seconds you want to between attempts.
