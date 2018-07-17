@@ -1,3 +1,12 @@
+# Code review legend
+If needed, include the legend for code review comments:
+
+> :bulb: This comment is an idea or recommendation. The PR can be merged without addressing it.
+
+> :question: This comment is a question that needs to be answered before I can properly review the PR. The PR cannot be merged until the question is answered.
+
+> :x: This comment is a concern that I would like addressed before the PR is merged. Please make a code change addressing the comment, or have a conversation with me to assuage my concerns.
+
 # get_settings and script args
 It's not as easy as calling `get_settings` if the script can take args which represent other YAML files to load or settings to overwrite. For example, see https://github.com/rpherbig/dr-scripts/pull/2239/files#r157391191
 
