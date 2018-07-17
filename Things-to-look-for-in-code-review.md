@@ -36,3 +36,7 @@ Self explanatory maybe?
 # If a new setting is created that is an array or hash, it needs a corresponding entry in `base-empty.yaml`
 
 See https://github.com/rpherbig/dr-scripts/pull/2311#discussion_r160055168
+
+# If a script has Flags.add, it should add Flags.delete in before_dying.
+
+Only reason not to would be if you depend on those flags in multiple scripts, which should only happen in common-* files.
