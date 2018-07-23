@@ -19,8 +19,10 @@ Non-weapon skills to practice while in combat.
 ### Empath Only:
 * `Perc Health`: perceive health
 
-### Moon Mage Only: 
+### Moon Mage & Trader: 
 * `PercMana`: perceive mana
+
+### Moon Mage Only:
 * `Astro`: predict weather
 
 ### Thief Only: 
