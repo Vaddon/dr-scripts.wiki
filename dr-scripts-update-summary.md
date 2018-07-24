@@ -50,6 +50,9 @@
 
 * arrow and bolt vendors in hib were added to base-comsumables.yaml so they can be used by restock
 
+* Ratha maps were cleaned up and should work better with go2 now
+
+
 **20180704-20180714 changes:**
 * remedy.lic now supports a buffing waggle set named remedy
 
