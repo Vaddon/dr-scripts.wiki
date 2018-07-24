@@ -1,3 +1,55 @@
+**20180714 to 20180724 update summary**
+
+* base.yaml now has a ton of new comments on what the settings actually do
+
+* magic training via crafting_training_spells was added to both outdoorsmanship.lic and mech-lore.lic, reminder to populate spells in that with no cambrinth so they don't add RT. auto_mana does not work.
+
+* sanowret-crystal was changed to not run during combat-trainer, and all crafting scripts, and also fixed to not cause a large cpu hit if you are in a room where you can not use it (like Dokt's)
+
+* cycle_armors was changed to take into account mindstates and stop swapping if locked, previously it just swapped on a timer. cycle_armors_hysteresis: false can be added if you want the old functionality
+
+* combat teaching was added to combat-trainer. you can now set Teach: 60 (arbitrary number, will try every minute) in your training_abilities: to teach a hunting_buddy if they are in the room. the default skill is evasion and combat_teaching_skill: is the setting to change it
+
+* gpouch.lic was updated to allow selling pouches to a trader as well as just giving pouches to them to sell. 
+
+* skill-recorder was updated to check if you are a thief with tunnel access to set a uservar allowing tunnel usage in both shard and crossing, the map was fixed up to accommodate that also.
+
+* there were lots of stealing item fixes around the world where previously items would not be considered for stealing.
+
+* vipers_and_serpent hunting area was added outside of riverhaven
+
+* the default number of collects in outdoorsmanship.lic was changed to 4 to allow actually casting a spell
+
+* athletics.lic now does the arthe dale pond until 50 ranks
+
+* Atik'et anatomy chart was fixed to work in base-anatomy-charts, it was getting skipped before.
+
+* new validation tests were added to validate.lic for dance_skill, and currency notation (1000 vs 1 gold for different options)
+
+* all scripts besides common ones that set up flags now delete them on script exit instead of lingering around. Flags check a regex agaist every line that comes in to the game and that adds up.
+
+* craft.lic no longer does forging workorders, that was a mistaken inclusion
+
+* an issue with lowering summoned weapons in combat-trainer was fixed
+
+* pauses added previously to first-aid.lic were removed
+
+* performance.lic will no longer spam stop play, clean zills, start play if you don't have a cham cloth
+
+* some spells in base-spells were corrected
+
+* carve.lic switched back to another way to search for surface polish so you don't end up buying a bunch if you have a container you can not tap items in.
+
+* all crafting magic routines were changed to release symb on exit
+
+* smartlisten.lic was updated to not be paused if you ;pa
+
+* shard gates wont get stuck spamming trying to go through them for citizens who are wanted
+
+* Magnetic Ballista was changed to a Utility spell in base-spells, and an expire message so you can recast when it's down
+
+* arrow and bolt vendors in hib were added to base-comsumables.yaml so they can be used by restock
+
 **20180704-20180714 changes:**
 * remedy.lic now supports a buffing waggle set named remedy
 
