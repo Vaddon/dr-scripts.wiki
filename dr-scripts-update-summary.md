@@ -4,11 +4,11 @@
 
 * magic training via crafting_training_spells was added to both outdoorsmanship.lic and mech-lore.lic, reminder to populate spells in that with no cambrinth so they don't add RT. auto_mana does not work.
 
-* sanowret-crystal was changed to not run during combat-trainer, and all crafting scripts, and also fixed to not cause a large cpu hit if you are in a room where you can not use it (like Dokt's)
+* sanowret-crystal was changed to not run during combat-trainer, all crafting scripts, and also fixed to not cause a large cpu hit if you are in a room where you can not use it (like Dokt's)
 
 * cycle_armors was changed to take into account mindstates and stop swapping if locked, previously it just swapped on a timer. cycle_armors_hysteresis: false can be added if you want the old functionality
 
-* combat teaching was added to combat-trainer. you can now set Teach: 60 (arbitrary number, will try every minute) in your training_abilities: to teach a hunting_buddy if they are in the room. the default skill is evasion and combat_teaching_skill: is the setting to change it
+* combat teaching was added to combat-trainer. you can now set Teach: 60 (arbitrary number, 60 will try every minute) in your training_abilities: to teach a hunting_buddy if they are in the room. the default skill is evasion and combat_teaching_skill: is the setting to change it
 
 * gpouch.lic was updated to allow selling pouches to a trader as well as just giving pouches to them to sell. 
 
