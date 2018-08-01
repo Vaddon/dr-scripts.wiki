@@ -1,3 +1,25 @@
+**20180725 to 20180801 update summary**
+
+* favor altar support was added. You can now use any of the 39 aspects as a favor_god: and it is significantly faster than doing the puzzle at higher amounts of favors. Multi province favors will be there in the next week or so. hometown: Shard supports Kuniyo, Trothfang, Everild, Kerenhappuch, and Hodierna. You can enable it in training-manager with use_favor_altars: true in your yaml. It requires a water holder like a chalice sold at the clerics shop, and water_holder: chalice in your yaml also. It purchases a primer from the wandering vendors, then cleans the altar and offers the primer to get an orb.
+
+* a bug causing combat-trainer to get stuck aiming and loading repeatedly was fixed.
+
+* a pet_on_hand: option was added for pick.lic to keep a certain amount of pets then open the rest normally.
+
+* jail-buddy and levelup were fixed to work on Ratha, and some crafting rooms were added there for forging.
+
+* athletics.lic had an overhaul on what it decides to climb. multiple new climbing targets were added at various ranges and you will now stay in zoluren for higher levels of athletics. 290-425 now climb practices the segoltha bank in crossing, 425-599 now climb practice the rocks near arthelun and 600+ climbs the climbs in xalas for hometown: Crossing, and 850+ with hometown: Shard automatically switches to climbing wyvern mountain as well as the undergondola.
+
+* sanowret-crystal.lic won't gaze then immediately stow a non-worn crystal. 
+
+* astrology prediction targets are now customizable, so you can predict certain skills you don't care about without hampering your combat skills.
+
+* skill-recorder now scans for skill updates every 30 seconds instead of 2
+
+* metal masks were disabled from blacksmithing workorders, and multiple recipes that were invalid in base-recipes were fixed.
+
+* MF and regalia cast messages were added to stop throwing a bput error.
+
 **20180714 to 20180724 update summary**
 
 * base.yaml now has a ton of new comments on what the settings actually do
