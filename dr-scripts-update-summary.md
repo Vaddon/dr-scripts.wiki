@@ -6,6 +6,8 @@
 
 * a pet_on_hand: option was added for pick.lic to keep a certain amount of pets then open the rest normally.
 
+* Crafting scripts now bail if the recipe is not available instead of getting hung, and warn you to upgrade your crafting book.
+
 * jail-buddy and levelup were fixed to work on Ratha, and some crafting rooms were added there for forging.
 
 * athletics.lic had an overhaul on what it decides to climb. multiple new climbing targets were added at various ranges and you will now stay in zoluren for higher levels of athletics. 290-425 now climb practices the segoltha bank in crossing, 425-599 now climb practice the rocks near arthelun and 600+ climbs the climbs in xalas for hometown: Crossing, and 850+ with hometown: Shard automatically switches to climbing wyvern mountain as well as the undergondola.
