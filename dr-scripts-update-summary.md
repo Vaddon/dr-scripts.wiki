@@ -4,7 +4,7 @@
 
 * a bug causing combat-trainer to get stuck aiming and loading repeatedly was fixed.
 
-* a pet_on_hand: option was added for pick.lic to keep a certain amount of pets then open the rest normally.
+* a pet_on_hand: option was added for pick.lic to keep a certain amount of pets then open the rest normally. Note that this requires adding the force option to pick pets if you want to make all of them without setting it, like ;pick pets 100 force.
 
 * Crafting scripts now bail if the recipe is not available instead of getting hung, and warn you to upgrade your crafting book.
 
