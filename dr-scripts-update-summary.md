@@ -1,3 +1,42 @@
+**20180802 to 20180820 update summary**
+
+* ;favor now turns in orbs at favor altars in different provinces instead of forcing you to return orbs in crossing, and getting/turning in favor orbs in shard is fully working. use_favor_altars: true is requiired, as well as some sort to of water holder defined as water_holder: chalice in your yaml for example. Shard only supports Kuniyo, Trothfang, Everild, Kerenhappuch, and Hodierna.
+
+* ;theurgy now refills your water_container: with holy water when you run out
+
+* ;learned has a reset argument now to reset the tracking
+
+* you can now force all boxes to be disarmed careful via  lockpick_force_disarm_careful: true in your yaml
+
+* the t2 training script was added as an alternative to training-manager
+
+* new khri are now supported, as well as dual_load: true for thieves
+
+* thieves can now listen to warding classes with ;smartlisten
+
+* stone carving workorders were fixed to pick up the rock after you redeem the deed
+
+* successfully pleading innocent after being arrested in hib is working now
+
+* riverhaven works for cloth crafting now that pins were added
+
+* eluned and faenella altars were fixed for ;favors
+
+* restock is skipped in hunting-buddy if sell_loot_skip_bank is enabled
+
+* ;pick was updated to allow storing harvested trap components. You need component_container: set in your yml.
+
+* crossing-training was switched over to use athletics.lic instead of its own built in logic, it now works in multiple provinces.
+
+* new rooms were added to forging for muspar'i and crossing
+
+* the dark_fiends hunting area was added
+
+* cleric requirements for 70-200 were fixed in ;circlecheck
+
+* climbing_rope_adjective: was added to allow using different adjectives in ;athletics, it defaults to climbing
+
+
 **20180725 to 20180801 update summary**
 
 * favor altar support was added. You can now use any of the 39 aspects as a favor_god: and it is significantly faster than doing the puzzle at higher amounts of favors. Multi province favors will be there in the next week or so. hometown: Shard supports Kuniyo, Trothfang, Everild, Kerenhappuch, and Hodierna. You can enable it in training-manager with use_favor_altars: true in your yaml. It requires a water holder like a chalice sold at the clerics shop, and water_holder: chalice in your yaml also. It purchases a primer from the wandering vendors, then cleans the altar and offers the primer to get an orb.
