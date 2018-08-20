@@ -1,16 +1,16 @@
 **20180802 to 20180820 update summary**
 
-* ;favor now turns in orbs at favor altars in different provinces instead of forcing you to return orbs in crossing, and getting/turning in favor orbs in shard is fully working. use_favor_altars: true is requiired, as well as some sort to of water holder defined as water_holder: chalice in your yaml for example. Shard only supports Kuniyo, Trothfang, Everild, Kerenhappuch, and Hodierna.
+* ;favor now turns in orbs at favor altars in different provinces instead of forcing you to return orbs in crossing, and getting/turning in favor orbs in shard is fully working. `use_favor_altars: true` is requiired, as well as some sort to of water holder defined as `water_holder: chalice` in your yaml for example. Shard only supports Kuniyo, Trothfang, Everild, Kerenhappuch, and Hodierna.
 
-* ;theurgy now refills your water_container: with holy water when you run out
+* ;theurgy now refills your `water_container:` with holy water when you run out
 
 * ;learned has a reset argument now to reset the tracking
 
-* you can now force all boxes to be disarmed careful via  lockpick_force_disarm_careful: true in your yaml
+* you can now force all boxes to be disarmed careful via `lockpick_force_disarm_careful: true` in your yaml
 
 * the t2 training script was added as an alternative to training-manager
 
-* new khri are now supported, as well as dual_load: true for thieves
+* new khri are now supported, as well as `dual_load: true` for thieves
 
 * thieves can now listen to warding classes with ;smartlisten
 
@@ -20,11 +20,11 @@
 
 * riverhaven works for cloth crafting now that pins were added
 
-* eluned and faenella altars were fixed for ;favors
+* eluned and faenella altars were fixed for ;favors in zoluren
 
-* restock is skipped in hunting-buddy if sell_loot_skip_bank is enabled
+* restock is skipped in hunting-buddy if `sell_loot_skip_bank: true` is enabled
 
-* ;pick was updated to allow storing harvested trap components. You need component_container: set in your yml.
+* ;pick was updated to allow storing harvested trap components. You need `component_container:` set in your yml.
 
 * crossing-training was switched over to use athletics.lic instead of its own built in logic, it now works in multiple provinces.
 
@@ -34,7 +34,7 @@
 
 * cleric requirements for 70-200 were fixed in ;circlecheck
 
-* climbing_rope_adjective: was added to allow using different adjectives in ;athletics, it defaults to climbing
+* `climbing_rope_adjective:` was added to allow using different adjectives in ;athletics, it defaults to climbing
 
 
 **20180725 to 20180801 update summary**
