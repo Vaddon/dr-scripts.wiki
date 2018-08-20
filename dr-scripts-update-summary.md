@@ -1,6 +1,6 @@
 **20180802 to 20180820 update summary**
 
-* ;favor now turns in orbs at favor altars in different provinces instead of forcing you to return orbs in crossing, and getting/turning in favor orbs in shard is fully working. `use_favor_altars: true` is requiired, as well as some sort to of water holder defined as `water_holder: chalice` in your yaml for example. Shard only supports Kuniyo, Trothfang, Everild, Kerenhappuch, and Hodierna.
+* ;favor now turns in orbs at favor altars in different provinces instead of forcing you to return orbs in crossing, and getting/turning in favor orbs in shard is fully working. `use_favor_altars: true` is required, as well as some sort to of water holder defined as `water_holder: chalice` in your yaml for example. Shard only supports Kuniyo, Trothfang, Everild, Kerenhappuch, and Hodierna.
 
 * ;theurgy now refills your `water_container:` with holy water when you run out
 
