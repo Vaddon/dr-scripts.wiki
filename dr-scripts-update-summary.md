@@ -39,17 +39,17 @@
 
 **20180725 to 20180801 update summary**
 
-* favor altar support was added. You can now use any of the 39 aspects as a favor_god: and it is significantly faster than doing the puzzle at higher amounts of favors. Multi province favors will be there in the next week or so. hometown: Shard supports Kuniyo, Trothfang, Everild, Kerenhappuch, and Hodierna. You can enable it in training-manager with use_favor_altars: true in your yaml. It requires a water holder like a chalice sold at the clerics shop, and water_holder: chalice in your yaml also. It purchases a primer from the wandering vendors, then cleans the altar and offers the primer to get an orb.
+* favor altar support was added. You can now use any of the 39 aspects as a favor_god: and it is significantly faster than doing the puzzle at higher amounts of favors. Multi province favors will be there in the next week or so. hometown: Shard supports Kuniyo, Trothfang, Everild, Kerenhappuch, and Hodierna. You can enable it in training-manager with `use_favor_altars: true` in your yaml. It requires a water holder like a chalice sold at the clerics shop, and water_holder: chalice in your yaml also. It purchases a primer from the wandering vendors, then cleans the altar and offers the primer to get an orb.
 
 * a bug causing combat-trainer to get stuck aiming and loading repeatedly was fixed.
 
-* a pet_on_hand: option was added for pick.lic to keep a certain amount of pets then open the rest normally. Note that this requires adding the force option to pick pets if you want to make all of them without setting it, like ;pick pets 100 force.
+* a `pet_on_hand:` option was added for pick.lic to keep a certain amount of pets then open the rest normally. Note that this requires adding the force option to pick pets if you want to make all of them without setting it, like ;pick pets 100 force.
 
 * Crafting scripts now bail if the recipe is not available instead of getting hung, and warn you to upgrade your crafting book.
 
 * jail-buddy and levelup were fixed to work on Ratha, and some crafting rooms were added there for forging.
 
-* athletics.lic had an overhaul on what it decides to climb. multiple new climbing targets were added at various ranges and you will now stay in zoluren for higher levels of athletics. 290-425 now climb practices the segoltha bank in crossing, 425-599 now climb practice the rocks near arthelun and 600+ climbs the climbs in xalas for hometown: Crossing, and 850+ with hometown: Shard automatically switches to climbing wyvern mountain as well as the undergondola.
+* athletics.lic had an overhaul on what it decides to climb. multiple new climbing targets were added at various ranges and you will now stay in zoluren for higher levels of athletics. 290-425 now climb practices the segoltha bank in crossing, 425-599 now climb practice the rocks near arthelun and 600+ climbs the climbs in xalas for hometown: Crossing, and 850+ with `hometown: Shard` automatically switches to climbing wyvern mountain as well as the undergondola.
 
 * sanowret-crystal.lic won't gaze then immediately stow a non-worn crystal. 
 
@@ -69,9 +69,9 @@
 
 * sanowret-crystal was changed to not run during combat-trainer, all crafting scripts, and also fixed to not cause a large cpu hit if you are in a room where you can not use it (like Dokt's)
 
-* cycle_armors was changed to take into account mindstates and stop swapping if locked, previously it just swapped on a timer. cycle_armors_hysteresis: false can be added if you want the old functionality
+* cycle_armors was changed to take into account mindstates and stop swapping if locked, previously it just swapped on a timer. `cycle_armors_hysteresis: false` can be added if you want the old functionality
 
-* combat teaching was added to combat-trainer. you can now set Teach: 60 (arbitrary number, 60 will try every minute) in your training_abilities: to teach a hunting_buddy if they are in the room. the default skill is evasion and combat_teaching_skill: is the setting to change it
+* combat teaching was added to combat-trainer. you can now set Teach: 60 (arbitrary number, 60 will try every minute) in your `training_abilities:` to teach a hunting_buddy if they are in the room. the default skill is evasion and `combat_teaching_skill:` is the setting to change it
 
 * gpouch.lic was updated to allow selling pouches to a trader as well as just giving pouches to them to sell. 
 
@@ -150,17 +150,17 @@
 
 **20180624-20180703 changes:**
 
-* picking pet boxes in combat is now supported and used by adding Locks: 100 to training_abilities: in your yaml, replacing 100 with however many seconds you want to between attempts.
+* picking pet boxes in combat is now supported and used by adding `Locks: 100` to `training_abilities:` in your yaml, replacing 100 with however many seconds you want to between attempts.
 
 * a fork of go2 was accepted which fixes the drag feature in dragonrealms. Also more info was added to ;go2 targets such as nexus info. 
 
-* an option to leave combat if a skill drops too low stop_on_low: was added. As an example can leave to train combat if athletics drops below 1 mindstate.
+* an option to leave combat if a skill drops too low `stop_on_low:` was added. As an example can leave to train combat if athletics drops below 1 mindstate.
 
 * some non-workorder recipes in crossing-training were fixed.
 
-* a workorder_cash_on_hand: yaml option was added to customize how much you take out, needed for some high volume recipes like tables. defaults to 5000 if not set.
+* a `workorder_cash_on_hand:` yaml option was added to customize how much you take out, needed for some high volume recipes like tables. defaults to 5000 if not set.
 
-* a bunch of cloth workorders were turned on for the ;workorders script for 401+ ranks when knitting starts getting hard to find, note that you will need to adjust your tools for this, adding outfitting_tools: to your yaml. Support for repairing sewing tools listed in that was also added.
+* a bunch of cloth workorders were turned on for the ;workorders script for 401+ ranks when knitting starts getting hard to find, note that you will need to adjust your tools for this, adding `outfitting_tools:` to your yaml. Support for repairing sewing tools listed in that was also added.
 
 * cleric-quest was fixed to always refresh stats for drinfomon when the script is run so it knows your proper level
 
