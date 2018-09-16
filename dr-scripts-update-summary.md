@@ -1,3 +1,25 @@
+**20180821 to 20180916 update summary**
+
+* Hunting zones added to Riverhaven and Ratha. Sandsprites HZ fixed to avoid sending you to Aesry.  Entries for hunting zones organized by nearby town added to base_hunting as a reference.
+
+* Support for WM Familiars dragging you out of combat on stun.  stop_on_familiar_drag: true/false added. When true, will stop the hunt when a familiar drags you from combat when stunned. False means it will return you to the room drug from
+
+* ;walkingastro added, which trains Astrology while moving around and doing other things.
+
+* Alchemy now supported in Ratha
+
+* Several destinations in Ratha tagged for go2 (tdp training, guilds, crafting societies, Onsuwayo)
+
+* ;bescort support for the Haven/Throne Ferry
+
+* ;smartlisten now lets you listen to foreign magic types unless you are a barb/thief
+
+* ;favors support for Hibarnhvidar added
+
+* setting craft_max_mindstate: added to ;workorders.  Defines the mindstate above which it will stop doing workorders.
+
+* Removed collecting in jail-buddy.  Several jails do not support this, and it can cause unintended errors.
+
 **20180802 to 20180820 update summary**
 
 * ;favor now turns in orbs at favor altars in different provinces instead of forcing you to return orbs in crossing, and getting/turning in favor orbs in shard is fully working. `use_favor_altars: true` is required, as well as some sort to of water holder defined as `water_holder: chalice` in your yaml for example. Shard only supports Kuniyo, Trothfang, Everild, Kerenhappuch, and Hodierna.
