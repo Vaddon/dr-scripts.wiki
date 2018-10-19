@@ -41,11 +41,11 @@ Its probably best to follow the directions in the above reference, but the follo
 Open a new terminal
 ```
 gem install sqlite3 
-gem install gtk2 -v 3.0.7
+gem install gtk2
 wget http://www.play.net/software/lnchInst.exe
 wine lnchInst.exe 
-wget https://lichproject.org/download/lich-4.6.37.zip
-unzip lich-4.6.37.zip
+wget https://lichproject.org/download/lich-4.6.49.zip
+unzip lich-4.6.49.zip
 ruby lich/lich.rbw
 ```
 
