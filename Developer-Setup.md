@@ -10,8 +10,9 @@ The general idea is to fork this repository, create a branch, make your changes,
 Reference: https://wiki.winehq.org/Ubuntu
 ```
 sudo dpkg --add-architecture i386 
-sudo add-apt-repository ppa:wine/wine-builds
-sudo apt-get update
+wget -nc https://dl.winehq.org/wine-builds/Release.key
+sudo apt-key add Release.key
+sudo apt-add-repository https://dl.winehq.org/wine-builds/ubuntu/
 sudo apt-get install --install-recommends winehq-devel
 ```
 
