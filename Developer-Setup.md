@@ -89,6 +89,10 @@ See instructions elsewhere on this wiki for this
  ```
  This will disable script updates and you will have to update using `git fetch upstream` and `git merge upstream/master`
 
+## Toggle the Lich fork
+
+With dependency installed you can run a DR specific version of lich which has some targeted improvements for the game, not found in the original lich. To do this run `;e use_lich_fork`
+
 ## Symlink your cloned repository to your lich scripts folder
 
  Back up your profiles folder by renaming it: `mv profiles profiles-backup` 
