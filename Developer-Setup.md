@@ -21,16 +21,16 @@ This isn't developer related, but the development version of Wine will fix some 
 ## Optional: Install RVM
 Reference: https://rvm.io/
 
-This is useful for managing multiple versions of Ruby. Lich uses a relatively old version of Ruby, so it may be useful to install RVM so you can easily install multiple ruby versions as well as set which is the default.
+This is useful for managing multiple versions of Ruby. It also removes the need to run ruby commands (gem install) as super user (with sudo)
+
 Set your terminal to "Run command as a login shell". This is done in "Edit|Profile Preferences" on gnome-terminal.
+
+Follow the directions here to install: https://github.com/rvm/ubuntu_rvm#install
+
+Use this version of ruby if you have no preference.
 ```
-gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
-\curl -sSL https://get.rvm.io | bash -s stable
-```
-Open a new terminal
-```
-rvm install 2.0.0
-rvm --default use 2.0.0
+rvm install 2.3.7
+rvm --default use 2.3.7
 ```
 
 ## Install lich
