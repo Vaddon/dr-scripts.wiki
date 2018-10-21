@@ -1,6 +1,6 @@
 **20180916 to 20181021 update summary**
 
-* combat-trainer now supports bespoke regalia for traders, 
+* combat-trainer now supports some handling of Trader magic, notably training armor skills with Regalia. It will also no longer flail uselessly if you run out of starlight mid-fight. See https://github.com/rpherbig/dr-scripts/wiki/Trader-Tutorials for details.
 
 * a broken cave_troll hunting room was fixed
 
