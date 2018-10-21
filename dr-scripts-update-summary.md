@@ -1,3 +1,52 @@
+**20180916 to 20181021 update summary**
+
+* combat-trainer now supports bespoke regalia for traders, 
+
+* a broken cave_troll hunting room was fixed
+
+* jail-buddy no longer collects dust bunnies in jail-buddy
+
+* a bunch of low level riverhaven hunting areas were added, heggarangi frogs, zombie goblins, scarlet crayfish, wildland goblins, black bears/arbelogs, wild boar/boobrie, swamp trolls and lesser slaughs, and hulking black barghest.
+
+* level-up.lic doesn't error anymore if you are a moon mage limited by a quest to level
+
+* ferries now have better logic about hiding so you dont miss one, and you now hide on the gondola too
+
+* trade.lic now works with a hometown that isn't crossing, there was an error before
+
+* bloodvines_hib hunting zone was vastly expanded and remapped
+
+* ignored_npcs: now has a default list of things like wm familiars to ignore so you don't appraise them in combat. If you had this setting before be sure to add everything from https://github.com/rpherbig/dr-scripts/commit/4b6c3394e9f85aec29397294d321b5a6d267c002 to your list
+
+* abandoned tunnels in p5 were added as a mining target
+
+* 'swimming' gearset support was added to the faldesu so you can define a gearset that removes armor to swim it easier
+
+* sanowret crystal usage in necro guildhalls was fixed
+
+* astrology.lic now observes heavens instead of sky, much to the delight of anyone whos name starts with sky.
+
+* outdoorsmanship.lic stops releasing symb now on script exit because it could be called multiple times in a row and release a researched symb
+
+* stack.lic can now query all spells by mana type, stack help gives the syntax
+
+* hometown: Hibibblebery (Hibarnhvidar)now redirects people trying to craft to shard in places where there is no crafting halls
+
+* performance.lic wont try spamming playing zills during a climb practice now that we added some practice targets to athletics.lic
+
+* lots of back end work was done to support newer lich versions
+
+* if you use cycle_armors: please add a default_armor: line to your yaml, being the armor, being the one you want to wear when all others are mindlocked.
+
+* sanowret_no_use_scripts: was added, it defaults to all crafting scripts and combat-trainer. if you are a thief you may want to consider removing combat trainer from the list by cut and pasting that section from base.yaml into your own and removing that line.
+
+* stamping support was added to shape.lic, and more bow support was added for things like laminating, lighting and cable-backing
+
+* blood dryad hunting area was added
+
+* a fix was added for people who use barb combos where they didn't finish the analyze actions before the mob died that has been a long standing issue
+
+
 **20180821 to 20180916 update summary**
 
 * Hunting zones added to Riverhaven and Ratha. Sandsprites HZ fixed to avoid sending you to Aesry.  Entries for hunting zones organized by nearby town added to base_hunting as a reference.
