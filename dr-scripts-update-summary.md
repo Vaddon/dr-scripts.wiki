@@ -4,7 +4,7 @@
 
 * a broken cave_troll hunting room was fixed
 
-* jail-buddy no longer collects dust bunnies in jail-buddy
+* jail-buddy no longer collects dust bunnies in jail
 
 * a bunch of low level riverhaven hunting areas were added, heggarangi frogs, zombie goblins, scarlet crayfish, wildland goblins, black bears/arbelogs, wild boar/boobrie, swamp trolls and lesser slaughs, and hulking black barghest.
 
