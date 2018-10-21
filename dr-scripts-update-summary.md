@@ -36,7 +36,7 @@
 
 * lots of back end work was done to support newer lich versions
 
-* if you use cycle_armors: please add a default_armor: line to your yaml, being the armor, being the one you want to wear when all others are mindlocked.
+* if you use cycle_armors: please add a default_armor: line to your yaml, being the one you want to wear when all others are mindlocked.
 
 * sanowret_no_use_scripts: was added, it defaults to all crafting scripts and combat-trainer. if you are a thief you may want to consider removing combat trainer from the list by cut and pasting that section from base.yaml into your own and removing that line.
 
