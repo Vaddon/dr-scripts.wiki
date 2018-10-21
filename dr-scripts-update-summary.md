@@ -24,7 +24,7 @@
 
 * sanowret crystal usage in necro guildhalls was fixed
 
-* astrology.lic now observes heavens instead of sky, much to the delight of anyone whos name starts with sky.
+* astrology.lic now observes heavens instead of sky, much to the delight of anyone whos name starts with sky. Sorry people named heavens.
 
 * outdoorsmanship.lic stops releasing symb now on script exit because it could be called multiple times in a row and release a researched symb
 
