@@ -28,7 +28,7 @@
 
 * outdoorsmanship.lic stops releasing symb now on script exit because it could be called multiple times in a row and release a researched symb
 
-* stack.lic can now query all spells by mana type, stack help gives the syntax
+* stack.lic can now query all scrolls by mana type, stack help gives the syntax
 
 * hometown: Hibibblebery (Hibarnhvidar)now redirects people trying to craft to shard in places where there is no crafting halls
 
