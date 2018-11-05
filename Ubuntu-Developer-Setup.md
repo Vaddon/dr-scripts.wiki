@@ -27,8 +27,9 @@ Set your terminal to "Run command as a login shell". This is done in "Edit|Profi
 
 Follow the directions here to install: https://github.com/rvm/ubuntu_rvm#install
 
-* *Windows Subsystem for Linux(WSL) users Note:*
-* Skip the step about checking a box for running as login shell. This is done by default on WSL.
+>**Windows Subsystem for Linux(WSL) users:**
+
+>Skip the step about checking a box for running as login shell. This is done by default on WSL.
 
 Use this version of ruby if you have no preference.
 ```
