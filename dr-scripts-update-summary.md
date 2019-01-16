@@ -1,3 +1,87 @@
+**2018-10-24 to 2019-1-16 update summary**
+
+
+* climbing options were added to shard for 250-540 ranks, teaches faster than climb practice.
+
+* casting a non-native mana type spell in combat will now automatically stow your hands first in case of a backlash, so you do not lose your weapon. This is tracked automatically.
+
+* the default saferoom_health_threshold was upped to 7.
+
+* boggle_blast.lic was added for the HE game.
+
+* journal.lic was added to use an epistemic journal (2017 HE gift), preferably used as an after: in combat. Set journal_noun: to something else if its not a journal.
+
+* the gate of souls hunting areas are now supported by bescort and golden_aiket, red-gold_atiket, supple_firecat were added as hunting areas.
+
+* fixes were added for the change of ammo dropping at feet.
+
+* performance.lic pauses for 30 seconds if your stamina is too low to play.
+
+* the HE egg gift is now supported in combat-trainer, add warhorn: egg to your yaml to use it to increase spawn in your room.
+
+* almanac.lic was added to use your almanac automatically every 10 minutes. unless one of the almanac_no_use_scripts re running. The defaults are at https://github.com/rpherbig/dr-scripts/blob/master/profiles/base.yaml#L1161
+
+* tinker.lic was added for tinkering.
+
+* carve picks up items on the ground now.
+
+* a fix was added to work around tap not working for items in wyvern packs and hitman backpacks.
+
+* Almanac usage was added to training_abilities in combat. Add it like Almanac: 120
+
+* Flee was also added to training_abilities: to learn athletics in combat.
+
+* clerk-tools.lic was added to hand off crafting tools to the clerk.
+
+* stop_on_low is now configurable with stop_on_low_threshold: in your yaml.
+
+* afk.lic now picks up anything in your feet if you try to move and get stopped.
+
+* spell casting using cambrinth handles having 0 arcana now
+
+* various stealing fixes.
+
+* hunting-buddy.lic handles moving back to the original room if a WM familiar drags now.
+
+* moonwatch.lic doesn't get paused with ;pa now.
+
+* healme.lic handles adaptive cure now.
+
+* the wicked_burrow_climbing mining area was fixed.
+
+* tons of new textsubs were added for things like mining/lumberjacking, OM strength/capacity
+
+* Syamelyo Kuniyo spell support was added.
+
+* combat-trainer should be less spammy on flying mobs now.
+
+* Multiple hometown settings are now supported for things such as safe_room to make it easier to switch between hometowns. An example https://github.com/rpherbig/dr-scripts/commit/492e351e9b4dad2b384ac8bb6ece580d6764c527
+
+* 2 new recipes were turned on for alchemy workorders
+
+* scripts walkingastro.lic pauses during are now configurable with walkingastro_no_use_scripts:, and it is now more aggressive about trying to observe.
+
+* lang and theren hometowns now use the riverhaven crafting societies.
+
+* the Astro: training_ability now observes and predicts to increase combat astrology learning for people with over 120 ranks.
+
+* get2.lic was added, a wrapper around go2 that handles it hanging.
+
+* more WM familiars were added to the default ignore_npc: list in base.yaml.
+
+* bead carving should work again in theurgy.lic
+
+* titlecheck.lic was added to track updates to your title list.
+
+* moon mage study messaging for crocs is fixed.
+
+* coordinator.lic was added, another alternative to training-manager.lic for advanced users.
+
+* lots of behind the scene reworking and refactoring of scripts.
+
+
+
+
 **20180916 to 20181021 update summary**
 
 * combat-trainer now supports some handling of Trader magic, notably training armor skills with Regalia. It will also no longer flail uselessly if you run out of starlight mid-fight. See https://github.com/rpherbig/dr-scripts/wiki/Trader-Tutorials for details.
