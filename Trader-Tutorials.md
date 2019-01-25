@@ -20,6 +20,7 @@ Given that Trader magic is brand new to DragonRealms, developing support for all
 Spell | Supported? | Example|
 ------|------------|--------|
 Regalia|Yes|See Below|
+Avtalia Array | Kind of | Add cambrinth_invoke_exact_amount: true to avoid nerve damage.
 
 ### Regalia
 Regalia summons a set of armor using your starlight aura, and this armor becomes more powerful if you possess the appropriate armor-crafting techniques.  Light Armor seems to use Bone armor techniques in tailoring -- the others use the relevant Armorsmithing branches.  If you have Bespoke Regalia you can specify an armor type to summon and use it to train all four sets without clown-suiting or carrying around spare plate armor.
@@ -92,7 +93,22 @@ A trader's starlight aura is used to power certain spells, especially when out o
 
 As a result, it is advisable to set your safe-room, crafting rooms, and ideally your hunting zones to be outside.
 
-Currently if you run out of starlight, combat-trainer will remove all spells from your buff_spells and offensive_spells that use starlight and continue casting other spells for the duration of the hunt.
+By default, every trader spell will cast as normal until you run out of starlight.  If you want combat-trainer to manage your starlight, add 
+```aura_frequency: 180``` 
+to your yaml.
+
+This will PERC AURA every 180 seconds so that it knows what spells to cast.  Each Trader spell that uses starlight aura has a starlight_threshold attribute that determines what level of starlight aura you should have to cast it.  The levels are below.
+
+```
+      'The smallest hint of starlight flickers within your aura' = 0
+      'A bare flicker of starlight plays within your aura' = 1 
+      'A faint amount of starlight illuminates your aura' = 2
+      'Your aura pulses slowly with starlight' = 3
+      'A steady pulse of starlight runs through your aura' = 4
+      'Starlight dances vividly across the confines of your aura' = 5
+```
+
+By default all spells are set to zero, but you can change it per spell.
 
 Example:
 
@@ -100,23 +116,41 @@ Example:
 offensive_spells:
 - skill: Targeted Magic
   name: Arbiter's Stylus
-  cast_only_to_train: false
   abbrev: ars
   cyclic: true
-  mana: 8
+  starlight_threshold: 2
+  mana: 10
+
+- skill: Targeted Magic
+  name: Starcrash
+  abbrev: star
+  mana: 30
+  starlight_threshold: 2
+  min_threshold: 3
+  
 - skill: Targeted Magic
   name: Crystal Dart
   abbrev: crd
-  mana: 15
-  cast_only_to_train: false
+  starlight_threshold: 1
+  mana: 20
+
+- skill: Debilitation
+  name: Fluoresce
+  abbrev: flu
+  mana: 30
+  harmless: true
+  min_threshold: 3
+  starlight_threshold: 1
+
 - skill: Targeted Magic
   name: Strange Arrow
   abbrev: stra
-  mana: 15
+  mana: 18
 ```
-Crystal Dart and Arbiter's Stylus both use starlight, but combat-trainer will cast both of them until you run out of starlight.  If you run out, it will remove those spells from your lists and you will default to Strange Arrow instead.
 
-This behavior is managed by the default starlight_threshold: attribute.  It does not need to be included.  If you wish to override this behavior, set starlight_threshold to -1, eg:
+At 'faint amount of starlight' and above, it will cast ARS, STARCRASH, and FLUORESCE, since those are the first TM and Debilitation spells on the list.  When you drop below 'faint amount' it will cast CRD and FLUORESCE, and no longer cast the others.  At 0, 'smallest hint', it will stop casting all offensive spells except STRANGE ARROW, and save starlight for any buff_spells set to starlight_threshold 0.
+
+If you run out of starlight aura mid-combat it will stop casting all starlight-spells for the rest of the hunt.  If you wish to override this and just keep casting regardless, set a spell to starlight_threshold: -1, as below.
 
 ```
 - skill: Targeted Magic
@@ -128,8 +162,6 @@ This behavior is managed by the default starlight_threshold: attribute.  It does
 ```
 Note that this will mean you will continue to cast this spell even if it cannot be completed due to lack of starlight.  Doing this to a buff may mean you don't cast anything else until you gain enough starlight to make it go through. 
 
-### TO BE IMPLEMENTED
-starlight_threshold currently is only used to disable spells that require starlight if you run out.  The intent is to allow someone to periodically PERCEIVE their AURA, and define a starlight_threshold for each spell below which they won't cast that spell.  This is currently NON-FUNCTIONAL.
 
 # Running a Trader Shop
 Restocking your shop wares can be done with the `restock-shop` script.
