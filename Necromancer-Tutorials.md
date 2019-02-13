@@ -14,7 +14,7 @@ necromancer_healing:
 ### Harvesting in Combat
 This will first PRESERVE then HARVEST corpses. It will discard any material harvested below mediocre quality, and check the container for material, stowing if less than the number indicated is found.
 ```yaml
-Thanatology:
+thanatology:
   ritual_type: harvest
   heal: true
   store: true  
@@ -25,7 +25,7 @@ Thanatology:
 Use the cycle setting in `ritual_type`. This chooses between 'dissect', 'harvest' and 'preserve' depending on the mindstate of First Aid and Skinning. If both are nearly mind locked then preserve is done.
 
 ```yaml
-Thanatology:
+thanatology:
   ritual_type: cycle
   heal: true
   store: true  
