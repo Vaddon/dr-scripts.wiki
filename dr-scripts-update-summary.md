@@ -1,3 +1,49 @@
+**2019-1-16 to 2019-2-15 update summary**
+
+* go2.lic now kills textsubs while moving and restarts it after it finishes moving, drastically lowering CPU load while travelling. You should be able to use a higher ;go2 --typeahead amount on lower end systems now. Textsubs now also takes into account your guild before adding subs not relevant to yours.
+
+* All divination tools are now supported in astrology.lic instead of just bones. The formatting in your yaml is now
+```
+ divination_tool:
+   name: charts
+   container: backpack
+   tied: false
+```
+
+* The heal-herb.lic script was merged into heal-remedy
+
+* combat-trainer.lic will now close fissure unconditionally when it is killed and you are a WM with one in the room.
+
+* Protection was added for casting trabe-chalice and getting a 'This pattern can only be cast with full preparation' due to lag, it will wait a second and try again.
+
+* The fz alias was updated to show all matches. Run setupalias again to refresh the alias.
+
+* Snipe messaging was added to the hunting-buddy room check flag so you won't attempt to hunt if you watch someone snipe in the few seconds checking if anyone else is in the room and you fail to see who did it.
+
+* learned.lic now shows hourly TDP gain
+
+* lockbox.lic was added to train with the training lockboxes from HE. It supports worn ones also.
+
+* Some safeguards were added to prevent triggering scripts from lnet messages.
+
+* use_stealth_ranged: YAML setting was added to also train stealth with snipe/poach instead of just melee only.
+
+* Support for resuming knitted crafts was added to sew.lic, and also sew now works in a caravan if someone who's name starts with My is even *LOGGED INTO THE GAME* (Nice bug Simu)
+
+* It is now possible to toggle hiding for ferries with the bescort_hide YAML setting, and also toggle the ability to withdraw fare if you don't have it with bescort_fare_handling. Hide defaults to true, getting fare defaults to false for now.
+
+* sew.lic returns to your the room you started it in if you have to return to the society to buy pins, and it no longer spams tapping your pins between each action.
+
+* crafting_training_spell usage was fixed in the tinker.lic script.
+
+* ;learned reset had some safeguards added to not reset skill ranks to 0 immediately, doing it with scripts that checked skill would get thrown off if they checked it before a pulse happened.
+
+* Starlight management is now possible in combat for trainers. The aura_frequency: yaml setting turns it on and determines how often you check your aura. https://github.com/rpherbig/dr-scripts/wiki/Trader-Tutorials explains how to set it up.
+
+* An App Pouch: XXX training_ability was added to retreat and appraise your gem pouch in combat.
+
+* A script loading order problem in dependency that was going on for a month after equipmananger was added to afk.lic was fixed.
+
 **2018-10-24 to 2019-1-16 update summary**
 
 
