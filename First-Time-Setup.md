@@ -14,6 +14,7 @@ Here are the instructions for getting started using our scripts. We hope to auto
 1. `;e use_lich_fork` use this command while in game to switch over to the fork with many fixes , including `;go2` ones specific to DR, fixing cleric and climbing issues, and adding other front end support such as genie.
 1. `;repos download narost-glass.lic` This will give you a map you can click on to move around.
 1. `;setupaliases` this will set up common commands that you can use, such as typing map to bring up narost, and cc to check your circle requirements.
+1. If you are just coming back from a long time away, make sure monsterbold is set. run 'SET MONSTERBOLD`
 1. We have some sample config files in the Lich/scripts/profiles/ directory, the same location as base.yaml. Make sure to rename the file to match your character if you'd like to use one:
     * Barbarian: SampleBarbarian-setup.yaml
     * Bard: SampleBard-setup.yaml
