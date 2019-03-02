@@ -11,6 +11,64 @@ Workorder training is done through the workorders script. Trading experience is 
 This is by far the quickest and easiest way to train trading, limited only by the number of pouches you have available to sell.
 
 ## Caravan Trading
+Caravan trading begins to be useful for training Trading around circles 5-10 at a minimum, though you may have trouble locking it until later.  It is not as effective as a full training regimen that includes selling pouches, but if you don't have a regular supply this can be a cheap way to level Trading and other non-combat skills.  
+
+CURRENTLY ;trade RUNS IN ZOLUREN, ILITHI, and FORFEDHAR ONLY.  Ilithi and Forfedhar have been tested less thoroughly and may have some odd behavior.
+
+Usage: Run ;trade in the same room as your caravan.  If you don't have a caravan, ;trade will rent one from the nearest Trader's Guild. You can kill and restart this script at any time so long as you're in the same room as your caravan.  
+;trade closeup will deliver all remaining crates, then return your caravan to avoid fees.
+;trade duration <minutes> will run for X minutes before locking down new contracts and closing up.
+;trade roomid will take your caravan to a particular room. 
+
+Required Items:
+A feedbag, either worn or put in a bug (acquired from the Trader Shop in our guild, or from another Trader)
+Knitting Needles, if training Outfitting
+Shaping tools, if training Engineering
+Zills, if training Performance
+
+Required Settings:
+```
+trade_contract_container: any container
+```
+Additional Settings:
+```
+caravan_coins_on_hand: 12345  # how many coins do you wish to carry with you for paying dues
+yarn_quantity: 300 # How much yarn to carry with you during Outfitting training (restocked on arrival in any capital city)
+lumber_quantity: 35 # How much lumber to carry with you during Engineering training (restocked on arrival in any capital city)
+# Note that lumber is dumped when the script finishes.
+caravan_interior: true # Only if you've purchased the Interior for your caravan (ASK MINISTER ABOUT INTERIOR - 750 PLAT)
+crafting_container:  any bag to store items related to crafting inside
+
+crafting_training_spells: # Simple spells cast without cambrinth.  Allows magic training during walking and crafting
+  Utility:
+    abbrev: NOU
+    mana: 5
+  Augmentation:
+    abbrev: FINESSE
+    mana: 5
+  Warding:
+    abbrev: NONCHALANCE
+    mana: 5
+
+caravan_training_skills: #All supported skills and default cooldowns in seconds. Comment out those you don't want.
+  #Augmentation: 5 # set up crafting_training_spells 
+  #Warding: 5 # set up crafting_training_spells 
+  #Utility: 5 # set up crafting_training_spells 
+  Performance: 120 # Zills
+  Appraisal: 60 # worn pouches, pouches in your full_pouch_container:, zills, and bundles
+  Mechanical Lore: 5 # braids grass on the trails
+  Attunement: 100 
+  Outdoorsmanship: 5
+  Locksmithing: 30 # Have pet boxes in a picking_pet_box_source: or set up picking_lockbox: to work with the ;lockbox script
+  Perception: 55
+  First Aid: 120 # have either a compendium or a textbook set up for ;first-aid
+  #Outfitting: 200 # set up a crafting_container: knitting needles, and a tailoring book
+  #Engineering: 200 # Get shaping tools, crafting_container: and a shaping book
+```
+
+Note that if you have lost your caravan and the ministers will not rent you another one, it is in storage at one of the stables.  Most stables have been mapped -- go to the trade outpost closest to where you remember leaving it, then do <;go2 stable> and then RETURN CARAVAN when you get there.  If they have it, they'll give it back to you.
+
+
 
 # Magic
 Since Traders use lunar magic, they have most of the moon mage script functionality at their disposal.
