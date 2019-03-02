@@ -15,7 +15,7 @@ Caravan trading begins to be useful for training Trading around circles 5-10 at 
 
 CURRENTLY ;trade RUNS IN ZOLUREN, ILITHI, and FORFEDHAR ONLY.  Ilithi and Forfedhar have been tested less thoroughly and may have some odd behavior.
 
-**Usage: **Run ;trade in the same room as your caravan.  If you don't have a caravan, ;trade will rent one from the nearest Trader's Guild. You can kill and restart this script at any time so long as you're in the same room as your caravan.  
+**Usage:** Run ;trade in the same room as your caravan.  If you don't have a caravan, ;trade will rent one from the nearest Trader's Guild. You can kill and restart this script at any time so long as you're in the same room as your caravan.  
 ;trade closeup will deliver all remaining crates, then return your caravan to avoid fees.
 ;trade duration <minutes> will run for X minutes before locking down new contracts and closing up.
 ;trade roomid will take your caravan to a particular room. 
