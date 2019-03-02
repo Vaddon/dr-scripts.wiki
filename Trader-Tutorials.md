@@ -15,22 +15,22 @@ Caravan trading begins to be useful for training Trading around circles 5-10 at 
 
 CURRENTLY ;trade RUNS IN ZOLUREN, ILITHI, and FORFEDHAR ONLY.  Ilithi and Forfedhar have been tested less thoroughly and may have some odd behavior.
 
-Usage: Run ;trade in the same room as your caravan.  If you don't have a caravan, ;trade will rent one from the nearest Trader's Guild. You can kill and restart this script at any time so long as you're in the same room as your caravan.  
+**Usage: **Run ;trade in the same room as your caravan.  If you don't have a caravan, ;trade will rent one from the nearest Trader's Guild. You can kill and restart this script at any time so long as you're in the same room as your caravan.  
 ;trade closeup will deliver all remaining crates, then return your caravan to avoid fees.
 ;trade duration <minutes> will run for X minutes before locking down new contracts and closing up.
 ;trade roomid will take your caravan to a particular room. 
 
-Required Items:
+**Required Items:**
 A feedbag, either worn or put in a bug (acquired from the Trader Shop in our guild, or from another Trader)
 Knitting Needles, if training Outfitting
 Shaping tools, if training Engineering
 Zills, if training Performance
 
-Required Settings:
+**Required Settings:**
 ```
 trade_contract_container: any container
 ```
-Additional Settings:
+**Additional Settings:**
 ```
 caravan_coins_on_hand: 12345  # how many coins do you wish to carry with you for paying dues
 yarn_quantity: 300 # How much yarn to carry with you during Outfitting training (restocked on arrival in any capital city)
