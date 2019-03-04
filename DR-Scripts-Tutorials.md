@@ -14,4 +14,4 @@
 |[[Warrior Mage Tutorials]]|
 
 ## Crafting Tutorials
-Nothing here yet...
+[[Enchanting Tutorials]]
