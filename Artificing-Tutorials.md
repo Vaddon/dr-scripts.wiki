@@ -1,0 +1,1 @@
+To train artificing via dr-scripts use the `artifice` script.
