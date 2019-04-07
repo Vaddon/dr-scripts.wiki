@@ -8,11 +8,11 @@ We're a little tricky due to our cyclics. BOS doesn't teach TM well, but PYRE do
 2. You can run two offensive cyclics. this will swap between the cyclics and lock both skills. I normally run this method due to not wanting to find Fire Ball scrolls, etc... it's free.
 ```
 offensive_spells:
-- skill:  Debilitation
+- skill: Debilitation
   name: Damaris' Lullaby
   cast_only_to_train: true
-- skill:  Targeted Magic
-  name: Pheonix's Pyre
+- skill: Targeted Magic
+  name: Phoenix's Pyre
   cast_only_to_train: true
 ```
 
