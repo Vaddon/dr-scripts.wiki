@@ -82,7 +82,22 @@ astrology_training:
 The above list will do the following in order: make an observation, use read the ripples, predict events, predict the weather, train attunement (and astrology), and walk the astral plane. This is entirely too much, but just an example of all the possible options.
 
 #### Using divination tools
-Nothing here yet... currently only bones are supported.
+
+Many scripts assume you have divination bones to assist in training astrology.  That's set with:
+```
+have_divination_bones: true
+divination_bones_storage:
+  container: divination case
+  tied: false
+```
+
+However, ;astrology now supports other types of tools as well.  Set it with the divination_tool: setting as below:
+```
+divination_tool:
+  name: vellum charts
+  container: 'case'
+```
+Valid names include 'charts', 'prism', 'bowl', 'bones', or 'mirror'
 
 ### Training astrology via astral walking
 Nothing here yet...
