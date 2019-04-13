@@ -4,7 +4,7 @@ Here are the instructions for getting started using our scripts. We hope to auto
 1. `;repository download dependency.lic`
     * 'dependency.lic' is the the script that will download and keep up-to-date all of the rest of our scripts
 1. `;trust dependency`
-    * This lets the trusted script make files on your hard drive and download stuff from the internet - make sure you trust us before running this command
+    * This lets the trusted script make files on your hard drive and download stuff from the internet - make sure you trust us before running this command. If you get an error saying trust is not supported anymore, you installed a newer ruby than v2.2 that doesn't support it and it's perfectly fine to ignore this error.
 1. `;dependency install`
     * This downloads all of our scripts (and backs up any you had locally with the same name)
     * This made a new folder called profiles inside the script directory and copied in some default character profiles
