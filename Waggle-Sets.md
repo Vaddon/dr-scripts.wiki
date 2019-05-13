@@ -17,7 +17,7 @@ waggle_sets:
       - 10
   prehunt_buffs:
 ```
-Lets test it out in-game. Release the spell if its active (release maf in the above case) and run the `;buff` script with no arguments. This should cast the Manifest Force spell. The `default` waggle set is used whenever the `;buff` script is ran without arguments. When you want to cast another set with `;buff`, include the set name. `;buff prehunt_buffs` would cast the `prehunt_buffs` set.
+Lets test it out in-game. Release the spell if its active (release maf in the above case) and run the `;buff` script with no arguments. This should cast the Manifest Force spell. The `default` waggle set is used whenever the `;buff` script is ran without arguments. When you want to cast another set with `;buff`, include the set name. For example `;buff prehunt_buffs` would cast the `prehunt_buffs` set.
 
 Add the data for Manifest Force to the `prehunt_buffs` set now and try it out.
 
