@@ -1,4 +1,4 @@
-Waggle sets are a **set** of **spell data sets** in your YAML settings file. Many scripts refer to this data to know which spells to cast. You can individually cast a waggle set by using the `;buff` script followed by the set name, e.g. `;buff astrology` to cast the astrology waggle set. 
+Waggle sets are a **set** of **spell data sets** in your YAML settings file. You can think of them like a lich spellbook. Many scripts refer to this data to know which spells to cast. You can individually cast a waggle set by using the `;buff` script followed by the set name, e.g. `;buff astrology` to cast the astrology waggle set. 
 
 # Creating your first set
 Start by adding the following to your settings file:
