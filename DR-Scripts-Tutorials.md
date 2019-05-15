@@ -15,3 +15,12 @@
 
 ## Crafting Tutorials
 [[Enchanting Tutorials]]
+
+## Training Manager Tutorials
+|Scripts|
+|---|
+[[Combat Trainer Tutorials]]
+[[Crossing Training Tutorials]]
+[[Training Manager Tutorials]]
+[[T2 Tutorials]]
+[[Coordinator Tutorials]]
