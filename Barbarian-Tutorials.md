@@ -5,16 +5,16 @@ The biggest question to begin with is how to train your weapons. There are 3 bas
 1. Train all weapons in a single hunt (my personal recommendation). 
 You're going to level/circle slowly anyway, so there's no reason to rush it. The benefit of being a Barb at higher circles is that you can train all weapons in a single hunt using whirlwind. Another addition I added was the ability to train weapons in the offhand while aiming, this has greatly increased our learning rates. An example of this power is:
 ```
-   Parry Ability:   1### 56% very riveted  (29/34)     Small Edged:   1### 85% scrutinizing  (17/34)
-     Large Edged:   1### 70% scrutinizing  (17/34) Twohanded Edged:   1### 67% very focused  (21/34)
-     Small Blunt:   1### 38% scrutinizing  (17/34)     Large Blunt:   1### 30% scrutinizing  (17/34)
- Twohanded Blunt:   1### 83% analyzing     (18/34)          Slings:   1### 97% studious      (19/34)
-             Bow:   1### 46% intrigued     (16/34)        Crossbow:   1### 25% scrutinizing  (17/34)
-          Staves:   1### 11% scrutinizing  (17/34)        Polearms:   1### 43% scrutinizing  (17/34)
-    Light Thrown:   1### 70% studious      (19/34)    Heavy Thrown:   1### 42% studious      (19/34)
-        Brawling:   1### 78% analyzing     (18/34)  Offhand Weapon:   1### 76% riveted       (28/34)
-   Melee Mastery:   1### 71% riveted       (28/34) Missile Mastery:   1### 69% very riveted  (29/34)
-       Expertise:   1### 77% fascinated    (25/34)
+   Parry Ability:   1XXX 45% very riveted  (29/34)     Small Edged:   1XXX 49% riveted       (28/34)
+     Large Edged:   1XXX 34% riveted       (28/34) Twohanded Edged:   1XXX 86% engrossed     (27/34)
+     Small Blunt:   1XXX 52% riveted       (28/34)     Large Blunt:   1XXX 51% riveted       (28/34)
+ Twohanded Blunt:   1XXX 67% riveted       (28/34)          Slings:   1XXX 83% engrossed     (27/34)
+             Bow:   1XXX 77% captivated    (26/34)        Crossbow:   1XXX 67% fascinated    (25/34)
+          Staves:   1XXX 88% engrossed     (27/34)        Polearms:   1XXX 05% engrossed     (27/34)
+    Light Thrown:   1XXX 16% engrossed     (27/34)    Heavy Thrown:   1XXX 16% engrossed     (27/34)
+        Brawling:   1XXX 02% engrossed     (27/34)  Offhand Weapon:   1XXX 56% mind lock     (34/34)
+   Melee Mastery:   1XXX 70% mind lock     (34/34) Missile Mastery:   1XXX 61% mind lock     (34/34)
+       Expertise:   1XXX 17% enthralled    (32/34)
 ```
 2. Train 4 primary weapons (required for circling) in a main hunt, and train the other 11 in a second hunt.
 3. Split the weapons into two hunts with 7 in one and 8 in the other.
