@@ -101,7 +101,8 @@ divination_tool:
   name: vellum charts
   container: 'case'
 ```
-Valid names include 'charts', 'prism', 'bowl', 'bones', or 'mirror'
+Valid names include 'charts', 'prism', 'bowl', 'bones', or 'mirror'.
+
 If you do not not have any tools, leave the entry blank.
 ```
 divination_tool:
