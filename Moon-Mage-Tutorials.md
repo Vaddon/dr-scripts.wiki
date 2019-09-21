@@ -85,10 +85,14 @@ The above list will do the following in order: make an observation, use read the
 
 Many scripts assume you have divination bones to assist in training astrology.  That's set with:
 ```
-have_divination_bones: true
 divination_bones_storage:
   container: divination case
   tied: false
+```
+
+If you do not not have bones, leave the entry blank.
+```
+divination_bones_storage:
 ```
 
 However, ;astrology now supports other types of tools as well.  Set it with the divination_tool: setting as below:
@@ -98,6 +102,10 @@ divination_tool:
   container: 'case'
 ```
 Valid names include 'charts', 'prism', 'bowl', 'bones', or 'mirror'
+If you do not not have any tools, leave the entry blank.
+```
+divination_tool:
+```
 
 ### Training astrology via astral walking
 Nothing here yet...
@@ -114,7 +122,6 @@ Tip: If you add `observe` before `rtr` then you will get a 'free' observation as
 astrology_training:
 - observe
 - rtr
-- moons
 ```
 
 ## Traveling using the astral plane
