@@ -120,5 +120,36 @@ training_abilities:
 # General Advice
 If you feel like you are taking too much damage and having an issue climbing up, set `priority_defense: Parry Ability`, this should help. I actually run it all the time without an issue. Being a Weapons Primary, we drain quickly so this should be kept as capped as possible. 
 
+Barbarian's have a very simple skillset, and apart from hunting, take minimal skills to move. You can effectively more 41-43 skills with ease.
+
+```
+    Shield Usage:   1XXX 47% mind lock     (34/34)     Light Armor:   1XXX 36% mind lock     (34/34)
+     Chain Armor:   1XXX 31% mind lock     (34/34)      Brigandine:   1XXX 60% very rapt     (31/34)
+     Plate Armor:   1XXX 32% very riveted  (29/34)       Defending:   1XXX 94% mind lock     (34/34)
+   Parry Ability:   1XXX 45% very riveted  (29/34)     Small Edged:   1XXX 49% riveted       (28/34)
+     Large Edged:   1XXX 34% riveted       (28/34) Twohanded Edged:   1XXX 86% engrossed     (27/34)
+     Small Blunt:   1XXX 52% riveted       (28/34)     Large Blunt:   1XXX 51% riveted       (28/34)
+ Twohanded Blunt:   1XXX 67% riveted       (28/34)          Slings:   1XXX 83% engrossed     (27/34)
+             Bow:   1XXX 77% captivated    (26/34)        Crossbow:   1XXX 67% fascinated    (25/34)
+          Staves:   1XXX 88% engrossed     (27/34)        Polearms:   1XXX 05% engrossed     (27/34)
+    Light Thrown:   1XXX 16% engrossed     (27/34)    Heavy Thrown:   1XXX 16% engrossed     (27/34)
+        Brawling:   1XXX 02% engrossed     (27/34)  Offhand Weapon:   1XXX 56% mind lock     (34/34)
+   Melee Mastery:   1XXX 70% mind lock     (34/34) Missile Mastery:   1XXX 61% mind lock     (34/34)
+       Expertise:   1XXX 17% enthralled    (32/34)      Inner Fire:   1XXX 57% mind lock     (34/34)
+          Arcana:    xxx 91% fascinated    (25/34)    Augmentation:   1XXX 75% nearly locked (33/34)
+    Debilitation:   1XXX 61% mind lock     (34/34)         Warding:   1XXX 67% mind lock     (34/34)
+         Evasion:   1XXX 89% mind lock     (34/34)       Athletics:   1XXX 11% very rapt     (31/34)
+      Perception:   1XXX 82% rapt          (30/34)         Stealth:   1XXX 23% very rapt     (31/34)
+    Locksmithing:   1XXX 04% captivated    (26/34)        Thievery:    xxx 12% captivated    (26/34)
+       First Aid:    xxx 44% clear          (0/34) Outdoorsmanship:    xxx 82% clear          (0/34)
+        Skinning:   1XXX 48% mind lock     (34/34)         Forging:    xxx 80% enthralled    (32/34)
+     Engineering:    xxx 08% clear          (0/34)      Outfitting:    xxx 06% clear          (0/34)
+         Alchemy:    xxx 81% clear          (0/34)     Scholarship:    xxx 72% clear          (0/34)
+ Mechanical Lore:     94 47% clear          (0/34)       Appraisal:   1XXX 18% nearly locked (33/34)
+     Performance:    xxx 72% clear          (0/34)         Tactics:   1XXX 20% rapt          (30/34)
+```
+
 It is imperative you train all weapons. Not doing so is a huge detriment to our guild. Lich is setup to do just that, take advantage of it. Don't be _that_ Barb!
+
+
 
