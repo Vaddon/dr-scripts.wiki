@@ -120,7 +120,7 @@ training_abilities:
 # General Advice
 If you feel like you are taking too much damage and having an issue climbing up, set `priority_defense: Parry Ability`, this should help. I actually run it all the time without an issue. Being a Weapons Primary, we drain quickly so this should be kept as capped as possible. 
 
-Barbarian's have a very simple skillset, and apart from hunting, take minimal skills to move. You can effectively more 41-43 skills with ease.
+Barbarian's have a very simple skillset, and apart from hunting, take minimal skills to move. You can effectively move 41-43 skills with ease.
 
 ```
     Shield Usage:   1XXX 47% mind lock     (34/34)     Light Armor:   1XXX 36% mind lock     (34/34)
