@@ -11,12 +11,11 @@ Workorder training is done through the workorders script. Trading experience is 
 This is by far the quickest and easiest way to train trading, limited only by the number of pouches you have available to sell.
 
 ## Caravan Trading
-Caravan trading begins to be useful for training Trading around circles 5-10 at a minimum, though you may have trouble locking it until later.  It is not as effective as a full training regimen that includes selling pouches, but if you don't have a regular supply this can be a cheap way to level Trading and other non-combat skills.  
-
-CURRENTLY ;trade RUNS IN ZOLUREN, ILITHI, and FORFEDHAR ONLY.  Ilithi and Forfedhar have been tested less thoroughly and may have some odd behavior.
+Caravan trading begins to be useful for training Trading around circles 5-10 at a minimum, though you may have trouble locking it until later.  It is not as effective as a full training regimen that includes selling pouches, but if you don't have a regular supply this can be a cheap way to level Trading and other skills.  
 
 **Usage:** Run ;trade in the same room as your caravan.  If you don't have a caravan, ;trade will rent one from the nearest Trader's Guild. You can kill and restart this script at any time so long as you're in the same room as your caravan.  
 ;trade closeup will deliver all remaining crates, then return your caravan to avoid fees.
+;trade hunt -- will occasionally run a hunt defined in your charactername-caravanhunt.yaml file (see Quillith-caravanhunt.yaml) whenever you stop in your hometown and your Trading exp is high enough.
 ;trade duration <minutes> will run for X minutes before locking down new contracts and closing up.
 ;trade roomid will take your caravan to a particular room. 
 
@@ -24,7 +23,7 @@ CURRENTLY ;trade RUNS IN ZOLUREN, ILITHI, and FORFEDHAR ONLY.  Ilithi and Forfed
 A feedbag, either worn or put in a bug (acquired from the Trader Shop in our guild, or from another Trader)
 Knitting Needles, if training Outfitting
 Shaping tools, if training Engineering
-Zills, if training Performance
+Zills, or another worn_instrument if training Performance
 
 **Required Settings:**
 ```
@@ -64,10 +63,10 @@ caravan_training_skills: #All supported skills and default cooldowns in seconds.
   First Aid: 120 # have either a compendium or a textbook set up for ;first-aid
   #Outfitting: 200 # set up a crafting_container: knitting needles, and a tailoring book
   #Engineering: 200 # Get shaping tools, crafting_container: and a shaping book
+  #Forging: 1200 # runs a forging workorder whenever the timer's up and you stop in a town with a forge.
 ```
 
 Note that if you have lost your caravan and the ministers will not rent you another one, it is in storage at one of the stables.  Most stables have been mapped -- go to the trade outpost closest to where you remember leaving it, then do <;go2 stable> and then RETURN CARAVAN when you get there.  If they have it, they'll give it back to you.
-
 
 
 # Magic
