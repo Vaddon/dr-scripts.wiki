@@ -62,7 +62,7 @@ whirlwind_trainables:
   - Polearms
   - Staves
 ```
-## NOTE: use_barb_combos: true is deprecated
+_** NOTE: use_barb_combos: true is deprecated**_
 
 ## Training While Aiming
 This will train the lowest skill listed in the offhand. One of the benefits of Barbarians is that we can train large weapons in the offhand, so just put everything in there. Utilizes the setting `using_light_crossbow: true` which if set to true, opens up 'swinging' options in the trainer. 
