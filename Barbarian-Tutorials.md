@@ -36,7 +36,7 @@ dual_load: true
 This skill can be trained two ways with dr-scripts.
 
 ### Barbarian Analyze Combos
-Four [analyze](https://elanthipedia.play.net/Analyze_command) combos are currently supported; we maintain the buffs and fill in with Analyze Flame, this helps maintain IF. Use `use_barb_combos: true` to automatically use them based on Expertise skill.
+Four [analyze](https://elanthipedia.play.net/Analyze_command) combos are currently supported; we maintain the buffs and fill in with Analyze Flame, this helps maintain IF. Use `use_analyze_combos: true` to automatically use them based on Expertise skill.
 1. Flame (0 ranks)
 2. Accuracy (50 ranks)
 3. Damage (125 ranks)
