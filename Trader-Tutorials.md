@@ -67,6 +67,20 @@ caravan_training_skills: #All supported skills and default cooldowns in seconds.
   #Forging: 1200 # runs a forging workorder whenever the timer's up and you stop in a town with a forge.
 ```
 
+If you wish to get a bit of extra oomph out of crafting done on the road, find a shaping/knitting recipe that a Society master will offer a work order for and that works for you, then add it to your caravan_recipes: as follows
+
+```
+caravan_recipes:
+  shaping:
+    recipe: a wood crown
+    difficulty: challenging
+    workorder: true
+  tailoring:
+    recipe: knitted blanket
+    difficulty: easy
+    workorder: false
+ 
+
 Note that if you have lost your caravan and the ministers will not rent you another one, it is in storage at one of the stables.  Most stables have been mapped -- go to the trade outpost closest to where you remember leaving it, then do <;go2 stable> and then RETURN CARAVAN when you get there.  If they have it, they'll give it back to you.
 
 
