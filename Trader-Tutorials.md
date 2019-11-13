@@ -79,7 +79,8 @@ caravan_recipes:
     recipe: knitted blanket
     difficulty: easy
     workorder: false
- 
+```
+This will override the normal recipes chosen by ;trade, and if stated it will wait till you have 5 or more stored in your storage bin, then go and turn them in whenever you stop in a town with a crafting society.
 
 Note that if you have lost your caravan and the ministers will not rent you another one, it is in storage at one of the stables.  Most stables have been mapped -- go to the trade outpost closest to where you remember leaving it, then do <;go2 stable> and then RETURN CARAVAN when you get there.  If they have it, they'll give it back to you.
 
