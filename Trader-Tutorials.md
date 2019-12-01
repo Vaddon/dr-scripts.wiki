@@ -14,17 +14,17 @@ This is by far the quickest and easiest way to train trading, limited only by th
 Caravan trading begins to be useful for training Trading around circles 5-10 at a minimum, though you may have trouble locking it until later.  It is not as effective as a full training regimen that includes selling pouches, but if you don't have a regular supply this can be a cheap way to level Trading and other skills.  
 
 **Usage:** Run ;trade in the same room as your caravan.  If you don't have a caravan, ;trade will rent one from the nearest Trader's Guild. You can kill and restart this script at any time so long as you're in the same room as your caravan.  
-;trade closeup will deliver all remaining crates, then return your caravan to avoid fees.
-;trade hunt -- will occasionally run a hunt defined in your charactername-caravanhunt.yaml file (see Quillith-caravanhunt.yaml) whenever you stop in your hometown and your Trading exp is high enough.
-;trade duration <minutes> will run for X minutes before locking down new contracts and closing up.
-;trade roomid will take your caravan to a particular room. 
+ - ;trade closeup will deliver all remaining crates, then return your caravan to avoid fees.
+ - ;trade hunt -- will occasionally run a hunt defined in your charactername-caravanhunt.yaml file (see Quillith-caravanhunt.yaml) whenever you stop in your hometown and your Trading exp is high enough.
+ - ;trade duration <minutes> will run for X minutes before locking down new contracts and closing up.
+ - ;trade roomid will take your caravan to a particular room. 
 
 **Required Items:**
-A feedbag, either worn or put in a bag (acquired from the Trader Shop in our guild, or from another Trader)
-Knitting Needles, if training Outfitting
-Shaping tools, if training Engineering
-Forging tools and workorder settings, if training Forging.
-Zills, or another worn_instrument if training Performance
+ - A feedbag, either worn or put in a bag (acquired from the Trader Shop in our guild, or from another Trader)
+ - Knitting Needles, if training Outfitting
+ - Shaping tools, if training Engineering
+ - Forging tools and workorder settings, if training Forging.
+ - Zills, or another worn_instrument if training Performance
 
 **Required Settings:**
 ```
