@@ -93,7 +93,7 @@ Given that Trader magic is brand new to DragonRealms, developing support for all
 Spell | Supported? | Example|
 ------|------------|--------|
 Regalia|Yes|See Below|
-Avtalia Array | Kind of | Add cambrinth_invoke_exact_amount: true to avoid nerve damage.
+Avtalia Array | Yes | Add cambrinth_invoke_exact_amount: true to avoid nerve damage.  See https://elanthipedia.play.net/Lich_script_repository#avtalia for more information.
 
 ### Regalia
 Regalia summons a set of armor using your starlight aura, and this armor becomes more powerful if you possess the appropriate armor-crafting techniques.  Light Armor seems to use Bone armor techniques in tailoring -- the others use the relevant Armorsmithing branches.  If you have Bespoke Regalia you can specify an armor type to summon and use it to train all four sets without clown-suiting or carrying around spare plate armor.
