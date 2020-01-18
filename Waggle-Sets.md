@@ -55,6 +55,7 @@ Now you can run `;buff perception` to cast any spells listed in the `perception`
 | attunement    | attunement      | Buffs to cast before power-walking                            |
 | default       | buff            | Default waggle set used by ;buff with no arguments            |
 | prehunt_buffs | hunting-buddy   | Buffs to cast before hunting                                  |
+| pick          | pick            | Buffs to cast before opening boxes.  Will not be used on pets |
 | sew           | sew             | Buffs to cast before outfitting                               |
 | smith         | smith           | Buffs to cast before forging                                  |
 | zombie        | combat-trainer  | Spells related to necromancer arisen zombies. Not meant to be called via ;buff |
