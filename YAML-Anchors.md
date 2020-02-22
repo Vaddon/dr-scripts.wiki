@@ -5,7 +5,7 @@ Anchors are an easy way to duplicate your content across your setup file. Use `&
 
 *Anchor reference:* `*my_anchor`
 
-The anchor MUST be in the yaml, on an earlier line than the reference. 
+The anchor MUST be on an earlier line than the reference. 
 
 ## Value Copying
 
