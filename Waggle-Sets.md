@@ -53,6 +53,7 @@ Now you can run `;buff perception` to cast any spells listed in the `perception`
 |---------------|-----------------|---------------------------------------------------------------|
 | astrology     | astrology       | List of buffs to casting before and during astrology training |
 | attunement    | attunement      | Buffs to cast before power-walking                            |
+| burgle        | burgle          | Buffs to cast right before doing breaking and entering        |
 | default       | buff            | Default waggle set used by ;buff with no arguments            |
 | prehunt_buffs | hunting-buddy   | Buffs to cast before hunting                                  |
 | pick          | pick            | Buffs to cast before opening boxes.  Will not be used on pets |
