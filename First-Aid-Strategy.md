@@ -20,12 +20,12 @@ number_of_firstaid_charts: 25
 firstaid_scholarship_modifier: 200
 ```
 
-Adjusting the modifier to a smaller number would select _higher_ ranked charts where a larger number would select _lower_ ranked charts based on Elanthipedia [Anatomy Chart](https://elanthipedia.play.net/Anatomy_charts) data.  
+Adjusting the modifier to a smaller number would select _higher_ ranked charts where a larger number would select _lower_ ranked charts based on Elanthipedia [Anatomy Chart](https://elanthipedia.play.net/Anatomy_charts) data.  The most difficult chart is selected first then reduced in difficulty with each page turn.
 
 For example:
 
-Actual scholarship (500) - Modifier (200) = Effective Scholarship (300) begins at Granite Gargoyle
+Actual scholarship (500) - Modifier (200) = Effective Scholarship (300) begins at Granite Gargoyle then Black Goblin
 
-Actual scholarship (500) - Modifier (240) = Effective Scholarship (260) begins at Wood Troll
+Actual scholarship (500) - Modifier (220) = Effective Scholarship (280) begins at Gidii then Wood Troll
 
 ![Snip of Elanthipedia's Anatomy Charts](https://i.imgur.com/8itRJ3L.png)
