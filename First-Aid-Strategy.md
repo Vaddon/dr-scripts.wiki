@@ -24,8 +24,8 @@ Adjusting the modifier to a smaller number would select _higher_ ranked charts w
 
 For example:
 
-Actual scholarship (500) - Modifier (200) = Effective Scholarship (300) begins at Granite Gargoyle then Black Goblin
+Actual (500) - Modifier (200) = Effective (300) begins at Granite Gargoyle then Black Goblin
 
-Actual scholarship (500) - Modifier (220) = Effective Scholarship (280) begins at Gidii then Wood Troll
+Actual (500) - Modifier (220) = Effective (280) begins at Gidii then Wood Troll
 
 ![Snip of Elanthipedia's Anatomy Charts](https://i.imgur.com/8itRJ3L.png)
