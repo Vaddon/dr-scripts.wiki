@@ -1,6 +1,7 @@
 ### Learning First Aid
-Textbooks and compendiums allow a character to read a book to learn first aid and scholarship skills.  Using information stored on [Elanthipedia](https://elanthipedia.play.net/Anatomy_charts) we know approximately how much scholarship is required for each chart.  However, just because a character _can_ read a chart does not mean they _should_ study that one. 
- Factors in successfully reading a chart and how much experience is gained is based on scholarship, first aid, and mental stats with the precise formula unknown.  It is through much testing that a selection scale has evolved and been integrated in the first-aid.lic script.
+Textbooks and compendiums allow a character to read a book to learn first aid and scholarship skills.  Using information stored on [Elanthipedia](https://elanthipedia.play.net/Anatomy_charts) we know approximately how much scholarship is required for each chart.  However, just because a character _can_ read a chart does not mean they _should_ study that one.  Charts are most effective when read in quick succession with less than 20 sec. Roundtime.  The ideal range would include a handful of 15-18 second reads/attempts then a string of 10-15 sec. complete reads that "suddenly make sense." 
+
+Factors in successfully reading a chart and how much experience is gained is based on scholarship, first aid, and mental stats with the precise formula unknown.  It is through much testing that a selection scale has evolved and been integrated in the first-aid.lic script.
 
 The First Aid Strategy is to capture the character's actual scholarship then modify it on a sliding scale and select charts based on that effective scholarship number.  Below is the default scale built into first-aid.lic.
 
