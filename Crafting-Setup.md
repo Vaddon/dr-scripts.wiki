@@ -118,7 +118,8 @@ enchanting_tools:
 - burin
 - fey-bone rod  #often has very specific adjectives so list carefully
 - loop
-#- brazier 
+#- brazier
+#- fount   #not necessary as the scripts will source but you can get higher quality 
 ```
 
 **Toolbelts:**  Toolbelts are also supported.  This setup is **in addition to** the the lists above.  These settings let various scripts know how to find and repair the tools, not actually use them.
