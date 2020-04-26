@@ -230,10 +230,12 @@ crafting_training_spells:
 ```  
 # Workorder settings
 
-# Setting to force workorders to heal if true. Twitching, bleeders, and other wounds cause you not to untie from belts.
+# Setting to force workorders to heal if true. 
+# Twitching, bleeders, and other wounds cause you not to untie from belts.
 workorders_force_heal: false
 
-# difficulty of orders to ask for.  Can also be a hash for multiple disciplines.  See Dartellum-setup for example
+# Difficulty of orders to ask for
+# Can also be a hash for multiple disciplines.  See Dartellum-setup for example
 workorder_diff: challenging
 
 # Only accept orders asking for between min and max number of items.
