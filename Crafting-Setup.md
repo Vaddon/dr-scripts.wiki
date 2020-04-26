@@ -112,7 +112,7 @@ enchanting_tools:
 #- brazier 
 ```
 
-**Toolbelts:**  Toolbelts are also supported.  This setup is **in addition to** the the lists above.  These settings let various scripts how to find and repair the tools, not actually use them.
+**Toolbelts:**  Toolbelts are also supported.  This setup is **in addition to** the the lists above.  These settings let various scripts know how to find and repair the tools, not actually use them.
 ```
 forging_belt:
   name: blacksmithing toolbelt
@@ -200,7 +200,7 @@ waggle_sets:
       - 25
 ```
 
-**Training Magic While Crafting:**  Using high prepare amounts and no harness or cambrinth charges because _using harnesss or cambrinth will cause interference._
+**Training Magic While Crafting:**  Training magics between crafting activities is possible using high prepare amounts. _Do not `cambrinth:` charges because using harnesss or cambrinth will cause interference._
 ```
 crafting_training_spells:
   Utility:
