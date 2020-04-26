@@ -200,7 +200,7 @@ waggle_sets:
       - 25
 ```
 
-**Training Magic While Crafting:**  Training magics between crafting activities is possible using high prepare amounts. _Do not `cambrinth:` charges because using harnesss or cambrinth will cause interference._
+**Training Magic While Crafting:**  Training magics between crafting activities is possible using high prepare amounts. _Do not add `cambrinth:` charges because using harnesss or cambrinth will cause interference._
 ```
 crafting_training_spells:
   Utility:
