@@ -41,7 +41,7 @@ crafting_items_in_container:
 
 Do not set your safe_room to somewhere with heavy traffic.  It is very bad manners to craft spam a room while people are trying to socialize. 
 ```
-safe_room: &safe_room 1645
+safe_room: &safe_room 8250
 engineering_room: *safe_room
 outfitting_room: *safe_room
 alchemy_room: *safe_room
