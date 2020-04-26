@@ -28,6 +28,15 @@ train_workorders:
 
 **Logbook:** If you are using workorders you additionally need a logbook such as `an engineering work order logbook`.  There will be one for each skill.  Remember to RUB it to make it yours.
 
+**Container:**  You will need to specify where to keep/get your crafting supplies otherwise the system defaults to backpack.  Additionally clerics may find it useful to list crafting items in contain due to interference between holy oil and forging oil.
+```
+crafting_container: backpack
+
+# list of items to only grab from crafting_container, aka - oil for forging
+crafting_items_in_container:
+- oil
+```
+
 **Crafting Rooms:**  If you have all the tools required for your chosen skill, it is highly advisable to set crafting rooms to free up public rooms for those less fortunate and potential avoid those of stick-fingered persuasions.  The only two exceptions are forging for obvious reasons and enchanting if you don't have your own brazier.  (_Getting your own brazier is enormously helpful._)  It is also possible to use anchors to make it easy to update all the rooms with one edit. 
 
 Do not set your safe_room to somewhere with heavy traffic.  It is very bad manners to craft spam a room while people are trying to socialize. 
@@ -217,6 +226,53 @@ crafting_training_spells:
     symbiosis: false
 ```
 
+**Advanced options:**  None of these are required for basic training.
+```  
+# Workorder settings
+
+# Setting to force workorders to heal if true. Twitching, bleeders, and other wounds cause you not to untie from belts.
+workorders_force_heal: false
+
+# difficulty of orders to ask for.  Can also be a hash for multiple disciplines.  See Dartellum-setup for example
+workorder_diff: challenging
+
+# Only accept orders asking for between min and max number of items.
+workorder_min_items: 2
+workorder_max_items: 3
+
+# Can control exact cash withdrawn - not necessary
+workorder_cash_on_hand:
+
+# Whether to retain unused crafting materials or dispose of them.
+#   Only implemented for remedies
+retain_crafting_materials: false
+
+# mark items with a makers mark
+mark_crafted_goods: false
+
+#use your own ingot for training
+use_own_ingot_type:
+
+#deed the above ingot or not
+deed_own_ingot: false
+
+# mindstate craft.lic will skip making an item at
+craft_max_mindstate: 31
+
+# amount of yarn to keep on hand for craft.lic, do not exceed 300
+yarn_quantity: 100
+
+# container used to hold alcohol or water for remedies  (optional)
+alcohol_container:
+water_container:
+
+# container used to hold herbs for remedies (optional)
+herb_container:
+
+# amount of balsa lumber to keep on hand in trade.lic
+# trader specific
+lumber_quantity: 15
+```
 
 
 
