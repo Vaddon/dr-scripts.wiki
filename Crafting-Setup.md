@@ -15,6 +15,13 @@ hunting_info:
 
 To train with workorders, you need to specify each discipline.  Below are the recommended (i.e. easiest and best supported) options.  It is also suggested that you do not learn any techniques at early ranks to ensure there are viable workorder recipes to accept.  Many items with unwieldy materials are not supported for workorders.  For this reason, weaponsmithing, tinkering, and carving in particular are not suggested for training purposes.
 ```
+crossing_training:
+- Engineering
+- Forging
+- Alchemy
+- Outfitting
+- Enchanting 
+
 train_workorders:
 - Tailoring
 - Blacksmithing
