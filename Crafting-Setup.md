@@ -1,7 +1,7 @@
 ### Workorders or Craft?
 Training any of the crafts can be achieved with lich through workorders.lic or craft.lic.  In most cases craft.lic is more time effective but will cost coin where workorders.lic will receive a small payment for turning in completed workorders to the various society masters.  Other crafting scripts exist but they are more for making specific items than everyday training.
 
-To train with craft, you can use ;craft <skill> in a before/after.
+To train with craft, you can use ;craft <skill> in a before/after or simply omit the train_workorders discipline.
 ```
 hunting_info:
 - :zone:
