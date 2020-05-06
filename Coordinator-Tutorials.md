@@ -12,6 +12,8 @@ So `training-manager.lic` gets a bad wrap. New users begin by using training-man
 
 Coordinator aims to widen the breadth of training routine options with three YAML settings. Be warned that in terms of settings it is much more advanced than `training-manager.lic` but these tutorials aim to lower that learning curve :) 
 
+Here be dragons.
+
 ## The Training Loop
 
 Insert diagram here
