@@ -34,6 +34,8 @@ DR-Scripts uses YAML files for customizing the scripts to your character. Start 
 ## Tutorials for DR-Scripts scripts
 [[DR-Scripts Tutorials]] - player written guides for using and making the most out of the Dependency suite's scripts
 
+[[Crafting Setup]] -  player written guide on implementing crafting into your YAML.
+
 ## Interested in developing for DR-Scripts ?
 [[Developer Setup]] - Get your development environment setup (Currently only documents Linux; Windows/Mac documentation is encouraged!)
 
