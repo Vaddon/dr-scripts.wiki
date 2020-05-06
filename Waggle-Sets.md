@@ -68,7 +68,6 @@ The following spell settings can be used. If a value is left out of your spell d
 |-----------|-----------------------------------------------------------------------|----------------------------|
 | mana      | Mana amount used in preparing the spell                               | Minimum Prep               |
 | cambrinth | A list of mana amounts to charge cambrinth with                       | None                       |
-| abbrev    | Spell abbreviation                                                    | Spell abbreviation         |
 | skill     | Magic skill used by spell (e.g. Warding)                              | Magic Skill                |
 | recast    | Minutes left on spell timer before spell is recast                    | Varies by spell, usually 1 |
 | prepare   | Command used to prepare the spell (e.g. prepare)                      | Varies by spell            |
