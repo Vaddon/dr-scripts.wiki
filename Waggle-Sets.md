@@ -48,6 +48,12 @@ waggle_sets:
 
 Now you can run `;buff perception` to cast any spells listed in the `perception` set.
 
+Additionally you can use advanced options that allow you to control how much mana or concentration you require before casting a spell.  These values below are default and deemed safe for most characters.
+```yaml
+waggle_spells_concentration_threshold: 80
+waggle_spells_mana_threshold: 40
+```
+
 # Waggle sets used by other scripts
 | Set Name      | Used by Scripts | Description                                                   |
 |---------------|-----------------|---------------------------------------------------------------|
