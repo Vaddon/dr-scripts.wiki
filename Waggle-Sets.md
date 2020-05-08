@@ -65,6 +65,7 @@ waggle_spells_mana_threshold: 40
 | pick          | pick            | Buffs to cast before opening boxes.  Will not be used on pets |
 | sew           | sew             | Buffs to cast before outfitting                               |
 | smith         | smith           | Buffs to cast before forging                                  |
+| town-training | crossing-training | Buffs to cast at the start of crossing-training             |
 | zombie        | combat-trainer  | Spells related to necromancer arisen zombies. Not meant to be called via ;buff |
 
 # Spell settings
