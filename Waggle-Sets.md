@@ -67,6 +67,8 @@ waggle_spells_mana_threshold: 40
 | smith         | smith           | Buffs to cast before forging                                  |
 | town-training | crossing-training | Buffs to cast at the start of crossing-training             |
 | zombie        | combat-trainer  | Spells related to necromancer arisen zombies. Not meant to be called via ;buff |
+| om_create     | om              | List your OM spell here to automatically get orb and create an OM |
+| om_buff       | om              | List the spells you want to put into your OM orb. `cast: touch orb` required. |           
 
 # Spell settings
 The following spell settings can be used. If a value is left out of your spell data, then it is filled in with the default value. For example, you can leave out the `recast:` setting and let it be filled in by the script.
