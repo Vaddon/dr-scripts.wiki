@@ -97,13 +97,13 @@ As you can see, you need a working understanding of all the scripts, what they d
 
 Most classes can train the same basic way, and there are many styles to choose from. Simple single loop Yamls like Chuno and Shagium, or much more complex like Leustyin and Sseng.
 
-**Barbarian:** Chuno, Mozof
-**Thief:** Shagium, Foedari, Moza
-**Warrior Mage:** Leustyin, Qetu, Zamecki
-**Moon Mage:** Jardani
-**Empath:** Ssarek, Rizzoli
-**Paladin:** Vuulag, Valkiss
-**Ranger:** Paven
-**Bards:** Natarian, Erendel
-**Necromancer:** Reference Jardani
-**Trader:** Reference Jardani
+**Barbarian:** Chuno, Mozof  
+**Thief:** Shagium, Foedari, Moza  
+**Warrior Mage:** Leustyin, Qetu, Zamecki  
+**Moon Mage:** Jardani  
+**Empath:** Ssarek, Rizzoli  
+**Paladin:** Vuulag, Valkiss  
+**Ranger:** Paven  
+**Bards:** Natarian, Erendel  
+**Necromancer:** Reference Jardani  
+**Trader:** Reference Jardani  
