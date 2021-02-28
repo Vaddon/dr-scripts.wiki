@@ -54,13 +54,16 @@ stealing_towns:
 # - Horse Clan
 # - Aesry
 ```
-Training Backstab
-Understanding the Combat-Trainers backstab/ambush settings.
+
+## Backstab
+
+### Understanding the Combat-Trainers backstab/ambush settings.
 
 | Setting          | Use                                                       |
 |------------------|-----------------------------------------------------------|
 | backstab:        | Used by thieves to backstab with specific weapon skills, i.e., Small Edged, Small Blunt (thanks to blindside!) |
-| ambush:          | true will train backstab by hiding and attacking with all weapons not listed in backstab, the "attack" or overridden verb is used! | 
+| ambush:          | true, will train backstab by hiding and attacking with all weapons not listed in backstab, the "attack" or overridden verb is used! | 
+| ambush_location: | Specify the location for the ambush |
 | use_stealth_attacks: | true, used by all guilds to train stealth, does not teach backstab |
 | use_stealth_ranged: | true, used to train stealth using ranged attacks |
 
@@ -117,7 +120,7 @@ buff_nonspells:
 
 ## High-Level Example YAMLs
 
-[Moza](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Moza-setup.yaml) - 200th, very capped, uses T2
-[Shagium](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Shagium-setup.yaml) - Slightly outdated, 165th, uses T2
-[Foedari](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Foedari-setup.yaml) - Slightly outdated, very fresh, circle 30ish, uses T2
+[Moza](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Moza-setup.yaml) - 200th, very capped, uses T2  
+[Shagium](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Shagium-setup.yaml) - Slightly outdated, 165th, uses T2  
+[Foedari](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Foedari-setup.yaml) - Slightly outdated, very fresh, circle 30ish, uses T2  
 [Evissam](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Evissam-setup.yaml) - Outdated, but uses Combat-Trainer
