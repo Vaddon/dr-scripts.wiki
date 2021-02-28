@@ -6,7 +6,7 @@ T2 is an alternative trainer to training-manager, used by 2 people for years, an
 
 ## Getting Started:
 
-The anatomy of T2 is fairly straight forward, it contains 4 YAML "Tags". It complete each subsection "skill tag" in order of importance from top to bottom. Meaning, the things you want to train first, highest priority, should be at the top. The last things will be executed only if the above tags are above the mindstate "start" listed for each!
+The anatomy of T2 is fairly straight forward, it contains 4 YAML "Tags". It completes each subsection "skill tag" in order of importance from top to bottom. Meaning, the things you want to train first, highest priority, should be at the top. The last things will be executed only if the above tags are above the mindstate "start" listed for each!
 
 ### training_list:
 
