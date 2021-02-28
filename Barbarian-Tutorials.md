@@ -81,7 +81,7 @@ aiming_trainables:
 - Polearms
 ```
 # Magic Training, Buffing, & Skill Recommendations
-It is highly suggested that you aim for obtaining [Powermonger](https://elanthipedia.play.net/Powermonger) early as it gives the time remaining numbers for more accurate buffing, and helps maintain better levels of IF. Mastery's [Titan](https://elanthipedia.play.net/Titan) and [Tribalist](Tribalist ) are also imperitive as they give even more IF maintainance with their ability to lower the cost of our skills. Eventually you'll be at the point where you can maintain 5 berserks, 5 forms, and 3 meditations. 
+It is highly suggested that you aim for obtaining [Powermonger](https://elanthipedia.play.net/Powermonger) early as it gives the time remaining numbers for more accurate buffing, and helps maintain better levels of IF. Mastery's [Titan](https://elanthipedia.play.net/Titan) and [Tribalist](Tribalist ) are also imperitive as they give even more IF maintainance with their ability to lower the cost of our skills. Eventually you'll be at the point where you can maintain 5 berserks, 5 forms, and 2 meditations. 
 
 Recommended skills to begin: 1 Debil (Anger), 1 warding (Famine), and 1 augmentation (Avalanche). These will be all you need to train for a long time. You can use these indefinitely while hunting if using the trainer. 
 
