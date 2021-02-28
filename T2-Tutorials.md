@@ -27,7 +27,7 @@ skill:
 ```
 ### start:
 
-This tag dictates the mindstate at which to start this section. If any skill listed in the `skill:` tag are at or below this number, the scripts within this tag will run.
+This tag dictates the mindstate at which to start this section. If any skill listed in the `skill:` tag are at or below this number, the scripts within this subsection will run.
 
 
 ### scripts:
