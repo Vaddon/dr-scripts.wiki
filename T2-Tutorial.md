@@ -107,3 +107,6 @@ Most classes can train the same basic way, and there are many styles to choose f
 **Bards:** [Erendel](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Erendel-setup.yaml)  
 **Necromancer:** Reference [Jardani](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Jardani-setup.yaml)  
 **Trader:** Reference [Jardani](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Jardani-setup.yaml)  
+
+# In Depth Guide:
+https://docs.google.com/document/d/1QxTbhQrhuf-o1Vn_WpV29o6DOeYFhIDXlW5yLkITOUY
