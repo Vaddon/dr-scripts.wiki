@@ -1,4 +1,4 @@
-For examples of Warrior Mage YAMLs, check out [Leustyin](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Leustyin-setup.yaml) (Most Up-to-Date, very HLC), [Qetu](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Qetu-setup.yaml) (Uses Summoning, HLC), and [Torgro](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Torgro-setup.yaml) (Uses Summoning).
+For examples of Warrior Mage YAMLs, check out [Leustyin](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Leustyin-setup.yaml) (Most Up-to-Date, very HLC), [Zamecki](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Zamecki-setup.yaml) (Uses Summoning, HLC)
 
 > Will update the Elanthipedia links when it is no longer broken.
 
