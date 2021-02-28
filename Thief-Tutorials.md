@@ -63,7 +63,7 @@ stealing_towns:
 
 ## Backstab
 
-### Understanding the Combat-Trainers backstab/ambush settings.
+**Understanding the Combat-Trainers backstab/ambush settings.**
 
 | Setting          | Use                                                       |
 |------------------|-----------------------------------------------------------|
