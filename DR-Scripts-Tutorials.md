@@ -20,5 +20,5 @@
 * [[Combat Trainer Tutorials]]
 * [[Crossing Training Tutorials]]
 * [[Training Manager Tutorials]]
-* [[T2 Tutorials]]
+* [[T2 Tutorial]]
 * [[Coordinator Tutorials]]
