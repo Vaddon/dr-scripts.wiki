@@ -1,4 +1,4 @@
-_**DISCLAIMER:**_ This is an advanced feature, meant for people that have experience in not only Dragonrealms but also the dr-scripts suite. You can really mess up your character if you do not know what you are doing! This is basically Linux (T2) vs. Windows (TM), take off the training wheels and go. 
+_**DISCLAIMER:**_ This is an advanced feature meant for people that have experience with not only Dragonrealms but also the dr-scripts suite. You can really mess up your character if you do not know what you are doing! This is basically Linux (T2) vs. Windows (TM), take off the training wheels and go. 
 
 # What is T2?
 
