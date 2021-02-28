@@ -1,5 +1,5 @@
 ## Thievery, Stealth, and Locksmithing
-With the implementation of [Burgle](https://elanthipedia.play.net/Lich_script_repository#burgle), thieves became pretty auto-pilot. They were previously simple, but now they are even more simple.
+With the implementation of [Burgle](https://elanthipedia.play.net/Lich_script_repository#burgle), thieves became pretty auto-pilot. They were previously simple, but now they are mindless.
 
 If using training-manager, you can Thievery, Stealth, and Locksmithing with the following:
 ```
