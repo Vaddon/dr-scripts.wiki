@@ -82,7 +82,6 @@ The most efficient way to train backstab is through Khri, Terrify, Guile and Pro
 Waggle sets support delay Khri, example:
 ```
 waggle_sets:
-waggle_sets:
   default: &default
     - delay dampen hasten strike shadowstep steady evanescence plunder
   prehunt_buffs: *default
