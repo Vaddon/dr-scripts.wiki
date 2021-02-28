@@ -93,4 +93,17 @@ training_list:
 ```
 As you can see, you need a working understanding of all the scripts, what they do when they start, run, and complete, and how to control what your character needs. 
 
-There are many examples throughout the profiles folder. From complicated examples, Leustyin/Sseng, to very simple, Chuno/Mozof!
+## Example YAMLs within Profiles:
+
+Most classes can train the same basic way, and there are many styles to choose from. Simple single loop Yamls like Chuno and Shagium, or much more complex like Leustyin and Sseng.
+
+**Barbarian:** Chuno, Mozof
+**Thief:** Shagium, Foedari, Moza
+**Warrior Mage:** Leustyin, Qetu, Zamecki
+**Moon Mage:** Jardani
+**Empath:** Ssarek, Rizzoli
+**Paladin:** Vuulag, Valkiss
+**Ranger:** Paven
+**Bards:** Natarian, Erendel
+**Necromancer:** Reference Jardani
+**Trader:** Reference Jardani
