@@ -1,0 +1,96 @@
+_**DISCLAIMER:**_ This is an advanced feature, meant for people that have experience in not only Dragonrealms but also the dr-scripts suite. You can really mess up your character if you do not know what you are doing! This is basically Linux (T2) vs. Windows (TM), take off the training wheels and go. 
+
+# What is T2?
+
+T2 is an alternative trainer to training-manager, used by 2 people for years, and eventually released to the public. It's designed to give the user more freedom and control than the standard trainer. With it you can essentially control every single movement of your character. At it's core it is a list of skills that train in order from top to bottom based on a user-specified mindstate for said skill. If the skill is at or under the mindstate assigned, it will then complete, in order from top to bottom, every script that is listed within.
+
+## Getting Started:
+
+The anatomy of T2 is fairly straight forward, it contains 4 YAML "Tags". It complete each subsection "skill tag" in order of importance from top to bottom. Meaning, the things you want to train first, highest priority, should be at the top. The last things will be executed only if the above tags are above the mindstate "start" listed for each!
+
+### training_list:
+
+This tag contains all of the other tags and is the main data point that T2 looks for when starting up.
+
+### skill:
+
+This tag is the start of each subsection for T2. It contains one or many skills for which to check. You can list the skill(s) as such:
+
+`skill: Small Edged `
+
+_**or**_ 
+```
+skill:
+- Small Edged
+- Targeted Magic
+- Polearms
+```
+### start:
+
+This tag dictates the mindstate at which to start this section. If the any skill listed in the skill: tag are at or below this number, the scripts within this tag will run.
+
+
+### scripts:
+
+This is where the power of T2 lies. Within this tag you determine which scripts execute, top to bottom. You will need to determine ALL things within this tag. Movement, selling, repairing, favors, hunting, crafting. It all lies within this section.
+You will need knowledge of the game and of the dr-scripts suite selection to know how to do this, if you do not, you simply don't have the experience to run T2 and need to stick with Training-Manager until you can handle it.
+
+_Everything needs to be accounted for!_ 
+* Did hunting-buddy just finish!? You didn't add a go2 to your list, and now you are locksmithing, AND SITTING, in your hunting room...
+* Did you just sell all your loot and now you wanted to practice your magic, but you didn't go2 a new room, you're sitting in the bank window constantly trying to spam spells, endless loop!
+* Did you remember to go to a room to practice your magic, but failed to realize you were practicing sorcery also, and used go2 to sit in town! Now you're a heretic necromancer with SO! Good job!
+
+_**This script does not hold your hand! You can royally mess up everything about your character with it, use at your own risk!**_
+
+## Walkthrough:
+```
+training_list:
+- skill: Theurgy        # I want to train Theurgy!
+  start: 12             # If theurgy is at or below 12, do the scripts below!
+  scripts:        
+  - go2 792             # Go2 roomnumber 792
+  - theurgy             # execute the theurgy script
+  - go2 851             # go2 851
+
+- skill: Locksmithing   # I want to train Locksmithing
+  start: 12             # If Locksmithing is at or below 12, do the scripts below!
+  scripts:
+  - go2 984             # Go to roomnumber 984
+  - locksmithing        # Execute the locksmthing script
+  - go2 792             # Go to roomnumber 792. (HERE IS A HIDDEN GEM. Some scripts do stuff after they complete. There is a chance that Locksmithing could refill the ring, etc. So, always go2 a new room to be safe!)
+
+- skill:
+  - Small Edged         # I want to train Small Edged or Targeted magic!
+  - Targeted Magic
+  start: 12             # If Small Edged or Targeted Magic are at or below 12, do the scripts below!
+  scripts:
+  - go2 851             # Go to roomnumber 851
+  - buff prebuff        # Execute the buff script using the waggle_set "prebuff"
+  - hunting-buddy main  # Execute the hunting-buddy script executing the "main" yaml hunt. (Ex: YourName-main.yaml)
+  - sell-loot           # Execute the sell-loot script
+  - safe-room           # Execute the safe-room script
+  - go2 792             # Go to roomnumber 792
+
+- skill:                 
+  - Polearms            # I want to train Polearms or Large Edged
+  - Large Edged
+  start: 12             # If Polearms or Larged Edged is at or below 12, do the scripts below!
+  scripts:
+  - go2 851             # Go to roomnumber 851
+  - buff prebuff        # Execute the buff script using the waggle_set "prebuff"
+  - hunting-buddy back  # Execute the hunting-buddy script executing the "back" yaml hunt. (Ex: YourName-back.yaml)
+  - sell-loot           # Execute the sell-loot script
+  - safe-room           # Execute the safe-room script
+  - go2 984             # Go to room 984
+
+- skill: Forging        # I want to train Forging
+  start: 34             # If Forging is at or below 34, do the scripts below! (This last section is a catch all, you will need something like this in case all other scripts lock those skills!)
+  scripts:              
+  - go2 792             # Go to room 792
+  - workorders forging  # Execute the workorders script, training "forging".
+  - sell-loot           # Execute the sell-loot script.
+  - go2 984             # Go to room 984
+```
+As you can see, you need a working understanding of all the scripts, what they do when they start, run, and complete, and how to control what your character needs. 
+
+There are many examples throughout the profiles folder. From complicated examples, Leustyin/Sseng, to very simple, Chuno/Mozof!
