@@ -8,32 +8,14 @@ T2 is an alternative trainer to training-manager, used by 2 people for years, an
 
 The anatomy of T2 is fairly straight forward, it contains 4 YAML "Tags". One header tag, `training_list`, and a set of subsections headed with the `skill` tag. It completes each subsection in order of priority from top to bottom. Meaning, the things you want to train first, highest priority, should be at the top. The last things will be executed only if the above tags are above the mindstate "start" listed for each!
 
-### training_list:
+| Tag Name         | Type            | Purpose                                                       |
+|------------------|-----------------|---------------------------------------------------------------|
+| training_list:   | header | The header tag for all of T2 settings. Everything else goes under this. |
+| skill:           | single or array | This tag is the start of each subsection for T2. It contains one or many skills for which to check. |
+| start:           | single | This tag dictates the mindstate at which to start this section. If any skill listed in the `skill:` tag are at or below this number, the scripts within this subsection will run. |
+| scripts:         | array | This is where the power of T2 lies. Within this tag you determine which scripts execute, top to bottom. You will need to determine ALL things within this tag. Movement, selling, repairing, favors, hunting, crafting. It all lies within this section. You will need knowledge of the game and of the dr-scripts suite selection to know how to do this, if you do not, you simply don't have the experience to run T2 and need to stick with Training-Manager until you can handle it.
 
-This tag contains all of the other tags and is the main data point that T2 looks for when starting up.
-
-### skill:
-
-This tag is the start of each subsection for T2. It contains one or many skills for which to check. You can list the skill(s) as such:
-
-`skill: Small Edged `
-
-_**or**_ 
-```
-skill:
-- Small Edged
-- Targeted Magic
-- Polearms
-```
-### start:
-
-This tag dictates the mindstate at which to start this section. If any skill listed in the `skill:` tag are at or below this number, the scripts within this subsection will run.
-
-
-### scripts:
-
-This is where the power of T2 lies. Within this tag you determine which scripts execute, top to bottom. You will need to determine ALL things within this tag. Movement, selling, repairing, favors, hunting, crafting. It all lies within this section.
-You will need knowledge of the game and of the dr-scripts suite selection to know how to do this, if you do not, you simply don't have the experience to run T2 and need to stick with Training-Manager until you can handle it.
+***
 
 _Everything needs to be accounted for!_ 
 * Did hunting-buddy just finish!? You didn't add a go2 to your list, and now you are locksmithing, AND SITTING, in your hunting room...
@@ -41,6 +23,8 @@ _Everything needs to be accounted for!_
 * Did you remember to go to a room to practice your magic, but failed to realize you were practicing sorcery also, and used go2 to sit in town! Now you're a heretic necromancer with SO! Good job!
 
 _**This script does not hold your hand! You can royally mess up everything about your character with it, use at your own risk!**_
+
+***
 
 ## Walkthrough:
 ```
