@@ -20,6 +20,9 @@ You're going to level/circle slowly anyway, so there's no reason to rush it. The
 3. Split the weapons into two hunts with 7 in one and 8 in the other.
 This is how I originally did it, and I wish I hadn't. If doing this method, you should split your throwing weapons and loadables up so that you don't get such huge RTs. This may be a moot point with the new offhand training during aiming though.
 ## Stealth
+
+**The below information is outdated. [Burgle](https://elanthipedia.play.net/Lich_script_repository#burgle) was put into the game and should be used to train locksmithing, thievery, and stealth. You can top off stealth during combat using the below, but it's not totally required anymore. **
+
 Get [Panther](https://elanthipedia.play.net/Panther_Form), do not neglect stealth!
 Early on the best way to train stealth is as a `training_ability`:
 ```
