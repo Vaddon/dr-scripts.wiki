@@ -123,7 +123,7 @@ buff_nonspells:
 
 [Stabbity](https://elanthipedia.play.net/Lich_script_repository#stabbity) is a very useful script for invasions, arena, or single kills. The implementation of this script is beyond the scope of this tutorial, but worth noting that it exists for thieves!
 
-## High-Level Example YAMLs
+## Thief Example YAMLs within Profiles
 
 [Moza](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Moza-setup.yaml) - 200th, very capped, uses T2  
 [Shagium](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Shagium-setup.yaml) - Slightly outdated, 165th, uses T2  
