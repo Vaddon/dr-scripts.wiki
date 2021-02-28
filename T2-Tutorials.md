@@ -2,7 +2,7 @@ _**DISCLAIMER:**_ This is an advanced feature meant for people that have experie
 
 # What is T2?
 
-T2 is an alternative trainer to training-manager, used by 2 people for years, and eventually released to the public. It's designed to give the user more freedom and control than the standard trainer and with it you can essentially control every single movement of your character. At its core it is a list of skills that train in order from top to bottom based on a user-specified mindstate for said skill. If the skill is at or under the mindstate assigned, it will then complete, in order from top to bottom, every script that is listed within.
+T2 is an alternative trainer to training-manager, used by 2 people for years, and eventually released to the public. It's designed to give the user more freedom and control than the standard trainer; with it you can essentially control every single movement of your character. At its core it is a list of skills that train in order from top to bottom based on a user-specified mindstate for said skill. If the skill is at or under the mindstate assigned, it will then complete, in order from top to bottom, every script that is listed within.
 
 ## Getting Started:
 
