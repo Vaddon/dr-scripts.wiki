@@ -112,8 +112,8 @@ buff_nonspells:
   - Landslide
 ```
 
-## Barbarian Research
-This is helpful early until you get more skills, and late when skills don't teach as well. This section only trains when the skill associated with it is below 30. This does incur a good sized RT (like 4-8 seconds), but you can research any skill in the `training_abilities` section (Note: this applies only to combat-trainer training):
+## Barbarian Research (Not really recommended!)
+This is helpful early until you get more skills, and late when skills don't teach as well. This section only trains when the skill associated with it is below 30. This does incur a good sized RT (like 4-8 seconds), but you can research any skill in the `training_abilities` section (Note: this applies only to combat-trainer training): 
 ```
 training_abilities:
   Barb Research Warding: 120
