@@ -1,4 +1,4 @@
-For examples of Warrior Mage YAMLs, check out [Leustyin](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Leustyin-setup.yaml) (Most Up-to-Date, very HLC), [Zamecki](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Zamecki-setup.yaml) (Uses Summoning, HLC)
+For examples of Warrior Mage YAMLs, check out [Leustyin](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Leustyin-setup.yaml) and [Zamecki](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Zamecki-setup.yaml)
 
 > Will update the Elanthipedia links when it is no longer broken.
 
