@@ -11,7 +11,15 @@ crossing-training:
 ```
 The script will prioritize those three skills (it works top to bottom), and keep them moving using Burgle first, and then secondary scripts if the mindstate is less than 30. 
 
-Within T2, simply add `- burgle start` to every skill section. Check out [Moza](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Moza-setup.yaml) for an example.
+Within T2, simply add `- burgle start` to every skill section.
+
+```
+- skill: Athletics
+  start: 10
+  scripts:
+  - burgle start
+  - athletics undergondola
+```
 
 ## Stealing Script
 
