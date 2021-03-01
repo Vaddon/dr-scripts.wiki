@@ -43,8 +43,6 @@ For the next phase I typically keep the mentals even, all the way to 30. This is
 
 This is just a rough guide of what I like to do. You can use this and come up with your own version, but this will definitely get you started! It takes around 40k total ranks worth of TDP's to hit 100's across the board.
 
-***
-
 # Favors
 
 Do not neglect [favors](https://elanthipedia.play.net/Lich_script_repository#favor)! I recommend getting a ton early, they are super easy and cheap to get in the early circles. Up until 50 ranks, all skills train as Secondary, take advantage of this! Many times I will start the game with 50 and get to circle 150 with all of them still available. They are cheap, and the script does it automatically. Just make sure you have a favor goal set and you will gain them on auto pilot. I would recommend a bare minimum of 25.
