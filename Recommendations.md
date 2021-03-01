@@ -47,10 +47,10 @@ This is just a rough guide of what I like to do. You can use this and come up wi
 
 # Favors
 
-Do not neglect [favors](https://elanthipedia.play.net/Lich_script_repository#favor)! I recommend getting a ton early, they are super easy and cheap to get in the early circles. Many times I will start the game with 50 and get to circle 150 with all of them still available. They are cheap, and the script does it automatically. Just make sure you have a favor goal set and you will gain them on auto pilot.
+Do not neglect [favors](https://elanthipedia.play.net/Lich_script_repository#favor)! I recommend getting a ton early, they are super easy and cheap to get in the early circles. Up until 50 ranks, all skills train as Secondary, take advantage of this! Many times I will start the game with 50 and get to circle 150 with all of them still available. They are cheap, and the script does it automatically. Just make sure you have a favor goal set and you will gain them on auto pilot. I would recommend a bare minimum of 25.
 
 | Setting | Required | Purpose                                                       |
-|--------------|---------------------------------------------------------------|
+|---------|----------|---------------------------------------------------------------|
 | favor_god: | Yes | Defaults to Hodierna in base.yaml. |
 | favor_goal: | Yes | Set this to a number you want. It will obtain this many favors. |
 | use_favor_altars: | No | This is required if worshipping immortal aspects. |
