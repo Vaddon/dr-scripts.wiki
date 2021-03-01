@@ -25,19 +25,19 @@ I generally focus on getting to 50 Strength ASAP, I train all weapons on every g
 
 **Basic Routine:**
 
-* All Stats -> 10  
-* Strength -> 15  
-* Reflex   -> 15  
-* Strength -> 20  
-* Reflex   -> 20  
-* Strength -> 25  
-* Reflex   -> 25  
-* Strength -> 35  
-* Reflex   -> 30  
-* Strength -> 40  
-* Reflex   -> 35  
-* Strength -> 50  
-* Reflex   -> 50  
+1.  All Stats -> 10  
+1.  Strength -> 15  
+1.  Reflex   -> 15  
+1.  Strength -> 20  
+1.  Reflex   -> 20  
+1.  Strength -> 25  
+1.  Reflex   -> 25  
+1.  Strength -> 35  
+1.  Reflex   -> 30  
+1.  Strength -> 40  
+1.  Reflex   -> 35  
+1.  Strength -> 50  
+1.  Reflex   -> 50  
 
 For the next phase I typically keep the mentals even, all the way to 30. This is the first exp increase threshold. I then bring all other stats to 30, except Charisma, which I take to 15 and leave. I then bring the mentals up to 60, which is the next threshold, and Reflex up to 75. At this time I usually train Charisma to 20-25 and the remainder skills to 50. This is where they stop until the mentals hit the next threshold; the mentals are then taken to 90. Due to the increase in cost for stats past 100, I leave all mentals at 90 for the remainder of the others to cap. Reflex first up to 85, then Agility & Strength evenly behind to 75, and then increasing reflex to 100. Once all skills besides Charisma and the mentals are 100, I then bring the mentals up to 100, and then Charisma. Charisma can be left very low forever if you decide to, but the point cost is minimal considering the cost of skills beyond 100, and I personally can't stand the low stat. If you PvP though, Charisma training is mandatory.
 
