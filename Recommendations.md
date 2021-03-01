@@ -1,4 +1,4 @@
-_**Disclaimer: Take recommendations with a grain of salt, there are many ways to accomplish the same task!**_
+_**Disclaimer: Take all of the following recommendations with a grain of salt, there are many ways to accomplish the same task!**_
 
 Here are some general recommendations for a variety of topics.
 
