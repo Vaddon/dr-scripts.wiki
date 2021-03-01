@@ -37,7 +37,7 @@ dual_load: true
 ```
 ## Expertise
 This skill can be trained two ways with dr-scripts. 
-_** NOTE: use_barb_combos: true is deprecated**_
+_**NOTE: use_barb_combos: true is deprecated**_
 
 ### Barbarian Analyze Combos
 Four [analyze](https://elanthipedia.play.net/Analyze_command) combos are currently supported; we maintain the buffs and fill in with Analyze Flame, this helps maintain IF. Use `use_analyze_combos: true` to automatically use them based on Expertise skill.
