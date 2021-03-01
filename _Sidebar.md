@@ -3,3 +3,4 @@
   * [Script Settings](https://elanthipedia.play.net/mediawiki/index.php/Lich_script_repository)
   * [Tutorials](https://github.com/rpherbig/dr-scripts/wiki/DR-Scripts-Tutorials)
   * [Crafting](https://github.com/rpherbig/dr-scripts/wiki/Crafting-Setup)
+  * [Recommendations](https://github.com/rpherbig/dr-scripts/wiki/Recommendations)
