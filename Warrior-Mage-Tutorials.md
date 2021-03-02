@@ -51,6 +51,13 @@ summoned_weapons:
 - name: Twohanded Blunt
 ```
 
+### Crossing Training
+While not recommended (though this might help early, but haven't used it), if using Training-Manager:
+```
+crossing_training:
+- Summoning
+```
+
 # Magic Training
 
 Most casters train the same way. As with most magic, if not all, casting the spell at 1 mana of minimum prep trains the skill completely, and bypasses any type of resistance. Most undead require this. Mana doesn't directly increase EXP gains. You can train to 1750 ranks of Targeted Magic with a 16 mana  Fire Balls, easily. Training warrior mages is varied though and you can do all sorts of things to fit your place style, but if you want the _easymode/mix-max_ way of training, align to Fire and run the following spells:
@@ -111,7 +118,14 @@ combat_spell_training:
     - 33
 ```
 
-
+### Crossing Training
+While not recommended, if using Training-Manager:
+```
+crossing_training:
+- Augmentation
+- Warding
+- Utility
+```
 
 ## Example Warrior Mage YAMLs
 
