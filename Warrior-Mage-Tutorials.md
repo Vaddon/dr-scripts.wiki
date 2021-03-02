@@ -1,7 +1,3 @@
-
-
-> Will update the Elanthipedia links when it is no longer broken.
-
 Here are some basics of training a Warrior Mage, arguably one of the easiest guilds in the game. 
 
 # Summoning
