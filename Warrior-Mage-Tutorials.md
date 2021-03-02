@@ -2,10 +2,9 @@
 
 > Will update the Elanthipedia links when it is no longer broken.
 
-# Training
 Here are some basics of training a Warrior Mage, arguably one of the easiest guilds in the game. 
 
-### Summoning
+# Summoning
 You can train Summoning a few ways, but I recommend training with [Pathways](https://elanthipedia.play.net/Pathway_command) and [Elemental (Summoned) Weapons](https://elanthipedia.play.net/Elemental_weapon).
 
 ### Pathways
@@ -56,6 +55,7 @@ summoned_weapons:
 
 Most casters train the same way. As with most magic, if not all, casting the spell at 1 mana of minimum prep trains the skill completely, and bypasses any type of resistance. Most undead require this. Mana doesn't directly increase EXP gains. You can train to 1750 ranks of Targeted Magic with a 16 mana  Fire Balls, easily. Training warrior mages is varied though and you can do all sorts of things to fit your place style, but if you want the _easymode/mix-max_ way of training, align to Fire and run the following spells:
 
+### Debilitation
 Electrostatic Eddy is a very low-skill required AOE debil which will ultimately completely paralyze the engaged (or room) of enemies. It takes 80 skill to run effectively and auto-pilots the training of debilitation. You will never have to worry about debil moving, it will always be locked. Not only does this skill train debil, it also effectively decreases the ability, offensively and defensively of the critters you are fighting, making uphunting with weapons and buffs incredibly easy. 
 ```
 buff_spells:
@@ -66,6 +66,7 @@ buff_spells:
     expire: You release your connection to the
 ```
 
+### Targeted Magic
 Fire Ball is a very low skill required AOE and MULTISTRIKE Targeted Magic spell. Multi strike means that the spell will hit the same (or many) targets multiple times. AOE means it does this against all engaged. You will lock, and keep locked, Targeted Magic with this spell. Fire Ball does an AOE version of Fire Shards, basically.
 ```
 offensive_spells:
@@ -76,6 +77,41 @@ offensive_spells:
   mana: 16
   min_threshold: 2   # Use if more than 1 target is in the room
 ```
+
+### Augmentation/Warding/Utility
+
+For these skills, as with all magic users, stick to spells that have no requirement while hunting. You don't want to use a required buff spell like Sure Footing while training, you will be casting at lower mana levels, especially later, effectively lowering their bonus and hindering your ability to hunt. Choose some good Analogous Pattern spells. I personally use GAF for Utility, MAF for Warding (this spell being recast during combat while high priority is fine to recast, since it falls off!), and EASE for Augmentation. These will last a very, very, very long time. Some guild spells will also work like ES. 
+
+Set them up to train in combat, which is the most efficient way. NOTE THAT YOU CAN TRAIN SORCERY HERE AS WELL!
+```
+combat_spell_training:
+  Utility:
+    abbrev: AB
+    symbiosis: true
+    mana: 36
+    cambrinth:
+    - 36
+  Warding:
+    abbrev: ES
+    symbiosis: true
+    mana: 36
+    cambrinth:
+    - 36
+  Augmentation:
+    abbrev: EASE
+    symbiosis: true
+    mana: 36
+    cambrinth:
+    - 36
+  Sorcery:
+    abbrev: athlet
+    symbiosis: true
+    mana: 33
+    camrbinth: 
+    - 33
+```
+
+
 
 ## Example Warrior Mage YAMLs
 
