@@ -5,7 +5,7 @@
 # Training
 Here are some basics of training a Warrior Mage, arguably one of the easiest guilds in the game. 
 
-## Summoning
+### Summoning
 You can train Summoning a few ways, but I recommend training with [Pathways](https://elanthipedia.play.net/Pathway_command) and [Elemental (Summoned) Weapons](https://elanthipedia.play.net/Elemental_weapon).
 
 ### Pathways
