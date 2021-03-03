@@ -55,7 +55,7 @@ waggle_sets:
 Most casters train the same way. As with most magic, if not all, casting the spell at 1 mana of minimum prep trains the skill completely, and bypasses any type of resistance. Most undead require this. Mana doesn't directly increase EXP gains. You can train to 1750 ranks of Targeted Magic with 31 mana  FOU's, easily. Training Clerics is not as varies as some, such as the Warrior Mage, and is really done with one method.
 
 ### Debilitation
-Hydra Hex + Malediction is an AOE debil which will reduce the effectiveness of critters by 20% across the board. It takes 250 skill to run effectively and auto-pilots the training of debilitation. You will never have to worry about debil moving, it will always be locked. Not only does this skill train debil, it also effectively decreases the ability, offensively and defensively of the critters you are fighting, making uphunting with weapons and buffs incredibly easy. 
+Early on you will train mainly with SICK or MALEDICTION, this is a slow, single cast process. Eventually you will get Hydra Hex + Malediction and this will change the game completely (along with FOU for TM). It takes 250 skill to run effectively and auto-pilots the training of debilitation. You will never have to worry about debil moving, it will always be locked. Not only does this skill train debil, it also effectively decreases the ability, offensively and defensively of the critters you are fighting, making uphunting with weapons and buffs incredibly easy. 
 ```
 buff_spells:
   Hydra Hex:
