@@ -96,7 +96,7 @@ buff_spells:
 
 ### Targeted Magic
 Fire Ball is a very low skill required AOE and MULTISTRIKE Targeted Magic spell. Multi strike means that the spell will hit the same (or many) targets multiple times. AOE means it does this against all engaged. You will lock, and keep locked, Targeted Magic with this spell. Fire Ball does an AOE version of Fire Shards, basically.
-```
+```yaml
 offensive_spells:
 - name: Fire Shards
   mana: 2
