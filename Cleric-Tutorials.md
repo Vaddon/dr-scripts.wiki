@@ -157,9 +157,9 @@ osrel_no_harness: true
 How much to infuse.
 osrel_amount: 50
 
-# [Theurgy](https://elanthipedia.play.net/Lich_script_repository#theurgy) Training
+# Theurgy Training
 
-The theurgy.lic script will train Theurgy making the training pretty much automatic and non-thinking. Below are the settings that run without making changes to your own YAML. As you get experience you will make adjustments to this to more accommodate what you want to accomplish. Use the link above for more specific help regarding this script.
+The [Theurgy](https://elanthipedia.play.net/Lich_script_repository#theurgy) script will train Theurgy making the training pretty much automatic and non-thinking. Below are the settings that run without making changes to your own YAML. As you get experience you will make adjustments to this to more accommodate what you want to accomplish. Use the link above for more specific help regarding this script.
 ```
 theurgy_whitelist:
 # Tithe 5 silver at the local almsbox.  Requres tithe: true
