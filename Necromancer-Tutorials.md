@@ -41,7 +41,13 @@ thanatology:
   harvest_count: 5
 ```
 
-
+### Butchering
+You can butcher body parts for Risen with the following settings:
+```yaml
+dissect_and_butcher: true
+thanatology:
+  ritual_type: butcher
+```
 
 ### Pets in Combat
 #### Mudmen
