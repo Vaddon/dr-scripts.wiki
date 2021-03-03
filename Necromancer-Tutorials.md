@@ -12,7 +12,7 @@ necromancer_healing:
 ```
 You are also able to use Siphon Vitality in combat. You will need to add two settings:
 ```yaml
-necro_siphon_vit_threshold: 80
+necro_siphon_vit_threshold: 80 # Use SV below this health
 necromancer_healing: 
   Siphon Vitality:
     mana: 15
@@ -39,11 +39,14 @@ thanatology:
   store: true  
   harvest_container: back   
   harvest_count: 5
-```    
-
-### Using Mudmen
-Using a mudman requires a simple spell addition:
 ```
+
+
+
+### Pets in Combat
+#### Mudmen
+Using a mudman requires a simple spell addition:
+```yaml
   Quicken the Earth:
     abbrev: qe
     recast: 1
@@ -64,7 +67,7 @@ Using a mudman requires a simple spell addition:
       matches: You draw  
 ```
 
-### Using Zombies
+#### Zombies
 Using a zombie requires a waggle set called 'zombie' and some settings under the `zombie` heading in your settings file. If you have no idea about waggle sets then look at [[Waggle Sets]] for a tutorial. Zombies are always unsummoned at the end of a hunt.
 
 #### Defining the Spells
