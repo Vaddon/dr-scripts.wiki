@@ -8,10 +8,27 @@ Let the combat trainer handle training your defenses, but set the YAML to priori
 
 ### Buffs
 Buffing for Warrior Mages is pretty straight forward:
-Main the following buffs:
 
+**Maintain the following buffs always:**
 
+**_Ethereal Fissure:_** Mana level for the room, elemental only for the element cast, useful early, falls off later with high attunement.  
+**_Manifest Force:_** Barrier spell all mages can use, deflects/wards against attacks. Runs out by timer or by attacks absorbed.  
+**_Substratem:_** Bonus Targeted Magic.  
+**_Swirling Winds:_** Evasion & Reflex buff, a single spell for two of the best climbing skills/stats in the game!  
+**_Tailwind:_** All Ranged weapons buffs, keep up.  
+**_Sure Footing:_** Parry buff and gives balance, very great for hunting at all stages.  
+**_Aegis of Granite:_** Bonus Shield Usage, Stamina, and Strength, once you get this the game changes.  
 
+**Situational:**
+
+**_Veil of Ice:_** Very good when fighting casters that use TM.
+**_Mantle of Flame:_** The combination of MOF with some sort of +Defending & +Shield Usage Sorcery gives you the ability to uphunt very well. I use this combination as a HLC for all hunting.
+**_Ignite:_** Some people use it, but I don't. I have no need to kill faster, in PVE.
+
+**Not Useful:**
+
+**_Zephyr:_** Not useful with 50 Strength  
+**_Y'ntrel Sechra:_** Buffs armors, useless, good for training!
 
 # Summoning
 You can train Summoning a few ways, but I recommend training with [Pathways](https://elanthipedia.play.net/Pathway_command) and [Elemental (Summoned) Weapons](https://elanthipedia.play.net/Elemental_weapon).
