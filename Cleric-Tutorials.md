@@ -1,7 +1,6 @@
 Clerics are one of the easiest guilds to climb the hunting ladder, here are the basics.
 
 # Combat Basics
-
 ### Stance
 Let the combat trainer handle training your defenses, but set the YAML to prioritize Parry Ability, our strongest defense.
 `stance_priority: Parry Ability`
@@ -9,8 +8,7 @@ Let the combat trainer handle training your defenses, but set the YAML to priori
 ### Buffs
 Buffing for Clerics is pretty straight forward, and they have the strongest buffing in the game.
 
-**Maintain the following buffs always:**
-
+#### Maintain the following buffs always:
 * **_Centering:_** Balance heal, useful always.  
 * _**Minor Physical Protection:**_ Percentage damage reduction.  
 * _**Major Physical Protection:**_ +Defending +Evasion, the two most important stats for climbing the ladder. This ability is incredible.  
@@ -19,8 +17,7 @@ Buffing for Clerics is pretty straight forward, and they have the strongest buff
 * _**Benediction:**_ Bonus Agility, Reflex, and Strength, varied, but incredible.  
 * **_Manifest Force:_** Barrier spell all mages can use, deflects/wards against attacks. Runs out by timer or by attacks absorbed.    
 
-**Situational:**
-
+#### Situational:
 * _**Protection from Evil:**_ Use vs. undead  
 * _**Bless:**_ Use vs. undead  
 
@@ -28,7 +25,7 @@ Buffing for Clerics is pretty straight forward, and they have the strongest buff
 Once you open up the Osrel Meraud spell, you basically never have to buff again. Creating the Osrel Meraud is a routine, but I have automated it through the [OM](https://github.com/rpherbig/dr-scripts/blob/master/om.lic) script. You need two waggle sets named `create_om` and `buff_om`. You then need spells capable of absorbing into the OM orb, please reference Elanthipedia for said spells. The spells need to have the `cast: touch orb` setting added.
 
 Required: 
-```
+```yaml
 waggle_sets:
   create_om:
     Osrel Meraud:
@@ -51,12 +48,11 @@ waggle_sets:
 ```
 
 # Magic Training
-
 Most casters train the same way. As with most magic, if not all, casting the spell at 1 mana of minimum prep trains the skill completely, and bypasses any type of resistance. Most undead require this. Mana doesn't directly increase EXP gains. You can train to 1750 ranks of Targeted Magic with 31 mana  FOU's, easily. Training Clerics is not as varies as some, such as the Warrior Mage, and is really done with one method.
 
 ### Debilitation
 Early on you will train mainly with SICK or MALEDICTION, this is a slow, single cast process. Eventually you will get Hydra Hex + Malediction and this will change the game completely (along with FOU for TM). It takes 250 skill to run effectively and auto-pilots the training of debilitation. You will never have to worry about debil moving, it will always be locked. Not only does this skill train debil, it also effectively decreases the ability, offensively and defensively of the critters you are fighting, making uphunting with weapons and buffs incredibly easy. 
-```
+```yaml
 buff_spells:
   Hydra Hex:
     recast: 0
@@ -69,7 +65,7 @@ buff_spells:
 The early training for TM is between two spells, Horn of the Black Unicorn (HORN) and Fists of Faenella (FF). This really is about personal preference, I've used both, and while FF is MULTRISTRIKE (meaning you get more bang for your buck per cast), it ultimately trains about the same speed as HORN. I personally like HORN now for the messaging and I also think it hits harder.
 
 Eventually you get the spell Fire of Ushnish, this is an AOE multistrike ability, with a second pulse right after. You can get 4-5 mindstates with a single cast, making TM training a non-thought later on.
-```
+```yaml
 offensive_spells:
 - name: Horn of the Black Unicorn
   mana: 2
@@ -80,11 +76,10 @@ offensive_spells:
 ```
 
 ### Augmentation/Warding/Utility
-
 For these skills, as with all magic users, stick to spells that have no requirement while hunting. You don't want to use a required buff spell like Benediction while training, you will be casting at lower mana levels, especially later, effectively lowering their bonus and hindering your ability to hunt. Luckily Clerics have some great choices for training, native to their own guild. You can also choose some good Analogous Pattern spells. I personally use Bless for Utility, MAF for Warding (this spell being recast during combat while high priority is fine to recast, since it falls off!), and EASE for Augmentation. These will last a very, very, very long time.
 
 Set them up to train in combat, which is the most efficient way. NOTE THAT YOU CAN TRAIN SORCERY HERE AS WELL!
-```
+```yaml
 combat_spell_training:
   Utility:
     abbrev: BLESS
@@ -114,7 +109,7 @@ combat_spell_training:
 
 ### Crossing Training
 While not recommended, if using Training-Manager:
-```
+```yaml
 crossing_training:
 - Augmentation
 - Warding
@@ -122,7 +117,6 @@ crossing_training:
 ```
 
 # Cleric YAML Specific Settings
-
 ### Generic
 Tithe to the church during Crossing-Training
 tithe: true
@@ -134,7 +128,6 @@ Used for bead carving.
 immortal_aspect: Viper
 
 ### Theurgy
-
 All supplies that you use with the Theurgy script should be in this container.
 theurgy_supply_container: satchel
 
@@ -158,9 +151,8 @@ How much to infuse.
 osrel_amount: 50
 
 # Theurgy Training
-
 The [Theurgy](https://elanthipedia.play.net/Lich_script_repository#theurgy) script will train Theurgy making the training pretty much automatic and non-thinking. Below are the settings that run without making changes to your own YAML. As you get experience you will make adjustments to this to more accommodate what you want to accomplish. Use the link above for more specific help regarding this script.
-```
+```yaml
 theurgy_whitelist:
 # Tithe 5 silver at the local almsbox.  Requres tithe: true
 - tithe
@@ -204,14 +196,14 @@ theurgy_prayer_mat_room:
 
 ### Training in Training-Manager
 Make sure to put the higher priority skills at the top, Theurgy being most important for moving.
-```
+```yaml
 crossing_training:
 - Theurgy
 ```
 
 ### Training in T2
 Just make this your first priority in your training list.
-```
+```yaml
 training_list:
 - skill: Theurgy
   start: 12
@@ -224,7 +216,6 @@ training_list:
 Clerics have the requirements of quests for leveling at some circles. There is a [script](https://github.com/rpherbig/dr-scripts/blob/master/cleric-quests.lic) that is able to complete or assist in most of these, you can also check [Elanthipedia](https://elanthipedia.play.net/Cleric_quest_walkthroughs) for the guides.
 
 # Example Cleric YAMLs
-
 [Sseng](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Sseng-setup.yaml)  
 [Dankmar](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Darkmar-setup.yaml)  
 [Ugsy](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Ugsy-setup.yaml) - A bit outdated, but may be easier to follow for newer users!
