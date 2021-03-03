@@ -24,7 +24,7 @@ This is how I originally did it, and I wish I hadn't. If doing this method, you 
 [Burgle](https://elanthipedia.play.net/Lich_script_repository#burgle) was put into the game and should be used to train locksmithing, thievery, and stealth. You can top off stealth during combat using the below settings, but it's not totally required anymore.
 
 Get [Panther](https://elanthipedia.play.net/Panther_Form), do not neglect stealth!
-```
+```yaml
 training_abilities:
   Stealth: 30
 ```
@@ -32,7 +32,7 @@ When you get 250 ranks of stealth or so, you'll hit minimum RT and be able to tr
 
 ## Dual Load
 Dual load is supported if you meet the [requirements](https://elanthipedia.play.net/Dual_load) using the below setting:
-```
+```yaml
 dual_load: true
 ```
 ## Expertise
@@ -49,13 +49,13 @@ Four [analyze](https://elanthipedia.play.net/Analyze_command) combos are current
 
 ### Combat Manuevers
 Combat Maneuvers in `training_abilities:`, is another method of training Expertise. This will use a maneuver on a timer based on the current weapon being held. 
-```
+```yaml
 training_abilities:
   Charged Maneuver: 30
 ```
 ## Whirlwinding
 Whirlwind is supported if you meet the [requirements](https://elanthipedia.play.net/Whirlwind_(ability)). This is handled in DR-Scripts using `whirlwind_trainables`. We don't currently support two-handed whirlwinding. Two handers are used to maintain Barbarian Analyze Combos. You must use 1 handed templates for Whirlwinding. Turn combos on, turn weak attacks off (these override combos), and list all the weapons you want to use for whirlwinding in the `whirlwind_trainables` section:
-```
+```yaml
 use_analyze_combos: true
 use_weak_attacks: false
 whirlwind_trainables:
@@ -69,7 +69,7 @@ whirlwind_trainables:
 ## Training While Aiming
 This will train the lowest skill listed in the offhand. One of the benefits of Barbarians is that we can train large weapons in the offhand, so just put everything in there. Utilizes the setting `using_light_crossbow: true` which if set to true, opens up 'swinging' options in the trainer. 
 > Remember, the weapons must be one handed and not swappable!
-```
+```yaml
 using_light_crossbow: true #only put true if true!
 aiming_trainables:
 - Tactics
@@ -96,7 +96,7 @@ All of our skills are used in the `buff_nonspells` section. These skills are han
 Buff spells are also handled here. Using the `barb_buffs:` tag, you can list all of your abilities here. Most buffs are supported, some are not. Please see `lich/scripts/data/base-spells.yaml` for a list of supported Barb buffs. 
 > Note that while Tsunami is listed, it isn't really supported at this time due to how it works with only held non thrown and non-ranged weapons.
 
-```
+```yaml
 buff_nonspells:
   roar quiet wail: 60
   barb_buffs:
@@ -117,7 +117,7 @@ buff_nonspells:
 
 ## Barbarian Research (Not really recommended!)
 This is helpful early until you get more skills, and late when skills don't teach as well. This section only trains when the skill associated with it is below 30. This does incur a good sized RT (like 4-8 seconds), but you can research any skill in the `training_abilities` section (Note: this applies only to combat-trainer training): 
-```
+```yaml
 training_abilities:
   Barb Research Warding: 120
   Barb Research Augmentation: 120
