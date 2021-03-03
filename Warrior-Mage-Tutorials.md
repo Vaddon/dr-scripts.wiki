@@ -23,7 +23,7 @@ Buffing for Warrior Mages is pretty straight forward:
 * **_Mantle of Flame:_** The combination of MOF with some sort of +Defending & +Shield Usage Sorcery gives you the ability to uphunt very well. I use this combination as a HLC for all hunting.
 * **_Ignite:_** Some people use it, but I don't. I have no need to kill faster, in PVE.
 
-####Not Useful:
+#### Not Useful:
 * **_Zephyr:_** Not useful with 50 Strength  
 * **_Y'ntrel Sechra:_** Buffs armors, useless, good for training!
 
