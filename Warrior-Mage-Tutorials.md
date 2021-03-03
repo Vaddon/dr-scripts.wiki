@@ -1,5 +1,18 @@
 Here are some basics of training a Warrior Mage, arguably one of the easiest guilds in the game. 
 
+# Combat Basics
+
+### Stance
+Let the combat trainer handle training your defenses, but set the YAML to prioritize Parry Ability, our strongest defense.
+`stance_priority: Parry Ability`
+
+### Buffs
+Buffing for Warrior Mages is pretty straight forward:
+Main the following buffs:
+
+
+
+
 # Summoning
 You can train Summoning a few ways, but I recommend training with [Pathways](https://elanthipedia.play.net/Pathway_command) and [Elemental (Summoned) Weapons](https://elanthipedia.play.net/Elemental_weapon).
 
