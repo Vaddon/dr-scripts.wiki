@@ -2,7 +2,7 @@
 With the implementation of [Burgle](https://elanthipedia.play.net/Lich_script_repository#burgle) (HOW-TO Burgle is beyond the scope of this tutorial, one is linked), thieves became pretty auto-pilot. They were previously simple, but now they are mindless.
 
 If using training-manager, you can train all three (Thievery, Stealth, and Locksmithing) with the following:
-```
+```yaml
 crossing-training:
 - Thievery
 - Stealth
@@ -13,7 +13,7 @@ The script will prioritize those three skills (it works top to bottom), and keep
 
 Within T2, simply add `- burgle start` to every skill section.
 
-```
+```yaml
 - skill: Athletics
   start: 10
   scripts:
@@ -22,9 +22,8 @@ Within T2, simply add `- burgle start` to every skill section.
 ```
 
 ## Stealing Script
-
 The steal script's settings and info can be found [here](https://elanthipedia.play.net/Lich_script_repository#steal).
-```
+```yaml
 stealing_high_acceptable_count: 10 # Lower this to begin with or if you are getting caught a lot.
 stealing_low_acceptable_count: 4 # Raise this if you can steal more than 1!
 
@@ -62,9 +61,7 @@ stealing_towns:
 ```
 
 ## Backstab
-
 **Understanding the Combat-Trainers backstab/ambush settings.**
-
 | Setting          | Use                                                       |
 |------------------|-----------------------------------------------------------|
 | backstab:        | Used by thieves to backstab with specific weapon skills, i.e., Small Edged, Small Blunt (thanks to blindside!) |
@@ -76,11 +73,10 @@ stealing_towns:
 The most efficient way to train backstab is through Khri, Terrify, Guile and Prowess teach the Backstab skill. It is simply a waste of RT to train using skills above. Terrify is an early skill to pick up and use that will keep Backstab moving for ranks well past the 150 circle mark. If you are finding this doesn't keep your Backstab moving enough, use_stealth_ranged is where to look next. Set this true!
 
 ## Khri
-
 [Khri](https://elanthipedia.play.net/Category:Khri) are activated using two of the systems, waggle_sets for the buff script and prebuffing, and buff_nonspells during combat-trainer. 
 
 Waggle sets support delay Khri, example:
-```
+```yaml
 waggle_sets:
   default: &default
     - delay dampen hasten strike shadowstep steady evanescence plunder
@@ -96,7 +92,7 @@ waggle_sets:
 ```
 
 Combat trainer Khri example:
-```
+```yaml
 buff_nonspells:
   khri:
   - Plunder
@@ -113,18 +109,15 @@ buff_nonspells:
 ```
 
 ## Combat Trainer
-
 | Setting          | Use                                                       |
 |------------------|-----------------------------------------------------------|
 | stealth_attack_aimed_action: | Will use whatever is listed there from stealth, poach or snipe |
 | dont_stalk: | Will not stalk after hiding, pretty much always leave this true! |
 
 ## Stabbity
-
 [Stabbity](https://elanthipedia.play.net/Lich_script_repository#stabbity) is a very useful script for invasions, arena, or single kills. The implementation of this script is beyond the scope of this tutorial, but worth noting that it exists for thieves!
 
 ## Thief Example YAMLs within Profiles
-
 [Moza](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Moza-setup.yaml) - 200th, very capped, uses T2  
 [Shagium](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Shagium-setup.yaml) - Slightly outdated, 165th, uses T2  
 [Foedari](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Foedari-setup.yaml) - Slightly outdated, very fresh, circle 30ish, uses T2  
