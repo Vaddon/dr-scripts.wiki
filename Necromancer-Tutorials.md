@@ -98,5 +98,5 @@ zombie:
 ## Non-combat
 ### Safe Room Healing
 
-You can use harvested material to heal in your safe room. The simple YAML setting `yaml necro_safe_room_use_devour: true` enables this.
+You can use harvested material to heal in your safe room. The simple YAML setting `necro_safe_room_use_devour: true` enables this.
 ```
