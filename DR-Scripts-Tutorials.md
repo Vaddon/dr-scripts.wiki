@@ -15,7 +15,7 @@
 ## Crafting Tutorials
 * [[Enchanting Tutorials]]
 
-## Training Manager Tutorials
+## Training Tutorials
 
 * [[Combat Trainer Tutorials]]
 * [[Crossing Training Tutorials]]
