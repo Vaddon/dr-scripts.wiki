@@ -23,7 +23,7 @@ Buffing for Clerics is pretty straight forward, and they have the strongest buff
 
 ### Osrel Meraud
 Once you open up the Osrel Meraud spell, you basically never have to buff again. Creating the Osrel Meraud is a routine, but I have automated it through the [OM](https://github.com/rpherbig/dr-scripts/blob/master/om.lic) script. You need two waggle sets named `create_om` and `buff_om`. You then need spells capable of absorbing into the OM orb, please reference Elanthipedia for said spells. The spells need to have the `cast: touch orb` setting added.
-
+##### Note that buff and combat-trainer will always check OM's mana levels and keep it topped off! #EasyMode
 Required: 
 ```yaml
 waggle_sets:
