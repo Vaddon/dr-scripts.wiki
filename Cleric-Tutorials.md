@@ -129,27 +129,35 @@ immortal_aspect: Viper
 
 ### Theurgy
 All supplies that you use with the Theurgy script should be in this container.
+##### Note: You should make you theurgy bag your default bag, otherwise you will need to setup [store customs](https://elanthipedia.play.net/Store_command) for this. (This is a bug I will try to fix soon.)
+```yaml
 theurgy_supply_container: satchel
-
-Some type of sharp object.
+```
+Some type of sharp object.  
+```yaml
 flint_lighter: sword
-
+```
 Self explanatory.
+```yaml
 water_holder: chalice
-
+```
 Will pray over the body of NON-undead, make sure you handle this.
+```yaml
 last_rites: true
-
+```
 ### Osrel Meraud Specific
 One of the three Aspects of Meraud will be used, they are basically different colors for your OM's orb.
+```yaml
 osrel_favor_god: Firulf
-
+```
 When INFUSING your OM with mana, which maintains and keeps it active, before 600 Attunement you will need to HARNESS mana before you INFUSE. Eventually you can set this to true and directly INFUSE.
+```yaml
 osrel_no_harness: true
-
+```
 How much to infuse.
+```yaml
 osrel_amount: 50
-
+```
 # Theurgy Training
 The [Theurgy](https://elanthipedia.play.net/Lich_script_repository#theurgy) script will train Theurgy making the training pretty much automatic and non-thinking. Below are the settings that run without making changes to your own YAML. As you get experience you will make adjustments to this to more accommodate what you want to accomplish. Use the link above for more specific help regarding this script.
 ```yaml
