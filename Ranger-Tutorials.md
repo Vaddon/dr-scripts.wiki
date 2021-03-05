@@ -43,6 +43,7 @@ aiming_trainables:
 ```
 ### Armors
 Some people clown suit, some don't. Clown suiting will slow your climb, but most don't care about this. I personally do, so I cycle armors. Make sure the gear is listed properly and use the type settings below. Gloves are recommended until you can hold the weight of leg armor, and then swap that. If you choose to clown suit, do not swap.
+##### Note that I still just swap gloves, tert life.
 ```yaml
 cycle_armors:
   Brigandine:
