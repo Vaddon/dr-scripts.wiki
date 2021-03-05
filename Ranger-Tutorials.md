@@ -123,10 +123,7 @@ The above settings will continue to attempt to mindlock Locksmithing using the o
   start: 20
   scripts:
   - burgle start
-  #- buff pre
-  #- hunting-buddy boxes
-  - get2 13300
-  #- bitchin-pick
+  - go2 ####
   - locksmithing
   - safe-room
 ```
