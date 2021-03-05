@@ -31,7 +31,7 @@ dual_load: true
 ### Offhand
 Train offhand weapon with aiming_trainables, this enables you to use single handed template weapons (non swappable), and attack with the left hand while aiming. This really speeds up training!
 ##### Note you will need a light crossbow for this, or you will stop aiming
-```
+```yaml
 using_light_crossbow: true
 aiming_trainables:
 - Brawling
