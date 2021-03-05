@@ -106,7 +106,6 @@ combat_spell_training:
     camrbinth: 
     - 33
 ```
-
 ### Crossing Training
 While not recommended, if using Training-Manager:
 ```yaml
@@ -115,18 +114,20 @@ crossing_training:
 - Warding
 - Utility
 ```
-
 # Cleric YAML Specific Settings
 ### Generic
 Tithe to the church during Crossing-Training
+```yaml
 tithe: true
-
+```
 If you have a Prayer Mat, this setting will use it during Combat-Trainer to help maintain your Devotion.
+```yaml
 prayer_mat: prayer tapestry
-
+```
 Used for bead carving.
+```yaml
 immortal_aspect: Viper
-
+```
 ### Theurgy
 All supplies that you use with the Theurgy script should be in this container.
 ##### Note: You should make you theurgy bag your default bag, otherwise you will need to setup [store customs](https://elanthipedia.play.net/Store_command) for this. (This is a bug I will try to fix soon.)
