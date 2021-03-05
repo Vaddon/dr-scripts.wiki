@@ -130,7 +130,6 @@ immortal_aspect: Viper
 ```
 ### Theurgy
 All supplies that you use with the Theurgy script should be in this container.
-##### Note: You should make you theurgy bag your default bag, otherwise you will need to setup [store customs](https://elanthipedia.play.net/Store_command) for this. (This is a bug I will try to fix soon.)
 ```yaml
 theurgy_supply_container: satchel
 ```
