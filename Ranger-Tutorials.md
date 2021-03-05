@@ -226,7 +226,8 @@ training_spells:
     abbrev: GAF
     symbiosis: true
 ```
-### Targeted Magic & Debilitation
+### Combat Trainer
+#### Targeted Magic & Debilitation
 I personally suggest multistrike spells to get the most bang for your buck, Stampede is a good example, unless the thing you're hunting needs something else based on defense (this isn't common!). I also suggest Debils which don't hard CC your enemy, this keeps defenses moving (though this is less important).
 ```yaml
 offensive_spells:
@@ -242,7 +243,7 @@ offensive_spells:
   min_threshold: 2
   mana: 11
 ```
-### Augmentation, Utility, & Warding
+#### Augmentation, Utility, & Warding
 I don't suggest using mandatory hunting buffs for this step, you can inadvertantly nerf yourself by casting your spells under the 20% mark and for shorter durations. Use generic spells not required. I like Analogous Magic spells for this.
 ##### Note you can train sorcery here as well!
 ```yaml
