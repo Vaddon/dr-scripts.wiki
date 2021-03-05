@@ -61,7 +61,7 @@ weapon_training:
   Large Blunt: mace               # Summoned, turned from hara
 ```
 
-**Note:** This needs to be included for every weapon you will be using. You are able to turn weapons to alternate templates as shown below. 
+##### Note: This needs to be included for every weapon you will be using. You are able to turn weapons to alternate templates as shown below. 
 ```yaml
 summoned_weapons:
 - name: Twohanded Edged # Summons the default weapon
@@ -109,7 +109,8 @@ offensive_spells:
 ### Augmentation/Warding/Utility
 For these skills, as with all magic users, stick to spells that have no requirement while hunting. You don't want to use a required buff spell like Sure Footing while training, you will be casting at lower mana levels, especially later, effectively lowering their bonus and hindering your ability to hunt. Choose some good Analogous Pattern spells. I personally use GAF for Utility, MAF for Warding (this spell being recast during combat while high priority is fine to recast, since it falls off!), and EASE for Augmentation. These will last a very, very, very long time. Some guild spells will also work like ES. 
 
-Set them up to train in combat, which is the most efficient way. NOTE THAT YOU CAN TRAIN SORCERY HERE AS WELL!
+Set them up to train in combat, which is the most efficient way. 
+##### Note: You can train sorcery here as well!
 ```yaml
 combat_spell_training:
   Utility:
