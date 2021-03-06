@@ -25,7 +25,7 @@ This is how I originally did it, and I wish I hadn't. If doing this method, you 
 Keep these settings to make it happen.
 ```yaml
 dont_stalk: true
-stealth_attack_aimed_action: snipe # OR poach if you don't have snipe yet! 
+stealth_attack_aimed_action: poach
 use_stealth_ranged: true
 ```
 Alternatively, you can just hide on a cooldown:
