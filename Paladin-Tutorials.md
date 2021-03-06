@@ -284,7 +284,7 @@ Mana glyph is supported with combat-trainer. Enable this once you obtain it.
 paladin_use_mana_glyph: true
 ```
 ## Holy Weapon Charging
-You will need to handle creating your own Holy Weapon, but this will keep it charged, with or without an icon. The script you will use is the [Charge Holy Weapon](https://github.com/rpherbig/dr-scripts/blob/master/charge-holy-weapon.lic). You do not need an icon for charging, it will use the Crossing or Shard's locations for charging if no icon is set.
+You will need to handle creating your own Holy Weapon, but this will keep it charged, with or without an icon. The script you will use is the [Charge Holy Weapon](https://github.com/rpherbig/dr-scripts/wiki/Charge-Holy-Weapon-Settings). You do not need an icon for charging, it will use the Crossing or Shard's locations for charging if no icon is set.
 ```yaml
 holy_weapon:
   weapon_name: serrated khopesh
