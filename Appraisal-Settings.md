@@ -18,7 +18,7 @@ appraisal_training:
 | pouches          | Trains with a pouch on you.                                   |
 | gear             | Goes through your gear list, appraising items.                |
 | bundle           | Appraises bundle if you have one.                             |
-| art              | Travels to appraise art, this is only in the Crossing, you WILL run here!
+| art              | Travels to appraise art, this is only in the Crossing, you WILL run here! |
 ### Yaml Settings
 The main setting required, this is an array that defaults to just art within the base.yaml.
 ```yaml
