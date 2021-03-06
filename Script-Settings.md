@@ -19,7 +19,7 @@ def setup
   some settings
 end
 ```
-1. Name the github wiki page, **Scriptname-Settings**. Example: pick.lic would be:
+1. Name the github wiki page, **Scriptname-Settings**. Example: pick.lic would be:  
 `https://github.com/rpherbig/dr-scripts/wiki/Pick-Settings`
 1. Follow the same formatting as the others being sure to include a short description!
 
