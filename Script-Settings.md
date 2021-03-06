@@ -6,6 +6,7 @@
 #### [Appraisal](https://github.com/rpherbig/dr-scripts/wiki/Appraisal-Settings) - Trains the appraisal skill.
 #### [Athletics](https://github.com/rpherbig/dr-scripts/wiki/Athletics-Settings) - Trains the athletics skill.
 #### [Buff](https://github.com/rpherbig/dr-scripts/wiki/Buff-Settings) - Buffs your character using waggle sets, many scripts utilize this!
+#### [Buffother](https://github.com/rpherbig/dr-scripts/wiki/Buffother-Settings) - Buffs another player using the Buff script!
 #### [Charge Holy Weapon](https://github.com/rpherbig/dr-scripts/wiki/Charge-Holy-Weapon-Settings) - Charges a paladin's holy weapon.
 ***
 ### Adding Script Settings Pages
