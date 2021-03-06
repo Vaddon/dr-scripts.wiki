@@ -58,9 +58,12 @@ cycle_armors:
   - embroidered gloves
 ```
 ## Survival Training
-### Stealth, Thievery, & Locksmithing
-Avoid Burgle (Stealth & Thievery training), this will negate your ability to circle for Thievery. Once you hit 200th though, this becomes a non issue (as of this time, 03/2021). Stealth is very difficult to train efficiently for Paladin, as combat is the best way, and attacking from stealth lowers our Soul State.
-#### Locksmithing
+### Thievery
+Avoid Burgle (Stealth & Thievery training), this will negate your ability to circle for Thievery. Once you hit 200th though, this becomes a non issue (as of this time, 03/2021).
+### Stealth
+Stealth is very difficult to train efficiently for Paladin, as combat is the best way, and attacking from stealth lowers our Soul State. Setting up a Stealth hunt designed for Paladin to not lower their Soulstate is a bit beyond the scope of this Tutorial.
+### Locksmithing
+#### Box Hunts
 You can fully train Locksmithing, but you will not go as fast as your combats, eventually outleveling the Locksmithing ranks and needing supplemental hunts to get boxes. You can set up box farming hunts by doing the following. 
 Designate a box only hunt as marked below, you will need some knowledge of multiple file hunting.
 ```yaml
@@ -99,23 +102,11 @@ Set up a hunt as below for T2.
   - go2 pickroom
   - locksmithing
 ```
-##### Stealth
-If you want to train stealth in combat, the below settings will help.
-```yaml
-dont_stalk: true
-stealth_attack_aimed_action: snipe # OR poach if you don't have snipe yet! 
-use_stealth_ranged: true
-```
-Alternatively, you can just hide on a cooldown:
-```yaml
-training_abilities:
-  Stealth: 30 # Hides every 30s, will stop hiding at mind lock.
-```
-##### Locksmithing
+#### Locksmithing Scripts
 Use the locksmithing script. It will attempt to use whatever trainables, like the keepsakes above, and then pop boxes until locked. 
-##### Training Manager
+###### Training Manager
 The above settings will continue to attempt to mindlock Locksmithing using the other scripts if the settings exist and the skill after burgle failed to do so.
-##### T2
+###### T2
 ```yaml
 - skill: Locksmithing
   start: 20
@@ -135,14 +126,13 @@ lockpick_ignore_difficulty: false
 stop_pick_on_mindlock: false
 harvest_traps: false
 box_loot_limit: 20
-box_hunt_minimum: 20
 picking_box_source: shadows
 picking_box_storage: carryall
 lockpick_type: stout iron
 lockpick_dismantle: whistle
 lockpick_buffs:
 ```
-##### Locksmithing
+##### Locksmithing Settings
 You can find the details of this script [here](https://elanthipedia.play.net/Lich_script_repository#locksmithing).
 ```yaml
 # use ;pick and pick settings first
