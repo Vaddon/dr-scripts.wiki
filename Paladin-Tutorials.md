@@ -1,4 +1,6 @@
 Paladin is a very straight forward guild, they train like all the other magic guilds. You will find your armors outpacing your weapons, this is going to happen, and you really cannot help it. Ways to combat this is with some type of ranged spell sorcery, Tailwind is the only one available.
+# Paladin Quests
+You will be required to journey on some [quests](https://github.com/rpherbig/dr-scripts/blob/master/paladin-quests.lic) for abilities, there is a WIP script which fully handles, helps, or is in need of addition, but it should be useful. Any additional support or help for these is much appreciated!
 # Training
 ## Combat Training
 ### Conviction
@@ -257,16 +259,15 @@ combat_spell_training: &cst
     symbiosis: true
     mana: 5
 ```
-## Paladin Specifics
-### Soulstate
-#### Training Manager
+# Paladin Specifics
+## Soulstate
+### Training Manager
 Training Manager will automatically handle this throughout it's permutations, so it should be straight forward with these settings.
 ```yaml
 pray_to_chadatru: true
 tithe: true
 ```
-#### T2
-##### T2
+### T2
 ```yaml
 - skill: Large Edged
   start: 12
@@ -280,17 +281,17 @@ tithe: true
   - sell-loot Shard
   - restock
 ```
-### Prayer Badges
+## Prayer Badges
 Get a Prayer Badge, you will need a Cleric to help get you one. Run the [pilgrimage](https://github.com/rpherbig/dr-scripts/blob/master/pilgrimage.lic) script afterward.
 ```yaml
 paladin_use_badge: true
 ```
-### Glyphs
+## Glyphs
 Mana glyph is supported with combat-trainer. Enable this once you obtain it.
 ```yaml
 paladin_use_mana_glyph: true
 ```
-### Holy Weapon Charging
+## Holy Weapon Charging
 You will need to handle creating your own Holy Weapon, but this will keep it charged, with or without an icon. The script you will use is the [Charge Holy Weapon](https://github.com/rpherbig/dr-scripts/blob/master/charge-holy-weapon.lic). You do not need an icon for charging, it will use the Crossing or Shard's locations for charging if no icon is set.
 ```yaml
 holy_weapon:
@@ -299,8 +300,8 @@ holy_weapon:
   # icon_container: rucksack
   # icon_room: 2866
 ```
-#### Using the script with the trainer. You can automatically use this script by invoking it as a before/after for Training Manager, or in a subsection of T2.
-##### Training Manager
+Using the script with the trainer. You can automatically use this script by invoking it as a before/after for Training Manager, or in a subsection of T2.
+### Training Manager
 ```yaml
 hunting_info:
 - :zone:
@@ -312,7 +313,7 @@ hunting_info:
   before:
   - charge-holy-weapon
 ```
-##### T2
+### T2
 ```yaml
 - skill: Large Edged
   start: 12
@@ -326,8 +327,6 @@ hunting_info:
   - sell-loot Shard
   - restock
 ```
-## Paladin Quests
-You will be required to journey on some [quests](https://github.com/rpherbig/dr-scripts/blob/master/paladin-quests.lic) for abilities, there is a WIP script which fully handles, helps, or is in need of addition, but it should be useful. Any additional support or help for these is much appreciated!
 ## HLC YAML Examples
 [Vuulag](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Vuulag-setup.yaml): Paladin hunting Intercessors+
 [Valkiss](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Valkiss-setup.yaml): Somewhat outdated
