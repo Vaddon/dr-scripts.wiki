@@ -21,15 +21,18 @@ You're going to level/circle slowly anyway, so there's no reason to rush it. The
 This is how I originally did it, and I wish I hadn't. If doing this method, you should split your throwing weapons and loadables up so you take advantage of the offhand training feature while aiming feature.
 ## Stealth
 
-[Burgle](https://elanthipedia.play.net/Lich_script_repository#burgle) was put into the game and should be used to train locksmithing, thievery, and stealth. You can top off stealth during combat using the below settings, but it's not totally required anymore.
-
-Get [Panther](https://elanthipedia.play.net/Panther_Form), do not neglect stealth!
+[Burgle](https://elanthipedia.play.net/Lich_script_repository#burgle) was put into the game and should be used to train locksmithing, thievery, and stealth. Get [Panther](https://elanthipedia.play.net/Panther_Form), do not neglect stealth!  
+You can use combat-trainer skills to keep Stealth locked. I recommend just setting the trainer to hide for ranged attacks, this should be enough to keep you topped off. Keep these settings to make it happen.
+```yaml
+dont_stalk: true
+stealth_attack_aimed_action: snipe # OR poach if you don't have snipe yet! 
+use_stealth_ranged: true
+```
+Alternatively, you can just hide on a cooldown:
 ```yaml
 training_abilities:
-  Stealth: 30
+  Stealth: 30 # Hides every 30s, will stop hiding at mind lock.
 ```
-When you get 250 ranks of stealth or so, you'll hit minimum RT and be able to train with `use_stealth_attacks: true`. Both of these stop stealthing once you get above 31/34 stealth and just maintain that level over the rest of the hunt.
-
 ## Dual Load
 Dual load is supported if you meet the [requirements](https://elanthipedia.play.net/Dual_load) using the below setting:
 ```yaml
