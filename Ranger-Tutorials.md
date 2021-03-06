@@ -1,4 +1,4 @@
-Rangers are a very straight forward guild, they train like all the other magic guilds, but climb the ladder earlier and faster, like a Barb. 
+Rangers are a very straight forward guild, they train like all the other magic guilds, but climb the ladder fast like a Barb. 
 # Training
 ## Combat Training
 I simply train all skills I can in combat, and I train all weapons. We are Barb Lites, we need to train all weapons, and with our skillsets... why wouldn't you!
