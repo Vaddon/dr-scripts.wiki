@@ -1,13 +1,12 @@
 Clerics are one of the easiest guilds to climb the hunting ladder, here are the basics.
-
+# Cleric Quests
+There is a script that handles fully or helps immensely with the quests, it can be found [here](https://github.com/rpherbig/dr-scripts/blob/master/cleric-quests.lic).
 # Combat Basics
 ### Stance
 Let the combat trainer handle training your defenses, but set the YAML to prioritize Parry Ability, our strongest defense.
 `stance_priority: Parry Ability`
-
 ### Buffs
 Buffing for Clerics is pretty straight forward, and they have the strongest buffing in the game.
-
 #### Maintain the following buffs always:
 * **_Centering:_** Balance heal, useful always.  
 * _**Minor Physical Protection:**_ Percentage damage reduction.  
