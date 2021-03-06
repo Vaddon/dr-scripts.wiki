@@ -31,7 +31,7 @@ weapon_training:
   Twohanded Blunt: maul
 ```
 ### Offhand
-Train offhand weapon with aiming_trainables, this enables you to use single handed template weapons or small weapon only (swappable 2HE/2HB do not work), and attack with the left hand while aiming. This really speeds up training!
+Train offhand weapon with `aiming_trainables`, this enables you to use single handed template weapons or small weapon only (swappable 2HE/2HB do not work), and attack with the left hand while aiming. This really speeds up training!
 ##### Note you will need a light crossbow for this, or you will stop aiming
 ```yaml
 using_light_crossbow: true
