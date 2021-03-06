@@ -6,7 +6,7 @@ We're a little tricky due to our cyclics. BOS doesn't teach TM well, but PYRE do
 1. Probably the most efficient way, but requires a Fire Ball scroll. Run a cyclic debil, I just like DALU, with Fire Ball. Being Elemental, it just works well and trains with ease.
 
 2. You can run two offensive cyclics. this will swap between the cyclics and lock both skills. I normally run this method due to not wanting to find Fire Ball scrolls, etc... it's free.
-```
+```yaml
 offensive_spells:
 - skill: Debilitation
   name: Damaris' Lullaby
@@ -20,7 +20,7 @@ offensive_spells:
 
 # Training Bardic Lore
 You use screams:
-```
+```yaml
 training_abilities:
   Scream: 60
 ```
@@ -28,13 +28,13 @@ If needed, will scream every 60 seconds.
 
 # Performance
 For this, it's just straight time consuming and pointless. Strong guild, but this is a dumb skill. It's run automatically with `crossing training`:
-```
+```yaml
 crossing_training:
 - Performance
 ```
 
 Alternatively you can run it as a before in your hunt; make sure you set a `- go2 ####` before, otherwise you'll just start playing zills wherever you are currently. Crossing Training doesn't have this caveat.
-```
+```yaml
 ---
 hunting_info:
 - :zone:
