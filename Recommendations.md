@@ -2,11 +2,11 @@
 
 Here are some general recommendations regarding a variety of topics. This list will likely never stop growing, and can always use some good feedback and additions!
 
-# Statistics
+## Statistics
 
 A separate [page](https://github.com/rpherbig/dr-scripts/wiki/Statistic-Training) was created for this topic, it is rather involved.
 
-# Favors
+## Favors
 
 Do not neglect [favors](https://elanthipedia.play.net/Lich_script_repository#favor)! I recommend getting a ton early, they are super easy and cheap to get in the early circles. Up until 50 ranks, all skills train as Secondary, take advantage of this! Many times I will start the game with 50 and get to circle 150 with all of them still available. They are cheap, and the script does it automatically. Just make sure you have a favor goal set and you will gain them on auto pilot. I would recommend a bare minimum of 25.
 
