@@ -3,6 +3,7 @@
 ***
 
 # Script List
+#### [Athletics](https://github.com/rpherbig/dr-scripts/wiki/Athletics-Settings) - Trains the athletics skill.
 #### [Charge Holy Weapon](https://github.com/rpherbig/dr-scripts/wiki/Charge-Holy-Weapon-Settings) - Charges a paladin's holy weapon.  
 ***
 ### Adding Script Settings Pages
