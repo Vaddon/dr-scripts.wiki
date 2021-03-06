@@ -69,5 +69,6 @@ Simply add it before any other scripts.
   - buff athletics
   - athletics
 ```
+***
 ### Bonus
 For clerics this ALWAYS handles OM infusing before hand! Very useful!
