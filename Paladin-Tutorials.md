@@ -89,6 +89,7 @@ hunting_file_list:
 ```
 ##### T2
 Set up a hunt as below for T2.
+```yaml
 - skill: Locksmithing
   start: 12
   scripts:
@@ -97,6 +98,7 @@ Set up a hunt as below for T2.
   - hunting-buddy boxes #assums file named Char-boxes.yaml with appropriate settings
   - go2 pickroom
   - locksmithing
+```
 ##### Stealth
 If you want to train stealth in combat, the below settings will help.
 ```yaml
