@@ -292,7 +292,8 @@ holy_weapon:
   # icon_container: rucksack
   # icon_room: 2866
 ```
-Using the script with the trainer. You can automatically use this script by invoking it as a before/after for Training Manager, or in a subsection of T2.
+### Using the script with the trainer. 
+You can automatically use this script by invoking it as a before/after for Training Manager, or in a subsection of T2.
 ### Training Manager
 ```yaml
 hunting_info:
