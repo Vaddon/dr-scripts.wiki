@@ -1,6 +1,6 @@
 ***
 #### This is a WIP migration from [Elanthipedia](https://elanthipedia.play.net/Lich_script_repository), if you don't find your script listed below, check there! 
-###### Please contact me, blackheart#7719 on Discord, if you have any questions or concerns!
+###### Please contact me, blackheart#7719 on Discord, if you have any questions, concerns, or you want to help and get involved!
 ***
 
 # Script List
