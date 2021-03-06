@@ -84,19 +84,19 @@ The above list will do the following in order: make an observation, use read the
 #### Using divination tools
 
 Many scripts assume you have divination bones to assist in training astrology.  That's set with:
-```
+```yaml
 divination_bones_storage:
   container: divination case
   tied: false
 ```
 
 If you do not not have bones, leave the entry blank.
-```
+```yaml
 divination_bones_storage:
 ```
 
 However, ;astrology now supports other types of tools as well.  Set it with the divination_tool: setting as below:
-```
+```yaml
 divination_tool:
   name: vellum charts
   container: 'case'
@@ -104,7 +104,7 @@ divination_tool:
 Valid names include 'charts', 'prism', 'bowl', 'bones', or 'mirror'.
 
 If you do not not have any tools, leave the entry blank.
-```
+```yaml
 divination_tool:
 ```
 
