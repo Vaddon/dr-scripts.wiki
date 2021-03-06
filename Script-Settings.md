@@ -1,5 +1,5 @@
 ***
-#### This is a WIP migration from [Elanthipedia](https://elanthipedia.play.net/Lich_script_repository), if you don't find your script listed below, check there!
+#### This is a WIP migration from [Elanthipedia](https://elanthipedia.play.net/Lich_script_repository), if you don't find your script listed below, check there! Please contact blackheart#7719 if you have any issues or concerns!
 ***
 
 # Script List
