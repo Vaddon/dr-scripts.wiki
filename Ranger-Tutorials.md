@@ -271,4 +271,4 @@ combat_spell_training: &cst
     mana: 5
 ```
 ### HLC YAML Examples
-[Paven](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Paven-setup.yaml): Ranger hunting Intercessors+
+[Paven](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Paven-setup.yaml): Hunting Intercessors+
