@@ -14,6 +14,6 @@ https://github.com/rpherbig/dr-scripts/wiki/Charge-Holy-Weapon-Settings
 1. Give a brief explanation of the script above it. Follow the same formatting as the others!
 ```
 ## Script Name
-# Description goes here
+Description goes here
 Link to the Settings page
 ```
