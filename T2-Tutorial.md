@@ -27,7 +27,7 @@ _**This script does not hold your hand! You can royally mess up everything about
 ***
 
 ## Walkthrough:
-```
+```yaml
 training_list:
 - skill: Theurgy        # I want to train Theurgy!
   start: 12             # If theurgy is at or below 12, do the scripts below!
