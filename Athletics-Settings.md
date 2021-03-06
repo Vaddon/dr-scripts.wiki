@@ -1,5 +1,5 @@
 ## Description
-Trains athletics using climbing, swimming, running, ropes, etc. Will train Outdoorsmanship during later ranks.
+Trains athletics using climbing, swimming, running, ropes, etc. Will train Outdoorsmanship during later ranks. There's no need to specify any target, rope, argument, etc. The system will know your Athletics, and run appropriately. The other options are more advanced.
 ## Settings
 ### YAML Settings
 #### Targets
@@ -37,7 +37,7 @@ Will pause before performance kicks in, this is in seconds. Optional.
 performance_pause:
 ```
 ### Argument Settings
-You can pass arguments to bypass the YAML settings, this is useful as befores/afters or with T2.
+You can pass arguments to bypass the YAML settings and Athletics checks, this is useful as befores/afters or with T2.
 ```
 ;athletics <arg>
 ```
@@ -52,12 +52,24 @@ You can pass arguments to bypass the YAML settings, this is useful as befores/af
 ## Usage
 For Training Manager, you will call it for crossing_training, be sure to note that the list is priority based from top to bottom.
 #### Training Manager
+Usage as an after:
+```yaml
+- :zone:
+  - zombie_stompers
+  - mountain_giants
+  :duration: 20
+  args:
+  - d0
+  after:
+  - athletics cliffs
+```
+Automatic training, always uses settings and your current Athletics rank.
 ```yaml
 crossing_training:
 - Athletics
 ```
 #### T2
-For T2, simply make a subsection dedicated to Athletics, this should be a priority until you have 540 Athletics, letting you bypass the Undergondola for speed of travel.
+Simply make a subsection dedicated to Athletics, this should be a priority until you have 540 Athletics, letting you bypass the Undergondola for speed of travel.
 ```yaml
 - skill: Athletics
   start: 10
