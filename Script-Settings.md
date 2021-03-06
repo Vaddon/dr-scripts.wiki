@@ -6,7 +6,7 @@
 #### [Charge Holy Weapon](https://github.com/rpherbig/dr-scripts/wiki/Charge-Holy-Weapon-Settings) - Charges a paladin's holy weapon.  
 
 
-# Adding Script Settings Pages
+## Adding Script Settings Pages
 1. Keep it alphabetical!
 1. Make sure you add all the script's settings within the page, to the best of your knowledge. A key to this is to check the setup or initialize for the script before adding. Mistakes will be made, not an issue, just correct them.
 ```ruby
