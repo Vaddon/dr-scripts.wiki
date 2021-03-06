@@ -12,4 +12,4 @@ Link to the Settings page
 ```
 # Scripts
 
-#### This is a WIP migration from [Elanthipedia](https://elanthipedia.play.net/Lich_script_repository), if you don't find you script here, check there!
+#### This is a WIP migration from [Elanthipedia](https://elanthipedia.play.net/Lich_script_repository), if you don't find your script here, check there!
