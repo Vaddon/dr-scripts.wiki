@@ -27,11 +27,11 @@ Caravan trading begins to be useful for training Trading around circles 5-10 at 
  - Zills, or another worn_instrument if training Performance
 
 **Required Settings:**
-```
+```yaml
 trade_contract_container: any container
 ```
 **Additional Settings:**
-```
+```yaml
 caravan_coins_on_hand: 12345  # how many coins do you wish to carry with you for paying dues
 yarn_quantity: 300 # How much yarn to carry with you during Outfitting training (restocked on arrival in any capital city)
 lumber_quantity: 35 # How much lumber to carry with you during Engineering training (restocked on arrival in any capital city)
@@ -69,7 +69,7 @@ caravan_training_skills: #All supported skills and default cooldowns in seconds.
 
 If you wish to get a bit of extra oomph out of crafting done on the road, find a shaping/knitting recipe that a Society master will offer a work order for and that works for you, then add it to your caravan_recipes: as follows
 
-```
+```yaml
 caravan_recipes:
   shaping:
     recipe: a wood crown
@@ -100,7 +100,7 @@ Regalia summons a set of armor using your starlight aura, and this armor becomes
 
 Combat-trainer will NOT support Regalia in buff_spells.  To use it in combat, add a cycle_armors_regalia setting with each skill you would like to train and a regalia gearset that is missing only the armor you want Regalia to replace.  As an example:
 
-```
+```yaml
 
 # REQUIRED SETTINGS
 
@@ -144,7 +144,7 @@ Combat-trainer will cycle through to train your armor skills, swapping regalia e
 
 If you want to prebuff Regalia prior to entering a hunt, you can use your regalia waggle and add a before: to the hunt in question, eg.
 
-```
+```yaml
 hunting_info:
 - :zone: eidolon_steeds
   :duration: 15
@@ -166,26 +166,27 @@ A trader's starlight aura is used to power certain spells, especially when out o
 
 As a result, it is advisable to set your safe-room, crafting rooms, and ideally your hunting zones to be outside.
 
-By default, every trader spell will cast as normal until you run out of starlight.  If you want combat-trainer to manage your starlight, add 
-```aura_frequency: 180``` 
-to your yaml.
+By default, every trader spell will cast as normal until you run out of starlight.  If you want combat-trainer to manage your starlight, add:
+```yaml
+aura_frequency: 180
+```
 
 This will PERC AURA every 180 seconds so that it knows what spells to cast.  Each Trader spell that uses starlight aura has a starlight_threshold attribute that determines what level of starlight aura you should have to cast it.  The levels are below.
 
-```
-      'The smallest hint of starlight flickers within your aura' = 0
-      'A bare flicker of starlight plays within your aura' = 1 
-      'A faint amount of starlight illuminates your aura' = 2
-      'Your aura pulses slowly with starlight' = 3
-      'A steady pulse of starlight runs through your aura' = 4
-      'Starlight dances vividly across the confines of your aura' = 5
-```
+| Level      | Message                                                  |
+|------------|----------------------------------------------------------|
+|  0         | The smallest hint of starlight flickers within your aura |
+|  1 | A bare flicker of starlight plays within your aura               |
+|  2 | A faint amount of starlight illuminates your aura                |
+|  3 | Your aura pulses slowly with starlight                           |
+|  4 | A steady pulse of starlight runs through your aura               |
+|  5 | Starlight dances vividly across the confines of your aura        |
 
 By default all spells are set to zero, but you can change it per spell.
 
 Example:
 
-```
+```yaml
 offensive_spells:
 - skill: Targeted Magic
   name: Arbiter's Stylus
@@ -193,20 +194,17 @@ offensive_spells:
   cyclic: true
   starlight_threshold: 2
   mana: 10
-
 - skill: Targeted Magic
   name: Starcrash
   abbrev: star
   mana: 30
   starlight_threshold: 2
   min_threshold: 3
-  
 - skill: Targeted Magic
   name: Crystal Dart
   abbrev: crd
   starlight_threshold: 1
   mana: 20
-
 - skill: Debilitation
   name: Fluoresce
   abbrev: flu
@@ -214,7 +212,6 @@ offensive_spells:
   harmless: true
   min_threshold: 3
   starlight_threshold: 1
-
 - skill: Targeted Magic
   name: Strange Arrow
   abbrev: stra
@@ -225,7 +222,7 @@ At 'faint amount of starlight' and above, it will cast ARS, STARCRASH, and FLUOR
 
 If you run out of starlight aura mid-combat it will stop casting all starlight-spells for the rest of the hunt.  If you wish to override this and just keep casting regardless, set a spell to starlight_threshold: -1, as below.
 
-```
+```yaml
 - skill: Targeted Magic
   name: Crystal Dart
   abbrev: crd
