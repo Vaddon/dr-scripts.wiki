@@ -2,7 +2,7 @@
 #### This is a WIP migration from [Elanthipedia](https://elanthipedia.play.net/Lich_script_repository), if you don't find your script here, check there!
 ***
 
-# Scripts
+# Script List
 ## Charge Holy Weapon
 Charges a paladin's holy weapon.  
 https://github.com/rpherbig/dr-scripts/wiki/Charge-Holy-Weapon-Settings
