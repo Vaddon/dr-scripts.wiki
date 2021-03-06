@@ -294,7 +294,7 @@ holy_weapon:
 ```
 ### Using the script with the trainer. 
 You can automatically use this script by invoking it as a before/after for Training Manager, or in a subsection of T2.
-### Training Manager
+#### Training Manager
 ```yaml
 hunting_info:
 - :zone:
@@ -306,7 +306,7 @@ hunting_info:
   before:
   - charge-holy-weapon
 ```
-### T2
+#### T2
 ```yaml
 - skill: Large Edged
   start: 12
