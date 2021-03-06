@@ -1,4 +1,4 @@
-# Statistics
+# Stat Descriptions
 ###### Mentals = Int/Wis/Disc
 
 | Stat         | Importance      | Purpose                                                       |
