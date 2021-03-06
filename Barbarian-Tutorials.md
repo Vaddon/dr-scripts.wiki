@@ -21,8 +21,8 @@ You're going to level/circle slowly anyway, so there's no reason to rush it. The
 This is how I originally did it, and I wish I hadn't. If doing this method, you should split your throwing weapons and loadables up so you take advantage of the offhand training feature while aiming feature.
 ## Stealth
 
-[Burgle](https://elanthipedia.play.net/Lich_script_repository#burgle) was put into the game and should be used to train locksmithing, thievery, and stealth. Get [Panther](https://elanthipedia.play.net/Panther_Form), do not neglect stealth!  
-You can use combat-trainer skills to keep Stealth locked. I recommend just setting the trainer to hide for ranged attacks, this should be enough to keep you topped off. Keep these settings to make it happen.
+[Burgle](https://elanthipedia.play.net/Lich_script_repository#burgle) was put into the game and should be used to train locksmithing, thievery, and stealth. Get [Panther](https://elanthipedia.play.net/Panther_Form), do not neglect stealth! You can use combat-trainer skills to keep Stealth locked. I recommend just setting the trainer to hide for ranged attacks, this should be enough to keep you topped off.  
+Keep these settings to make it happen.
 ```yaml
 dont_stalk: true
 stealth_attack_aimed_action: snipe # OR poach if you don't have snipe yet! 
