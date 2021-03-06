@@ -23,12 +23,12 @@ weapon_training:
   Twohanded Blunt: mattock
   Offhand Weapon: nightstick
 ```
-### Dual Loading
+#### Dual Loading
 Rangers can [dual load](https://elanthipedia.play.net/Dual_load), meet requirements and use the setting:
 ```yaml
 dual_load: true
 ```
-### Offhand
+#### Offhand
 Train offhand weapon with aiming_trainables, this enables you to use single handed template weapons (non swappable), and attack with the left hand while aiming. This really speeds up training!
 ##### Note you will need a light crossbow for this, or you will stop aiming
 ```yaml
