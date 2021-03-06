@@ -76,4 +76,3 @@ Simply make a subsection dedicated to Athletics, this should be a priority until
   scripts:
   - athletics
 ```
-#### Direct Calls
