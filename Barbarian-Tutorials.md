@@ -18,7 +18,7 @@ You're going to level/circle slowly anyway, so there's no reason to rush it. The
 ```
 2. Train 4 primary weapons (required for circling) in a main hunt, and train the other 11 in a second hunt.
 3. Split the weapons into two hunts with 7 in one and 8 in the other.
-This is how I originally did it, and I wish I hadn't. If doing this method, you should split your throwing weapons and loadables up so that you don't get such huge RTs. This may be a moot point with the new offhand training during aiming though.
+This is how I originally did it, and I wish I hadn't. If doing this method, you should split your throwing weapons and loadables up so you take advantage of the offhand training feature while aiming feature.
 ## Stealth
 
 [Burgle](https://elanthipedia.play.net/Lich_script_repository#burgle) was put into the game and should be used to train locksmithing, thievery, and stealth. You can top off stealth during combat using the below settings, but it's not totally required anymore.
