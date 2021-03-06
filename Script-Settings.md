@@ -13,5 +13,5 @@
 1. Give a brief explanation of the script above it. Follow the same formatting as the others!
 
 ```markdown
-#### [Display Text](https://github.com/rpherbig/dr-scripts/wiki/ScriptName-Settings) - Short description of the script goes here.
+#### [Display Text](https://page-link) - Short description of the script.
 ```
