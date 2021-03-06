@@ -3,9 +3,10 @@
 ***
 
 # Script List
-#### [Athletics](https://github.com/rpherbig/dr-scripts/wiki/Athletics-Settings) - Trains the athletics skill.
-#### [Charge Holy Weapon](https://github.com/rpherbig/dr-scripts/wiki/Charge-Holy-Weapon-Settings) - Charges a paladin's holy weapon.
 #### [Appraisal](https://github.com/rpherbig/dr-scripts/wiki/Appraisal-Settings) - Trains the appraisal skill.
+#### [Athletics](https://github.com/rpherbig/dr-scripts/wiki/Athletics-Settings) - Trains the athletics skill.
+#### [Buff](https://github.com/rpherbig/dr-scripts/wiki/Buff-Settings) - Buffs your character using waggle sets, many scripts utilize this!
+#### [Charge Holy Weapon](https://github.com/rpherbig/dr-scripts/wiki/Charge-Holy-Weapon-Settings) - Charges a paladin's holy weapon.
 ***
 ### Adding Script Settings Pages
 1. Keep it alphabetical!
