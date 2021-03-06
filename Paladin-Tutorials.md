@@ -95,7 +95,7 @@ Set up a hunt as below for T2.
   scripts:
   - go2 buffroom
   - buff prebuff
-  - hunting-buddy boxes #assums file named Char-boxes.yaml with appropriate settings
+  - hunting-buddy boxes #assumes file named Char-boxes.yaml with appropriate settings
   - go2 pickroom
   - locksmithing
 ```
