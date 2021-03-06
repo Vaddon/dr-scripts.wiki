@@ -9,12 +9,13 @@ holy_weapon:
   icon_container: rucksack
   icon_room: 2866
 ```
-`holy_weapon:` Main setting which holds the others.  
-`weapon_name:` Name of the weapon, must match the gear setting entry exactly, just like weapon_training does. This setting is required.  
-`icon_name:` Name of the icon to get, optional.  
-`icon_container:` Storage container holding the icon, not optional if using an icon.  
-`icon_room:` Room to perform the ritual, not optional if using an icon. 
-
+| Setting        | Purpose                                                            |
+|----------------|--------------------------------------------------------------------|
+| holy_weapon    | Main setting which holds the others.                               |
+| weapon_name    | Name of the weapon, must match the gear setting entry exactly, just like weapon_training does. This setting is required. |
+| icon_name      | Name of the icon to get, optional.                                 |
+| icon_container | Storage container holding the icon, not optional if using an icon. |
+| icon_room      | Room to perform the ritual, not optional if using an icon.         |  
 ## Usage
 You can automatically use this script by invoking it as a before/after for Training Manager, or in a subsection of T2.
 #### Training Manager
