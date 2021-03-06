@@ -3,6 +3,7 @@ Trains Appraisal outside of combat. It supports many ways of training, stationar
 
 ###### If you practice combat, at 76 ranks you can appraise in combat! This is far more efficient! 
 ## Settings
+Trains the list from top to bottom.
 ```yaml
 appraisal_training:
 - zills
@@ -11,7 +12,6 @@ appraisal_training:
 - bundle
 - art
 ```
-Trains top to bottom.
 | Setting          | Purpose                                                       |
 |------------------|---------------------------------------------------------------|
 | zills            | Trains will zills                                             |
