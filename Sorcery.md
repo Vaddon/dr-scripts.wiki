@@ -1,5 +1,5 @@
 ## Sorcery
-Get some general knowledge of Sorcery [here](https://elanthipedia.play.net/Sorcery). This small guide will not detail what sorcery is but rather how to train it efficiently.
+Get some general knowledge of Sorcery [here](https://elanthipedia.play.net/Sorcery). This small guide will not detail what sorcery is but rather how to train it with dr-scripts.
 ###### Warning: Do not train Sorcery within town, you will be labeled a necromancer and gain [Social Outrage](https://elanthipedia.play.net/Outrage#Social_Outrage)!
 Training sorcery is pretty straight forward. Within dr-scripts you can train sorcery a number of ways; whether with spells or runestones, or during crossing-training or combat, here's some basic info.
 ### Basics
