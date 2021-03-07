@@ -92,19 +92,20 @@ hunting_file_list:
 ```
 ##### T2
 Set up a hunt as below for T2.
-###### Warning: This can lead to infinite looping.
 ```yaml
-- skill: Locksmithing
+- skill: Small Edged
   start: 12
   scripts:
   - go2 buffroom
   - buff prebuff
-  - hunting-buddy boxes #assumes file named Char-boxes.yaml with appropriate settings
+  - hunting-buddy boxes main
+  - safe-room
   - go2 pickroom
   - locksmithing
+  - sell-loot
 ```
 #### Locksmithing Scripts
-Use the locksmithing script. It will attempt to use whatever trainables, like the keepsakes above, and then pop boxes until locked. 
+Use the locksmithing script. It will attempt to use whatever trainables, like keepsakes, and then pop boxes until locked. 
 ###### Training Manager
 The above settings will continue to attempt to mindlock Locksmithing using the other scripts if the settings exist and the skill after burgle failed to do so.
 ###### T2
