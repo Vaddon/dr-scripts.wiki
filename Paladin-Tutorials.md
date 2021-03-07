@@ -92,6 +92,7 @@ hunting_file_list:
 ```
 ##### T2
 Set up a hunt as below for T2.
+###### Warning: This can lead to infinite looping.
 ```yaml
 - skill: Locksmithing
   start: 12
