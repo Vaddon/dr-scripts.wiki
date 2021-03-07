@@ -41,6 +41,7 @@ Once all skills besides Charisma and the mentals are 100, I then bring the menta
 This is just a rough guide of what I like to do. You can use this and come up with your own version, but this will definitely get you started! It takes around 40k total ranks worth of TDP's to hit 100's across the board.
 
 ### Examples
+Here's a sample of random races and guilds and rank levels. All guilds, all races, exactly the same.
 ##### 98 Human Barbarian
 ```
      Strength :  50              Reflex :  75 +15
