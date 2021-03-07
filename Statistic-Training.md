@@ -41,15 +41,24 @@ Once all skills besides Charisma and the mentals are 100, I then bring the menta
 This is just a rough guide of what I like to do. You can use this and come up with your own version, but this will definitely get you started! It takes around 40k total ranks worth of TDP's to hit 100's across the board.
 
 ### Examples
+##### 98 Human Barbarian
+```
+     Strength :  50              Reflex :  75 +15
+      Agility :  50            Charisma :  50
+   Discipline :  70              Wisdom :  72
+ Intelligence :  70             Stamina :  50 +9
+```
 ##### 111th Gnome Empath
 ```
-Name: ####   Race: Gnome   Guild: Empath
-Gender: Female   Age: 52   Circle: 111
- 
-Your birthday is more than 1 month away.
- 
      Strength :  50              Reflex :  75
       Agility :  50            Charisma :  30
    Discipline :  90 +11          Wisdom :  90
  Intelligence :  90             Stamina :  50
+```
+##### 160 S'Kra Mur Paladin
+```
+     Strength : 100              Reflex : 100
+      Agility :  85            Charisma :  60
+   Discipline :  90 +15          Wisdom :  90
+ Intelligence :  90             Stamina : 100
 ```
