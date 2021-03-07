@@ -34,8 +34,22 @@ I generally focus on getting to 50 Strength ASAP, I train all weapons on every g
 `Strength` -> 50  
 `Reflex`   -> 50  
 
-For the next phase I typically keep the mentals even, all the way to 30. This is the first exp increase threshold. I then bring all other stats to 30, except Charisma, which I take to 15 and leave. I then bring the mentals up to 60, which is the next threshold, and Reflex up to 75. At this time I usually train Charisma to 20-25 and the remainder skills to 50. This is where they stop until the mentals hit the next threshold; the mentals are then taken to 90. Due to the increase in cost for stats past 100, I leave all mentals at 90 for the remainder of the others to cap. Reflex first up to 85, then Agility & Strength evenly behind to 75, and finally capping reflex at 100. 
+For the next phase I typically keep the mentals even, all the way to 30. This is the first exp increase threshold. I then bring all other stats to 30, except Charisma, which I take to 15 and leave. I then bring the mentals up to 60, which is the next threshold, and Reflex up to 75. At this time I usually train Charisma to 20-25 and the remainder skills to 50. This is where they stop until the mentals hit the next threshold; the mentals are then taken to 90. Due to the increase in cost for stats past 100, I leave all mentals at 90 for the remainder of the others to cap. Reflex first up to 85, then Agility & Strength evenly behind to 75, and finally capping reflex at 100.
 
 Once all skills besides Charisma and the mentals are 100, I then bring the mentals up to 100, and then Charisma. Charisma can be left very low forever if you decide to, but the point cost is minimal considering the cost of skills beyond 100, and I personally can't stand the low stat. If you PvP though, Charisma training is mandatory.
 
 This is just a rough guide of what I like to do. You can use this and come up with your own version, but this will definitely get you started! It takes around 40k total ranks worth of TDP's to hit 100's across the board.
+
+### Examples
+##### 111th Gnome Empath
+```
+Name: ####   Race: Gnome   Guild: Empath
+Gender: Female   Age: 52   Circle: 111
+ 
+Your birthday is more than 1 month away.
+ 
+     Strength :  50              Reflex :  75
+      Agility :  50            Charisma :  30
+   Discipline :  90 +11          Wisdom :  90
+ Intelligence :  90             Stamina :  50
+```
