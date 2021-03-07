@@ -78,8 +78,8 @@ hunting_info:
   boxes: true
 ```
 ```yaml
-box_loot_limit: 10  # Loot this many boxes
-box_hunt_minimum: 20 # Hunt if the count of current boxes on hand is this or lower
+box_loot_limit: 20  # Loot this many boxes
+box_hunt_minimum: 5 # Hunt if the count of current boxes on hand is this or lower
 picking_box_source: shadows # Where to put the looted boxes for the pick script to find
 ```
 The code will check if the hunt is for boxes, and then check how many you have on hand. If you need more boxes, it will go get them, if not, it will continue to the setup file's hunt.
