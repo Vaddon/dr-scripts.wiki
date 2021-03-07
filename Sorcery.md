@@ -62,7 +62,7 @@ offensive_spells:
   - 10
 ```
 #### Combat Spell Training
-`BENEFIT:` Can use symbiosis effectively training to cap with an intro spell, up to 5 mindstates per cast, stat/skill boosts.  
+`BENEFIT:` Can use symbiosis effectively training to cap with an intro spell, up to 5 mindstates per cast and can augment your skillset to provide benefits seen outside of your mana type.   
 `DOWNSIDE:` Long prep times.
 ```yaml
 combat_spell_training: &cst
