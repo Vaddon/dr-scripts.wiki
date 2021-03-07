@@ -22,7 +22,7 @@ Attack
 end
 ```
 ***
-The settings will be sorted by these processes for organizational purposes.
+Settings are sorted by **processes** for organizational purposes.
 ***
 # Processes
 ## Setup
