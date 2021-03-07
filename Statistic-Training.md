@@ -63,3 +63,10 @@ Here's a sample of random races and guilds and rank levels. All guilds, all race
    Discipline :  90 +15          Wisdom :  90
  Intelligence :  90             Stamina : 100
 ```
+##### 160 Elf Ranger
+```
+     Strength : 100              Reflex : 100 +20
+      Agility : 100            Charisma :  50
+   Discipline :  90              Wisdom :  90
+ Intelligence :  90             Stamina :  82
+```
