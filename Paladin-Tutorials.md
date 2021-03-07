@@ -107,7 +107,10 @@ Set up a hunt as below for T2.
 #### Locksmithing Scripts
 Use the locksmithing script. It will attempt to use whatever trainables, like keepsakes, and then pop boxes until locked. 
 ###### Training Manager
-The above settings will continue to attempt to mindlock Locksmithing using the other scripts if the settings exist and the skill after burgle failed to do so.
+```yaml
+crossing_training:
+- Locksmithing
+```
 ###### T2
 ```yaml
 - skill: Locksmithing
