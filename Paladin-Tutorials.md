@@ -160,7 +160,7 @@ crossing_training:
 - Athletics
 ```
 ###### T2
-```
+```yaml
 - skill: Athletics
   start: 12
   scripts:
