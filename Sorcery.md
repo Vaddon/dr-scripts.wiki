@@ -50,7 +50,7 @@ crossing_training_sorcery:
 ```
 ### Combat Training
 #### Offensive Spells
-`BENEFIT:` This is very beneficial for some guilds which lack good AOE TM spells, i.e., Empath with Fire Shard or Fire Ball. Some direct benefits offensive magic are lowered prep/target time, and lower cost for continued training. The mana caps lower on these skills, for the most part, and they can last longer before requiring moving up a difficulty level or using symbiosis.  
+`BENEFIT:` This is very beneficial for some guilds which lack good AOE TM spells, i.e., Empath with Fire Shard or Fire Ball. Some direct benefits training with offensive magics are lowered prep/target time and lower mana cost for continued training. The mana caps lower on these skills, for the most part, and they can last longer with lower mana before requiring moving up a difficulty level or using symbiosis.  
 `DOWNSIDE:` Can't Symbiosis later on, lower mind state cap per cast, and higher risk of backlash (get the Sorcerous Pattern feat ASAP)!  
 `RISK:` Can blow off hands during combat, dropping weapon, setting up the ability to get hit or making the scripts infinite loop. Most people use this method, even with the risks. The scripts should handle the spells appropriately by sheathing and wielding the weapon if the spell is labeled Sorcery.
 ```yaml
