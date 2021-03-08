@@ -50,9 +50,9 @@ cycle_armors:
 `cycle_armors_times: seconds` - Will cycle the armors based on this timer, it has a default value stored in base.yaml.  
 `cycle_armors_hysteresis:` - TODO - What dis?  
 `combat_training_abilities_target: seconds` - Determines how high in mind-states to train training_abilities before skipping them.  
-`cycle_armors_regalia` - _**Trader**_ only, same as normal armor cycling, but uses Regalia.
-###### If you do NOT have Bespoke Regalia, just put your highest-ranked armor skill here and nothing else!  
+`cycle_armors_regalia` - _**Trader**_ only, same as normal armor cycling, but uses Regalia.  
 ```yaml
+# If you do NOT have Bespoke Regalia, just put your highest-ranked armor skill here and nothing else!
 cycle_armors_regalia:
   - Brigandine
   - Light Armor
