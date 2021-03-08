@@ -15,9 +15,8 @@
 ## Crafting Tutorials
 * [[Enchanting Tutorials]]
 
-## Training Script Tutorials
-
-* [[Combat Trainer Settings]]
+## Script Tutorials
+* [[Combat Trainer Tutorials]]
 * [[Crossing Training Tutorials]]
 * [[Training Manager Tutorials]]
 * [[T2 Tutorial]]
