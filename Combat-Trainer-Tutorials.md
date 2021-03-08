@@ -1,7 +1,7 @@
 ***
 This is a WIP!
 ***
-**Combat Trainer** is the default trainer for _dr-scripts_. If using **Training Manager** it is called by the **Hunting Buddy** script, or alternatively you can call it, as with all scripts, directly with `;combat-trainer <args>`. **Combat Trainer** is a central _**"Class"**_ which comprises several _**"Processes"**_. **Combat Trainer** has a process list that it cycles through 1- 
+**Combat Trainer** is the default trainer for _dr-scripts_. If using **Training Manager** it is called by the **Hunting Buddy** script, or alternatively you can call it, as with all scripts, directly with `;combat-trainer <args>`. **Combat Trainer** is a central _**"Class"**_ which utilizes several _**"Processes"**_. **Combat Trainer** has a process list that it cycles through 1- 
 
 ### Process List
 ###### Most of these are self explanatory, but here's some basic info.
