@@ -17,7 +17,7 @@
 
 ## Training Script Tutorials
 
-* [[Combat Trainer Tutorials]]
+* [[Combat Trainer Settings]]
 * [[Crossing Training Tutorials]]
 * [[Training Manager Tutorials]]
 * [[T2 Tutorial]]
