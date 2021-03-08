@@ -25,8 +25,7 @@ Settings are sorted by **processes** for organizational purposes.
 ***
 # Processes
 ## Setup
-##### Purpose
-TODO: Add this.  
+##### Purpose:TODO: Add this.  
 `yaml stance_override: 100 80 0` - Stops the system from automatically dancing between stances based on mindstates and current weapons. This is not recommended for most users. It's very good if you have trained badly in the past and are trying to fix that.  
 `priority_defense: Parry Ability/Evasion/Shield Usage` - Automatically gives this skill 100%, if the current weapon allows. Use this based on your guild's primary form of damage mitigation.  
 | Skill         | Suggested Guilds                              |
