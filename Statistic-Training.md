@@ -3,7 +3,7 @@
 
 | Stat         | Importance      | Purpose                                                       |
 |--------------|-----------------|---------------------------------------------------------------|
-| Reflex       | Highest         | The header tag for all of T2 settings. Everything else goes under this. |
+| Reflex       | Highest         | This, along with defending, dictate how well you climb the hunting ladder. |
 | Intelligence | High            | One of the three stats that dictate your [rate](https://elanthipedia.play.net/Experience#Stats_and_learning) of learning. Intelligence determines the size of your experience pool per skill.                    |
 | Wisdom       | High            | One of the three stats that dictate your [rate](https://elanthipedia.play.net/Experience#Stats_and_learning) of learning. Wisdom determines the pulse size of your exp gains. |
 | Discipline   | High/Highest    | This stat affects all things in some way. It's one of the 3 stats for exp gain, giving you a 10% effectiveness boost (as compared to Intelligence) for pool size. So, while not as great, it dips its toes not only into experience gaining rates, but also into every other aspect of the game. |
