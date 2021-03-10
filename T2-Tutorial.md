@@ -12,7 +12,7 @@ The anatomy of T2 is fairly straight forward, it contains 4 YAML "Tags". One hea
 |------------------|-----------------|---------------------------------------------------------------|
 | training_list:   | header | The header tag for all of T2 settings. Everything else goes under this. |
 | skill:           | single or array | This tag is the start of each subsection for T2. It contains one or many skills for which to check. |
-| start:           | single | This tag dictates the mindstate at which to start this section. If any skill listed in the `skill:` tag are at or below this number, the scripts within this subsection will run. |
+| start:           | single | This tag dictates the mindstate at which to start this section. If any skill listed in the `skill:` tag is at or below this number, the scripts within this subsection will run. |
 | scripts:         | array | This is where the power of T2 lies. Within this tag you determine which scripts execute, top to bottom. You will need to determine ALL things within this tag. Movement, selling, repairing, favors, hunting, crafting. It all lies within this section. You will need knowledge of the game and of the dr-scripts suite selection to know how to do this, if you do not, you simply don't have the experience to run T2 and need to stick with Training-Manager until you can handle it.
 
 ***
