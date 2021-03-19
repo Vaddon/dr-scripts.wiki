@@ -56,7 +56,7 @@ training_abilities:
   Charged Maneuver: 30
 ```
 ## Whirlwinding
-Whirlwind is supported if you meet the [requirements](https://elanthipedia.play.net/Whirlwind_(ability)). This is handled in DR-Scripts using `whirlwind_trainables`. You must use 1 handed templates for Whirlwinding. The system will maintain analyze accuracy, and it will automatically use analyze flame to maintain IF, and if Charged Maneuvers aren't enabled in `training_abilities`, expertise. List all the weapons you want to use for whirlwinding in the `whirlwind_trainables` section:
+Whirlwind is supported if you meet the [requirements](https://elanthipedia.play.net/Whirlwind_(ability)). This is handled in DR-Scripts using `whirlwind_trainables`. You must use 0ne-handed templates for non-twohanded Whirlwinding. The system will maintain analyze accuracy, and it will automatically use analyze flame to maintain IF, and if Charged Maneuvers aren't enabled in `training_abilities`, expertise. List all the weapons you want to use for whirlwinding in the `whirlwind_trainables` section:
 ```yaml
 use_analyze_combos: true
 use_weak_attacks: false
