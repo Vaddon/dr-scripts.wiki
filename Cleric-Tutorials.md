@@ -47,10 +47,10 @@ waggle_sets:
 ```
 
 # Magic Training
-Most casters train the same way. As with most magic, if not all, casting the spell at 1 mana of minimum prep trains the skill completely, and bypasses any type of resistance. Most undead require this. Mana doesn't directly increase EXP gains. You can train to 1750 ranks of Targeted Magic with 31 mana  FOU's, easily. Training Clerics is not as varies as some, such as the Warrior Mage, and is really done with one method.
+Most casters train the same way. As with most combat magic, if not all, casting the spell at 1 mana above minimum prep trains the skill completely, and bypasses any type of resistance (undead require this). Mana doesn't directly increase EXP gains (with some exceptions). You can train to 1750 ranks of Targeted Magic with 31 mana FOU's, easily. Training Clerics is not as varied as some, such as the Warrior Mage, and is really done with one method.
 
 ### Debilitation
-Early on you will train mainly with SICK or MALEDICTION, this is a slow, single cast process. Eventually you will get Hydra Hex + Malediction and this will change the game completely (along with FOU for TM). It takes 250 skill to run effectively and auto-pilots the training of debilitation. You will never have to worry about debil moving, it will always be locked. Not only does this skill train debil, it also effectively decreases the ability, offensively and defensively of the critters you are fighting, making uphunting with weapons and buffs incredibly easy. 
+Early on you will train mainly with SICK or MALEDICTION, this is a slow, single cast process. Eventually you will get Hydra Hex + Malediction and this will change the game completely (along with FOU for TM). It takes 250 skill to run effectively and auto-pilots the training of debilitation. You will never have to worry about debil moving, it will always be locked. Not only does this skill train debil, it also effectively decreases the ability, offensively and defensively, of the critters you are fighting making uphunting with weapons and buffs incredibly easy. 
 ```yaml
 buff_spells:
   Hydra Hex:
@@ -71,11 +71,11 @@ offensive_spells:
   max_threshold: 1   # Use if only 1 target is in the room
 - name: Fire of Ushnish
   mana: 31
-  min_threshold: 2 # Use if more than 1 target is in the room
+  min_threshold: 2   # Use if more than 1 target is in the room
 ```
 
 ### Augmentation/Warding/Utility
-For these skills, as with all magic users, stick to spells that have no requirement while hunting. You don't want to use a required buff spell like Benediction while training, you will be casting at lower mana levels, especially later, effectively lowering their bonus and hindering your ability to hunt. Luckily Clerics have some great choices for training, native to their own guild. You can also choose some good Analogous Pattern spells. I personally use Bless for Utility, MAF for Warding (this spell being recast during combat while high priority is fine to recast, since it falls off!), and EASE for Augmentation. These will last a very, very, very long time.
+For these skills, as with all magic users, stick to spells that are not required while hunting. You don't want to use a required buff spell like Benediction while training, you will be casting at lower mana levels, especially later, effectively lowering their bonus and hindering your ability to hunt. Luckily Clerics have some great choices for training, native to their own guild. You can also choose some good Analogous Pattern spells. I personally use Bless for Utility, MAF for Warding (this spell being recast during combat while high priority is fine to recast, since it falls off!), and EASE for Augmentation. These will last a _very_ long time. Later on you can [research](https://elanthipedia.play.net/Magical_research) different types of symbiosis enabling you to increase the difficult of spells being cast. This also has the added bonus of training Augmentation with Util/Warding, effectively training 2 skills for 1. This is pretty great, and required later on. Focus on stat symbiosis such as Resolve.
 
 Set them up to train in combat, which is the most efficient way.
 ##### Note: You can train sorcery here as well!
