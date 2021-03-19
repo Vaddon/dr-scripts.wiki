@@ -43,21 +43,20 @@ This skill can be trained two ways with dr-scripts.
 ##### NOTE: use_barb_combos: true is deprecated!
 
 ### Barbarian Analyze Combos
-Four [analyze](https://elanthipedia.play.net/Analyze_command) combos are currently supported; we maintain the buffs and fill in with Analyze Flame, this helps maintain IF. Use `use_analyze_combos: true` to automatically use them based on Expertise skill. When you begin whirlwinding, these will be handled solely by the twohanded weapons.
+Four [analyze](https://elanthipedia.play.net/Analyze_command) combos are currently supported; we maintain the buffs and fill in with Analyze Flame when lacking IF or to train Expertise if Charged Maneuvers aren't listed in `training_abilities`. Use `use_analyze_combos: true` to automatically use them based on Expertise skill, and turn `use_weak_attacks: false`.
 1. Flame (0 ranks)
 2. Accuracy (50 ranks)
 3. Damage (125 ranks)
 4. Balance (600 ranks)
 
-
-### Combat Manuevers
-Combat Maneuvers in `training_abilities:`, is another method of training Expertise. This will use a maneuver on a timer based on the current weapon being held. 
+### Charged Maneuvers
+Charged Maneuvers in `training_abilities:`, is another method of training Expertise. This will use a maneuver on a timer based on the current weapon being held. 
 ```yaml
 training_abilities:
   Charged Maneuver: 30
 ```
 ## Whirlwinding
-Whirlwind is supported if you meet the [requirements](https://elanthipedia.play.net/Whirlwind_(ability)). This is handled in DR-Scripts using `whirlwind_trainables`. You must use 1 handed templates for Whirlwinding. Turn combos on, turn weak attacks off (these override combos), and list all the weapons you want to use for whirlwinding in the `whirlwind_trainables` section:
+Whirlwind is supported if you meet the [requirements](https://elanthipedia.play.net/Whirlwind_(ability)). This is handled in DR-Scripts using `whirlwind_trainables`. You must use 1 handed templates for Whirlwinding. The system will maintain analyze accuracy, and it will automatically use analyze flame to maintain IF, and if Charged Maneuvers aren't enabled in `training_abilities`, expertise. List all the weapons you want to use for whirlwinding in the `whirlwind_trainables` section:
 ```yaml
 use_analyze_combos: true
 use_weak_attacks: false
