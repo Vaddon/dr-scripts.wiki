@@ -57,11 +57,13 @@ training_abilities:
   Charged Maneuver: 30
 ```
 ## Whirlwinding
-Whirlwind is supported if you meet the [requirements](https://elanthipedia.play.net/Whirlwind_(ability)). This is handled in DR-Scripts using `whirlwind_trainables`. We don't currently support two-handed whirlwinding. Two handers are used to maintain Barbarian Analyze Combos. You must use 1 handed templates for Whirlwinding. Turn combos on, turn weak attacks off (these override combos), and list all the weapons you want to use for whirlwinding in the `whirlwind_trainables` section:
+Whirlwind is supported if you meet the [requirements](https://elanthipedia.play.net/Whirlwind_(ability)). This is handled in DR-Scripts using `whirlwind_trainables`. You must use 1 handed templates for Whirlwinding. Turn combos on, turn weak attacks off (these override combos), and list all the weapons you want to use for whirlwinding in the `whirlwind_trainables` section:
 ```yaml
 use_analyze_combos: true
 use_weak_attacks: false
 whirlwind_trainables:
+  - Twohanded Blunt
+  - Twohanded Edged
   - Large Edged
   - Small Edged
   - Large Blunt
