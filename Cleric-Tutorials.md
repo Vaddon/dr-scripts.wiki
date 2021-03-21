@@ -224,5 +224,5 @@ training_list:
 Clerics have the requirements of quests for leveling at some circles. There is a [script](https://github.com/rpherbig/dr-scripts/blob/master/cleric-quests.lic) that is able to complete or assist in most of these, you can also check [Elanthipedia](https://elanthipedia.play.net/Cleric_quest_walkthroughs) for the guides.
 
 # Example Cleric YAMLs
-[Sseng](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Sseng-setup.yaml)
+[Sseng](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Sseng-setup.yaml)  
 [Ugsy](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Ugsy-setup.yaml) - A bit outdated, but may be easier to follow for newer users!
