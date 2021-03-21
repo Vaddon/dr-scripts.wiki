@@ -89,7 +89,7 @@ Most classes can train the same basic way, and there are many styles to choose f
 **Paladin:** [Vuulag](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Vuulag-setup.yaml), [Valkiss](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Valkiss-setup.yaml)  
 **Ranger:** [Paven](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Paven-setup.yaml)  
 **Bards:** [Erendel](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Erendel-setup.yaml)  
-**Necromancer:** Reference [Jardani](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Jardani-setup.yaml)  
+**Necromancer:** [Raistan](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Raistan-setup.yaml)  
 **Trader:** Reference [Jardani](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Jardani-setup.yaml)  
 
 # T2 Deep Dive:
