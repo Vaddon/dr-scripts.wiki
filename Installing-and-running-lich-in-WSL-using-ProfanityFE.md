@@ -16,8 +16,8 @@ It is recommended to go with [kali-linux](https://www.kali.org/docs/wsl/win-kex/
 ### Update your linux install
 
 It is always best to ensure your linux install is up to date after deploying it.  As root run the following commands:
-* apt update
-* apt upgrade
+* `apt update`
+* `apt upgrade`
 
 ## Install Lich
 
@@ -35,8 +35,42 @@ Use the package manager of your linux distro to install these.  For kali-linux a
 
 As root, run the following commands
 
-1. `gem install rake`
-1. `gem install sqlite3 curses logger gtk2 fiddle dl time rexml stringio zlib drb resolv openssl `
+* `gem install rake`
+* `gem install sqlite3 curses logger gtk2 fiddle dl time rexml stringio zlib drb resolv openssl `
 
-### Download lich profanity
+### Download core lich
+
+You should create a directory where lich and profanity will be stored.  The following assume you are in that directory
+
+Download the latest zip file from lichproject.org, and unzip it.  You can check https://lichproject.org/download.html for the latest version if the below fails.
+
+* `wget https://lichproject.org/download/lich-4.6.52.zip`
+* `unzip lich-4.6.52.zip`
+
+This should produce the following output:
+```
+$ unzip lich-4.6.52.zip
+Archive:  lich-4.6.52.zip
+   creating: lich/
+   creating: lich/scripts/
+  inflating: lich/scripts/alias.lic
+  inflating: lich/scripts/lnet.lic
+  inflating: lich/scripts/go2.lic
+  inflating: lich/scripts/mapmap.lic
+  inflating: lich/scripts/vars.lic
+  inflating: lich/scripts/narost.lic
+  inflating: lich/scripts/autostart.lic
+  inflating: lich/scripts/infomon.lic
+  inflating: lich/scripts/repository.lic
+  inflating: lich/lich.rbw
+   creating: lich/data/
+  inflating: lich/data/spell-list.xml
+  inflating: lich/data/gameobj-data.xml
+```
+
+### Download Profanity
+
+* `git clone https://github.com/rcuhljr/ProfanityFE.git profanity`
+
+### Setup login profiles
 
