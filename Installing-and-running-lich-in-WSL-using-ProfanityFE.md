@@ -13,6 +13,12 @@ Instructions with some troubleshooting steps for installing WSL on windows are a
 
 It is recommended to go with [kali-linux](https://www.kali.org/docs/wsl/win-kex/), as this distro also provides win-kex, which provides access to a non-X based gui.  While a GUI is not required to run lich on linux, without it you do need to set up your login profiles on another PC which can run lich.
 
+### Update your linux install
+
+It is always best to ensure your linux install is up to date after deploying it.  As root run the following commands:
+* apt update
+* apt upgrade
+
 ## Install Lich
 
 ### Install pre-reqs
