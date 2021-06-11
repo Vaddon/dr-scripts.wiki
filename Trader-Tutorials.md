@@ -21,10 +21,9 @@ Caravan trading begins to be useful for training Trading around circles 5-10 at 
 
 **Required Items:**
  - A feedbag, either worn or put in a bag (acquired from the Trader Shop in our guild, or from another Trader)
- - Knitting Needles, if training Outfitting
- - Shaping tools, if training Engineering
- - Forging tools and workorder settings, if training Forging.
- - Zills, or another worn_instrument if training Performance
+   * Note: You must be level 5 to purchase a feedbag on your own.
+ - Appropriate tools if training Outfitting, Engineering, and Forging.
+ - An instrument if training Performance
 
 **Required Settings:**
 ```yaml
