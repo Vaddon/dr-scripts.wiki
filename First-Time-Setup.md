@@ -21,7 +21,7 @@ Here are the instructions for getting started using our scripts. We hope to auto
     * Barbarian: SampleBarbarian-setup.yaml
     * Bard: SampleBard-setup.yaml
     * Cleric: SampleCleric-setup.yaml
-    * Empath: Selanas-setup.yaml
+    * Empath: SampleEmpath-setup.yaml
     * Moon Mage: SampleMoonMage-setup.yaml
     * Necromancer: Aevul-setup.yaml
     * Paladin: SamplePaladin-setup.yaml
