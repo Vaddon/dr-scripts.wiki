@@ -5,7 +5,7 @@ Here are the instructions for getting started using our scripts. We hope to auto
     * 'dependency.lic' is the the script that will download and keep up-to-date all of the rest of our scripts
     * If the repository is not available (it goes offline from time to time), you can download the same file from here, and continue the rest of the instructions (skipping any that mentions running `;repository`. - Note that in this case, until the repository is brought back online, the mapdb cannot be downloaded, and go2, which is needed for many scripts, will need to be acquired through other means.
 1. `;trust dependency`
-    * This lets the trusted script make files on your hard drive and download stuff from the internet - make sure you trust us before running this command. If you get an error saying trust is not supported anymore, you installed a newer ruby than v2.2 that doesn't support it and it's perfectly fine to ignore this error.
+    * This lets the trusted script make files on your hard drive and download stuff from the internet - make sure you trust us before running this command. If you get an error saying trust is not supported anymore, you installed a newer ruby than v2.2 that doesn't support it and it's perfectly fine to ignore this error.  (Deprecated Ruby Feature - It is totally fine if the step fails.  You can move on.) 
 1. `;dependency install`
     * This will take some time, you need to wait until you see `[dependency: Restarting Dependency in 2 seconds...]` before proceeding to the next step.
     * This downloads all of our scripts (and backs up any you had locally with the same name)
