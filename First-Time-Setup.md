@@ -3,7 +3,7 @@ Here are the instructions for getting started using our scripts. We hope to auto
 
 1. `;repository download dependency.lic`
     * 'dependency.lic' is the the script that will download and keep up-to-date all of the rest of our scripts
-    * If the repository is not available for some reason, you can download the same file from here, and continue the rest of the instructions (skipping any that mentions running `;repository`.  (Visit DR Lich Discord for further instructions.  https://discord.gg/Q33sCtyu8B)
+    * If the repository is not available for some reason, you can download the same file from here, and continue the rest of the instructions (skipping any that mentions running `;repository`.)  You can also visit DR Lich Discord for further instructions:  https://discord.gg/Q33sCtyu8B
 1. `;trust dependency` 
     * This lets the trusted script make files on your hard drive and download stuff from the internet - make sure you trust us before running this command. If you get an error saying trust is not supported anymore, you installed a newer ruby than v2.2 that doesn't support it and it's perfectly fine to ignore this error.  
 1. `;dependency install`
