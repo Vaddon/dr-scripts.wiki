@@ -101,8 +101,7 @@ buff_nonspells:
 IZ is currently not supported. Implementation is planned.
 
 # Empath Self Healing
-Healing is supported in and out of combat using the same setting. The main setting is `empath_healing`. [Vitality Healing](https://elanthipedia.play.net/Vitality_Healing), [Heal Wounds](https://elanthipedia.play.net/Heal_Wounds), [Heal Scars](https://elanthipedia.play.net/Heal_Wounds), [Fountain of Creation](https://elanthipedia.play.net/Fountain_of_Creation), and [Heal](https://elanthipedia.play.net/Heal) are supported. You list the mana you want below the spell abbreviation. The first number is the prep amount, and the rest are cambrinth charges.
-> Not all scripts support all spells!
+Healing is supported in combat via `combat-trainer.lic` with `empath_healing`. [Vitality Healing](https://elanthipedia.play.net/Vitality_Healing), [Fountain of Creation](https://elanthipedia.play.net/Fountain_of_Creation), and [Heal](https://elanthipedia.play.net/Heal) are supported. You list the mana you want below the spell abbreviation. The first number is the prep amount, and the rest are cambrinth charges.
 
 ```yaml
 empath_healing:
@@ -124,7 +123,34 @@ You are able to run [Regenerate](https://elanthipedia.play.net/Regenerate) as a 
 
 **Without Regenerate**
 
-Without Regen active, the trainer will use the spells VH, FOC, and Heal if they are listed in `empath_healing`. FYI, Heal has recently been changed to a Buff that heals over time, so once you get the skill and the spell [Adaptive Curing](https://elanthipedia.play.net/Adaptive_Curing), you'll just list the spell in `buff_spells`.
+Without Regen active, the trainer will use the spells VH, FOC, and Heal if they are listed in `empath_healing`. 
+
+Heal has two possible uses - one is as a standard healing spell that affects your current wounds only and disperses once you are healed. Additionally, with the metaspell [Adaptive Curing](https://elanthipedia.play.net/Adaptive_Curing) (scroll only), the spell changes to a buff that will stay active until its timer expires or its power has depleted from healing you. With adaptive curing, list the spell in `buff_spells` rather than `empath_healing`. When Heal is a buff spell, you must add `recast: 1` to the spell definition. Below is an example YAML for early circle `buff_spells`.
+
+```yaml
+ags: &ags
+    Aggressive Stance: 
+      use_auto_mana: true
+ic: &ic
+    Iron Constitution: 
+      use_auto_mana: true
+heal: &heal
+    Heal:
+      mana: 15
+      cambrinth:
+      - 10
+      #use_auto_mana: false
+      recast: 1 # Must be set when used as a buff
+
+
+buffs: &buffs
+  << : *ags
+  << : *heal
+  << : *ic
+
+buff_spells: &buff_spells
+  << : *buffs
+```
 
 # General Tips and Advice
 > Do not wait on weapons to progress. Your strength is magic, pets, etc. Don't let weapons hold you back.
