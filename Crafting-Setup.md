@@ -120,6 +120,25 @@ alchemy_tools:
 ```
 
 **Enchanting:**  Artificing is the only discipline currently live so it is the only option.  Only recipes with ingredients that can be bought will be made. Sigil books or player-supplied base items are not currently an option.  Public braziers often have incomplete projects on them and it is _highly_ recommended to get your own enchanted brazier for use in your enchanting_room to avoid hangups and frustration.
+
+For your first time use, be sure to ``study rod`` which tells you how much potency it can be set to. Followed by ``adjust rod to <max number from study>`` followed by ``turn rod``
+
+```
+>study my rod
+This appears to be a tool used with enchanting.  A loose ring fitted around the handle indicates the device's charge level, and allows for adjusting it up or down.
+You think the device's charge level may be adjusted by ADJUST ROD TO a number between one and one hundred.
+The level must then be locked in by TURNing the rod.  Finally, the enchanter must WAVE the rod at the item being enchanted to cast an imbuement upon it.
+This rod has a maximum effective mana adjustment of 57, and is currently set to 1.
+>stow right
+You put your rod in your pelt backpack.
+>adjust rod to 57
+You push down on the ring and adjust the rod's potency level to 57.
+Roundtime: 16 sec.
+R>turn rod
+You grab the rod's adjustment ring and slowly latch it into place. The rod is now ready to imbue a target enchantment.
+Roundtime: 9 sec.
+```
+
 ```
 enchanting_tools:    
 - burin
