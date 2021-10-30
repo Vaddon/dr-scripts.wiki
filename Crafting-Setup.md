@@ -138,15 +138,20 @@ R>turn rod
 You grab the rod's adjustment ring and slowly latch it into place. The rod is now ready to imbue a target enchantment.
 Roundtime: 9 sec.
 ```
+Set up your yaml. It is much easier to get this going by buying crafted items from another player for the below.
 
 ```
-enchanting_tools:    
-- burin
-- fey-bone rod  #often has very specific adjectives so list carefully
-- loop
-#- brazier
-#- fount   #not necessary as the scripts will source but you can get higher quality 
+train_workorders:
+- Artificing
+
+enchanting_tools:
+- small brazier
+- augmenting loop
+- precise burin
+- imbuement rod
+#- fount   #not necessary as the scripts will source but you can get higher quality. If it's just for workorders, leave this as is unless you know better.
 ```
+If your yaml looks like the above, and you have the equipment (replacing with the items in your inventory...) and you have adjusted/turned your rod. You are now ready to run ``;workorders artificing`` I recommend watching it go the first time to catch any errors.
 
 **Toolbelts:**  Toolbelts are also supported.  This setup is **in addition to** the the lists above.  These settings let various scripts know how to find and repair the tools, not actually use them.
 ```
