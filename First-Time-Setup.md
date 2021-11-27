@@ -1,18 +1,16 @@
 ## Getting started
 Here are the instructions for getting started using our scripts. We hope to automate some of these steps soon. These should all be onetime steps.
 
-1. `;repository download dependency.lic`
+1. download [dependency.lic](https://github.com/rpherbig/dr-scripts/blob/0de2b73dd977db55ad49932066118a6ed1175712/dependency.lic) from github
+    * copy to the `scripts` folder within your lich install.
     * 'dependency.lic' is the the script that will download and keep up-to-date all of the rest of our scripts
-    * If the repository is not available for some reason, you can download the same file from here, and continue the rest of the instructions (skipping any that mentions running `;repository`.)  You can also visit DR Lich Discord for further assistance:  https://discord.gg/Q33sCtyu8B
-1. `;trust dependency` 
-    * This lets the trusted script make files on your hard drive and download stuff from the internet - make sure you trust us before running this command. If you get an error saying trust is not supported anymore, you installed a newer ruby than v2.2 that doesn't support it and it's perfectly fine to ignore this error.  
 1. `;dependency install`
     * This will take some time, you need to wait until you see `[dependency: Restarting Dependency in 2 seconds...]` before proceeding to the next step.
     * This downloads all of our scripts (and backs up any you had locally with the same name)
     * This made a new folder called profiles inside the script directory and copied in some default character profiles
     * Profiles holds a collection of YAML files.
     * See [[Introduction-to-Character-Settings]] for more information on what YAML files are.
-1. Dependency is now set up and has downloaded all of our scripts, you do not need to use `;repository` to access any of our scripts, and you won't need to `;trust` any other scripts.
+1. Dependency is now set up and has downloaded all of our scripts
 1. `;e use_lich_fork` use this command while in game to switch over to the fork with many fixes , including `;go2` ones specific to DR, fixing cleric and climbing issues, and adding other front end support such as genie.
 1. `;repos download narost-glass.lic` (transparent) or `;repos download narost.lic` (opaque) - Provides a searchable map system which displays either Tsoran or Kythryn's maps, with the added ability to click a room for movement.
 1. `;setupaliases` this will set up common commands that you can use, such as typing map to bring up narost, and cc to check your circle requirements.
