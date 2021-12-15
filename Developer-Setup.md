@@ -86,8 +86,9 @@ See instructions elsewhere on this wiki for this
 ## Toggle the development environment
 
  ```
- >;e toggle_developer_mode
+ >;e set_dev_mode
  --- Lich: exec1 active.
+ [exec1: Now turning dev mode on]                                                                                                                                                                                                             
  [exec1: Developer mode now set to: true]
  --- Lich: exec1 has exited.
  ```
