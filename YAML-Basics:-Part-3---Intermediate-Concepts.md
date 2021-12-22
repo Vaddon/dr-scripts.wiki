@@ -164,3 +164,5 @@ Furthermore, using these settings allows one to maintain some semblance of contr
 Thus, set `stop_on` to skills that train to mind lock quickly, but not so quickly that your other combat skills suffer.
 
 This is on a character-by-character basis, and will require continual upkeep and maintenance to ensure optimal timings.
+
+[Continue to part 4](https://github.com/rpherbig/dr-scripts/wiki/YAML-Anchors)
