@@ -81,16 +81,16 @@ As you can see, you need a working understanding of all the scripts, what they d
 
 Most classes can train the same basic way, and there are many styles to choose from. Simple single loop Yamls like Chuno and Shagium, or much more complex like Leustyin and Sseng.
 
-**Barbarian:** [Chuno](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Chuno-setup.yaml), [Mozof](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Mozof-setup.yaml)  
-**Thief:** [Moza](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Moza-setup.yaml), [Shagium](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Shagium-setup.yaml), [Foedari](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Foedari-setup.yaml)  
-**Warrior Mage:** [Leustyin](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Leustyin-setup.yaml), [Zamecki](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Zamecki-setup.yaml), [Qetu](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Qetu-setup.yaml)  
-**Moon Mage:** [Jardani](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Jardani-setup.yaml)  
-**Empath:** [Rizzoli](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Rizzoli-setup.yaml), [Ssarek](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Ssarek-setup.yaml)  
-**Paladin:** [Vuulag](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Vuulag-setup.yaml), [Valkiss](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Valkiss-setup.yaml)  
-**Ranger:** [Paven](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Paven-setup.yaml)  
-**Bards:** [Erendel](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Erendel-setup.yaml)  
-**Necromancer:** [Raistan](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Raistan-setup.yaml)  
-**Trader:** Reference [Jardani](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Jardani-setup.yaml)  
+**Barbarian:** [Chuno](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Barbarian/Chuno-setup.yaml), [Mozof](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Thief/Mozof-setup.yaml)  
+**Thief:** [Moza](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Thief/Moza-setup.yaml), [Shagium](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Shagium-setup.yaml), [Foedari](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Thief/Foedari-setup.yaml)  
+**Warrior Mage:** [Leustyin](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/WarriorMage/Leustyin-setup.yaml), [Zamecki](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/WarriorMage/Zamecki-setup.yaml), [Qetu](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/WarriorMage/Qetu-setup.yaml)  
+**Moon Mage:** [Jardani](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/MoonMage/Jardani-setup.yaml)  
+**Empath:** [Rizzoli](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Rizzoli-setup.yaml), [Ssarek](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Empath/Ssarek-setup.yaml)  
+**Paladin:** [Vuulag](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Paladin/Vuulag-setup.yaml), [Valkiss](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Valkiss-setup.yaml)  
+**Ranger:** [Paven](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Ranger/Paven-setup.yaml)
+**Bards:** [Erendel](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Bard/Erendel-setup.yaml)  
+**Necromancer:** [Raistan](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Necromancer/Raistan-setup.yaml)  
+**Trader:** [Azad](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Trader/Azad-setup.yaml)  
 
 # T2 Deep Dive:
 https://docs.google.com/document/d/1QxTbhQrhuf-o1Vn_WpV29o6DOeYFhIDXlW5yLkITOUY
