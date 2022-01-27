@@ -9,7 +9,7 @@ Here are the instructions for getting started using our scripts. We hope to auto
     * This downloads all of our scripts (and backs up any you had locally with the same name)
     * This made a new folder called profiles inside the script directory and copied in some default character profiles
     * Profiles holds a collection of YAML files.
-    * See [[Introduction-to-Character-Settings]] for more information on what YAML files are.
+    * See [[Home#yamls-and-guides]] for more information on what YAML files are.
 1. Dependency is now set up and has downloaded all of our scripts
 1. `;e use_lich_fork` use this command while in game to switch over to the fork with many fixes , including `;go2` ones specific to DR, fixing cleric and climbing issues, and adding other front end support such as genie.
 1. `;repos download narost-glass.lic` (transparent) or `;repos download narost.lic` (opaque) - Provides a searchable map system which displays either Tsoran or Kythryn's maps, with the added ability to click a room for movement.
