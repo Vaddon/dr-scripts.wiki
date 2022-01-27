@@ -1,7 +1,7 @@
 ## Getting started
 Here are the instructions for getting started using our scripts. We hope to automate some of these steps soon. These should all be onetime steps.
 
-1. download [dependency.lic](https://github.com/rpherbig/dr-scripts/blob/0de2b73dd977db55ad49932066118a6ed1175712/dependency.lic) from github
+1. download [dependency.lic](https://github.com/rpherbig/dr-scripts/blob/master/dependency.lic) from github
     * copy to the `scripts` folder within your lich install.
     * 'dependency.lic' is the the script that will download and keep up-to-date all of the rest of our scripts
 1. `;dependency install`
