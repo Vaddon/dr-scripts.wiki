@@ -118,4 +118,4 @@ or Benediction going into an OM orb, where duration isn't a factor.
       - message: spell stance 100 100 100
 ```
 
-Note that as per the [as per this note in the Spell command wiki page, "think of Potency, Integrity, and Duration as three separate meters you fill up with mana. The system is designed that max mana is filling up all three meters as high as they go." Hence, spell stances aren't a factor when casting at max mana.](https://elanthipedia.play.net/Spells_command#cite_ref-1)
+Note that as [as per this note](https://elanthipedia.play.net/Spells_command#cite_ref-1) in the Spell command wiki page, "think of Potency, Integrity, and Duration as three separate meters you fill up with mana. The system is designed that max mana is filling up all three meters as high as they go." Hence, spell stances aren't a factor when casting at max mana.
