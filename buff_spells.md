@@ -90,3 +90,32 @@ Vigor:
   cambrinth:
   - 50
 ```
+
+# Spell Stands
+Leveraging befores and after above, we can define spell stances per spell.
+
+Here is See the Wind for max duration as an example.
+```
+    See the Wind:
+      mana: 45
+      cambrinth: [20,25]
+      recast: 5
+      before:
+      - message: spell stance 100 130 70
+      after:
+      - message: spell stance 100 100 100
+```
+or Benediction going into an OM orb, where duration isn't a factor.
+```
+    Benediction:
+      mana: 25
+      abbrev: bene
+      cambrinth: [25, 25]
+      cast: touch orb
+      before:
+      - message: spell stance 130 70 100
+      after:
+      - message: spell stance 100 100 100
+```
+
+Note that as per the [as per this note in the Spell command wiki page, "think of Potency, Integrity, and Duration as three separate meters you fill up with mana. The system is designed that max mana is filling up all three meters as high as they go." Hence, spell stances aren't a factor when casting at max mana.](https://elanthipedia.play.net/Spells_command#cite_ref-1)
