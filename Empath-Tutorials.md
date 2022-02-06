@@ -98,7 +98,24 @@ buff_nonspells:
   support warrior: 30
 ```
 # Icutu Zaharenela
-IZ is currently not supported. Implementation is planned.
+```
+# if you are permashocked, this setting will it apply it to all hunts, no longer needing construct
+permashocked: true
+
+attack_overrides:
+  Empathy: touch
+
+weapon_training:
+  Empathy: ''
+
+waggle_sets:
+  iz: &iz
+    Icutu Zaharenela:
+      prep: prepare
+      mana: 15
+      recast: 1
+      cyclic: true
+```
 
 # Empath Self Healing
 Healing is supported in combat via `combat-trainer.lic` with `empath_healing`. [Vitality Healing](https://elanthipedia.play.net/Vitality_Healing), [Fountain of Creation](https://elanthipedia.play.net/Fountain_of_Creation), and [Heal](https://elanthipedia.play.net/Heal) are supported. You list the mana you want below the spell abbreviation. The first number is the prep amount, and the rest are cambrinth charges.
