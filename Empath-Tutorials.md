@@ -98,7 +98,7 @@ buff_nonspells:
   support warrior: 30
 ```
 # Icutu Zaharenela
-```
+```yaml
 # if you are permashocked, this setting will it apply it to all hunts, no longer needing construct
 permashocked: true
 
