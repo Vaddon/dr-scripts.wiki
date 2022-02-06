@@ -18,6 +18,15 @@ Invocation of the Spheres:
 
 The list called `stats` is specific to this spell. This is a list of stats you want to buff, in order. So, in this example the spell will attempt to cast on an agility buffing planet. If no planet is out that buffs agility, then it will try for a discipline planet. 
 
+### Telescope storage ###
+Telescope storage uses the same format as divination bone storage, namely:
+```yaml
+have_telescope: true
+telescope_storage:
+  container: telescope.case
+  tied: false
+```
+
 ## Combat
 ### Training abilities in combat
 You can train attunement and astrology with the following settings
@@ -27,15 +36,6 @@ training_abilities:
   Astrology: 300
 ```
 Please note that `PercMana` is not the same as `Perc` which the other guilds use. `Perc` does not work via the scripts for Moon Mages. Also note that astrology is trained via predict weather, which teaches terribly or not at all beyond ~200 ranks.
-
-### Telescope storage ###
-Telescope storage uses the same format as divination bone storage, namely:
-```yaml
-have_telescope: true
-telescope_storage:
-  container: telescope.case
-  tied: false
-```
 
 ### Using moon weapons in combat
 To use moonblades in combat you need to make three modifications to your settings:
