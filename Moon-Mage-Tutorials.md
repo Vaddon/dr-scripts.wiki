@@ -28,6 +28,15 @@ training_abilities:
 ```
 Please note that `PercMana` is not the same as `Perc` which the other guilds use. `Perc` does not work via the scripts for Moon Mages. Also note that astrology is trained via predict weather, which teaches terribly or not at all beyond ~200 ranks.
 
+### Telescope storage ###
+Telescope storage uses the same format as divination bone storage, namely:
+```yaml
+have_telescope: true
+telescope_storage:
+  container: telescope.case
+  tied: false
+```
+
 ### Using moon weapons in combat
 To use moonblades in combat you need to make three modifications to your settings:
   1. Add moonblade to `buff_spells`
