@@ -41,6 +41,8 @@ DR-Scripts uses YAML files for customizing the scripts to your character. Start 
 
 [Guide to forking, branches, and pull requests in github!](https://gist.github.com/Chaser324/ce0505fbed06b947d962)
 
+[detailed guide with pictures on creating a branch through to filing a PR](https://github.com/rpherbig/dr-scripts/wiki/Creating-a-pull-request-with-GitHub-Desktop)
+
 [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide) - Suggested reading
 
 [Rubocop](https://github.com/bbatsov/rubocop) - Automatic style checking and correction program. Use `rubocop -a` in your dr-scripts directory to have rubocop autocorrect all scripts. 
