@@ -87,7 +87,7 @@ Most classes can train the same basic way, and there are many styles to choose f
 **Moon Mage:** [Jardani](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/MoonMage/Jardani-setup.yaml)  
 **Empath:** [Rizzoli](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Rizzoli-setup.yaml), [Ssarek](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Empath/Ssarek-setup.yaml)  
 **Paladin:** [Vuulag](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Paladin/Vuulag-setup.yaml), [Valkiss](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Valkiss-setup.yaml)  
-**Ranger:** [Paven](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Ranger/Paven-setup.yaml)
+**Ranger:** [Paven](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Ranger/Paven-setup.yaml) 
 **Bards:** [Erendel](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Bard/Erendel-setup.yaml)  
 **Necromancer:** [Raistan](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Necromancer/Raistan-setup.yaml)  
 **Trader:** [Azad](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Trader/Azad-setup.yaml)  
