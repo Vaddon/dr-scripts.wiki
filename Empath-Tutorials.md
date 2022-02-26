@@ -65,7 +65,7 @@ DR-Scripts supports manipulation training with the setting below. In this exampl
 manipulate_threshold: 2
 ```
 
-# Training Targeted Magic with Gaurdian Spirit
+# Training Targeted Magic with Guardian Spirit
 Empaths now have access to combat pets called Alfar Warriors. They run the spell [Guardian Spirit](https://elanthipedia.play.net/Guardian_Spirit) which is a cyclic. You can run the spell as either an offensive spell or a buff spell. My personal preference is to run it as a buff. With this setup, the Spirit is always present during the hunts. 
 > Note that I am using 6 mana. I have used 6 mana and only 6 mana through Wyverns. I haven't seen a reason to go above that, especially when you buff the Warrior with Vigor.
 ```yaml
