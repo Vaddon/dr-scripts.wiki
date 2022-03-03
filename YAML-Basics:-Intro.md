@@ -17,7 +17,7 @@ A list (or array) is a series of values. For example, this creates a list (named
 
 A comment is any line that starts with a `#`. They are ignored when our scripts read your settings file. Comments are entirely for your own benefit (e.g. to leave yourself a note).
 
-Don't worry, it'll make more sense if you go look at a YAML file. Try taking a look at [some of these](https://github.com/rpherbig/dr-scripts/tree/master/profiles).
+Don't worry, it'll make more sense if you go look at a YAML file. Try taking a look at [some of these](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples).
 
 ## Loading YAML files
 
