@@ -8,8 +8,11 @@ that should be all, no autostarts are needed, dependency will auto-start, and au
 
 # Migrating from lich4 to lich5
 
+Uninstall ruby, ruby4lich, etc... reboot. 
+Download the installer above, run it. Don't copy anything into the new lich5 directory yet.
+On first-run, it'll detect you're playing DR, and will perform first-time install stuff. Wait till the install completes.
+
 * in theory you can copy your lich.db3 file and it'll just work. This has worked for me well, but I can't discount problems either.
-* if you copy your lich.db3 file, note to remove drinfomon and dependency from autostarts.
 
 # Copy the following files to their respective lich5 locations
 
