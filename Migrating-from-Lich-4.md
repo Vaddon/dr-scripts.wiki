@@ -1,4 +1,4 @@
-## Lich 4 to Lich 5 Upgrade instructions for Wrayth
+## Lich 4 to Lich 5 Upgrade instructions
 
 1. Uninstall Ruby 2.5.5 from Add or Remove programs in Windows, Reboot.
 2. Follow new install instructions. When complete exit the game and close Wrayth.
