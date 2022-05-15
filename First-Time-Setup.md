@@ -22,3 +22,4 @@
 4. Type `;links` to see links to other helpful resources, including this guide.
 
 * [If you're migrating from Lich 4 click here](https://github.com/rpherbig/dr-scripts/wiki/Migrating-from-Lich-4)
+* [OSX instructions here](https://github.com/rpherbig/dr-scripts/wiki/Lich-5-for-Mac-OSX)
