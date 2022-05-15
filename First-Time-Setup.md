@@ -1,33 +1,20 @@
-## Getting started
-Here are the instructions for getting started using our scripts. We hope to automate some of these steps soon. These should all be onetime steps.
+## New installs on Windows
 
-1. download [dependency.lic](https://github.com/rpherbig/dr-scripts/blob/master/dependency.lic) from github
-    * copy to the `scripts` folder within your lich install.
-    * 'dependency.lic' is the the script that will download and keep up-to-date all of the rest of our scripts
-1. `;dependency install`
-    * This will take some time, you need to wait until you see `[dependency: Restarting Dependency in 2 seconds...]` before proceeding to the next step.
-    * This downloads all of our scripts (and backs up any you had locally with the same name)
-    * This made a new folder called profiles inside the script directory and copied in some default character profiles
-    * Profiles holds a collection of YAML files.
-    * See [[Home#yamls-and-guides]] for more information on what YAML files are.
-1. Dependency is now set up and has downloaded all of our scripts
-1. `;e use_lich_fork` use this command while in game to switch over to the fork with many fixes , including `;go2` ones specific to DR, fixing cleric and climbing issues, and adding other front end support such as genie.
-1. `;repos download narost-glass.lic` (transparent) or `;repos download narost.lic` (opaque) - Provides a searchable map system which displays either Tsoran or Kythryn's maps, with the added ability to click a room for movement.
-1. `;setupaliases` this will set up common commands that you can use, such as typing map to bring up narost, and cc to check your circle requirements.
-1. If you are just coming back from a long time away, make sure monsterbold is set. run `SET MONSTERBOLD`
-1. We have some sample config files in the `Lich/scripts/profiles/Samples/*` directory. Make sure to rename the file to match your character if you'd like to use one:
-    * Barbarian: SampleBarbarian-setup.yaml
-    * Bard: SampleBard-setup.yaml
-    * Cleric: SampleCleric-setup.yaml
-    * Empath: SampleEmpath-setup.yaml
-    * Moon Mage: SampleMoonMage-setup.yaml
-    * Necromancer: SampleNecromancer-setup.yaml
-    * Paladin: SamplePaladin-setup.yaml
-    * Ranger: SampleRanger-setup.yaml
-    * Thief: SampleThief-setup.yaml
-    * Trader: SampleTrader-setup.yaml
-    * Warrior Mage: SampleWarriorMage-setup.yaml
-1. You'll probably want to add some scripts you download to run automatically when you log in
+1. Steps for new installs using Wrayth (formerly known as Stormfront)
+
+  * download the latest [Ruby4Lich5.exe](https://github.com/elanthia-online/lich-5/releases/) from github
+  * Run the installer you just downloaded (new lich5 folder should be placed on your desktop)
+  * Copy your lich5 folder from your desktop.
+    - Navigate to c:\ruby4lich5\ and paste your lich5 folder.
+  * Log into DR using the lich launcher (dbl click the lich.rbw in the lich5 folder, can make a shortcut to your desktop if you want)
+    - Wait until it's all done.  It should be fairly obvious.
+  * Done.
+1. When the above is all done... consider the following  
+  *`;setupaliases` this will set up common commands that you can use, such as typing `map` to bring up xnarost, and `cc` to check your circle requirements.
+  * If you are just coming back from a long time away, make sure monsterbold is set. run `SET MONSTERBOLD`
+  * We have some sample config files in [Samples](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples). They're named by class, and some folks have kindly shared the yamls they use. Use named yamls with care. The Samples are very good...
+
+1. You might want to add some scripts you download to run automatically when you log in
     * `;e autostart('script-name')` will start it for all of your characters
     * `;e autostart('script-name', false)` will start it for only this character
     * `;e echo(list_autostarts)` will show you the files being autostarted on a given character
