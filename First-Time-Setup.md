@@ -20,3 +20,5 @@
     * `;e stop_autostart('script-name')` will remove an autostarted file from the list
     * `;e autostart(['textsubs', 'roomnumbers'])` to add many scripts at once. This one is highly recommended for every person to run.
 4. Type `;links` to see links to other helpful resources, including this guide.
+
+* [If you're migrating from Lich 4 click here](https://github.com/rpherbig/dr-scripts/wiki/Migrating-from-Lich-4)
