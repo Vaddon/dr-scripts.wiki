@@ -9,15 +9,15 @@
   * Log into DR using the lich launcher (dbl click the lich.rbw in the lich5 folder, can make a shortcut to your desktop if you want)
     - Wait until it's all done.  It should be fairly obvious.
   * Done.
-1. When the above is all done... consider the following  
-  *`;setupaliases` this will set up common commands that you can use, such as typing `map` to bring up xnarost, and `cc` to check your circle requirements.
+2. When the above is all done... consider the following  
+  *`;setupaliases` this will set up common commands that you can use, such as typing `map` to bring up narost, and `cc` to check your circle requirements.
   * If you are just coming back from a long time away, make sure monsterbold is set. run `SET MONSTERBOLD`
   * We have some sample config files in [Samples](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples). They're named by class, and some folks have kindly shared the yamls they use. Use named yamls with care. The Samples are very good...
 
-1. You might want to add some scripts you download to run automatically when you log in
+3. You might want to add some scripts you download to run automatically when you log in
     * `;e autostart('script-name')` will start it for all of your characters
     * `;e autostart('script-name', false)` will start it for only this character
     * `;e echo(list_autostarts)` will show you the files being autostarted on a given character
     * `;e stop_autostart('script-name')` will remove an autostarted file from the list
     * `;e autostart(['textsubs', 'roomnumbers'])` to add many scripts at once. This one is highly recommended for every person to run.
-1. Type `;links` to see links to other helpful resources, including this guide.
+4. Type `;links` to see links to other helpful resources, including this guide.
