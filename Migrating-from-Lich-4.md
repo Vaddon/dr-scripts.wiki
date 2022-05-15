@@ -1,7 +1,7 @@
 ## Lich 4 to Lich 5 Upgrade instructions
 
 1. Uninstall Ruby 2.5.5 from Add or Remove programs in Windows, Reboot.
-2. Follow new install instructions. When complete exit the game and close Wrayth.
+2. [Follow new install instructions](https://github.com/rpherbig/dr-scripts/wiki/First-Time-Setup). When complete exit the game and close Wrayth.
 3. Navigate to your Lich data folder `~\lich\data` and copy the entry.dat file.
     - Navigate to your Lich5 data folder `~\lich5\data` and paste your entry.dat file.
 4. Navigate to your Lich data folder `~\lich\data` and copy the lich.db3 file.
