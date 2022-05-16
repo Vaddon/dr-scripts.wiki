@@ -5,8 +5,8 @@
   * Run the installer you just downloaded (new lich5 folder should be placed on your desktop)
   * Copy your lich5 folder from your desktop.
     - Navigate to c:\ruby4lich5\ and paste your lich5 folder.
-  * Log into DR using the lich launcher (dbl click the lich.rbw in the lich5 folder, can make a shortcut to your desktop if you want)
-    - Wait until it's all done.  It should be fairly obvious.
+  * Log into DR using the lich launcher (double click the lich.rbw in the lich5 folder, can make a shortcut to your desktop if you want)
+    - Wait until it's all done.  It will say "All Done!".
   * Done.
 2. When the above is all done... consider the following  
   *`;setupaliases` this will set up common commands that you can use, such as typing `map` to bring up narost, and `cc` to check your circle requirements.
