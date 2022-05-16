@@ -13,7 +13,7 @@
   * If you are just coming back from a long time away, make sure monsterbold is set. run `SET MONSTERBOLD`
   * We have some sample config files in [Samples](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples). They're named by class, and some folks have kindly shared the yamls they use. Use named yamls with care. The Samples are very good...
 
-3. You might want to add some scripts you download to run automatically when you log in
+3. You might want to add some scripts you download to run automatically when you log in: [autostart documentation](https://elanthipedia.play.net/Lich_script_repository#Autostart)
     * `;e autostart('script-name')` will start it for all of your characters
     * `;e autostart('script-name', false)` will start it for only this character
     * `;e echo(list_autostarts)` will show you the files being autostarted on a given character
