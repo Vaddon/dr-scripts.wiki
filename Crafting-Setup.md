@@ -56,7 +56,7 @@ enchanting_room: *safe_room
 ```
 
 **Outfitting:**  Outfitting is arguably the easiest to train from 0 to around 450 because it can be done with only knitting needles and yarn.  After that you will need the optional tools listed in your -setup.yaml that are commented out below.
-```
+```yaml
 outfitting_tools:
 - knitting needle
 #- sewing needle
@@ -65,29 +65,122 @@ outfitting_tools:
 #- scissor
 #- stamp
 
-#adding this list to your -setup.yaml file ensures you only accept knitting orders.
+
 workorder_recipes:
+  #adding this list to your -setup.yaml file ensures you only accept knitting orders.
   tailoring:
-    - a knitted napkin
-    - a knitted armband
     - a knitted ankleband
-    - some knitted socks
-    - some knitted mittens
-    - a knitted headband
-    - some knitted slippers
-    - a knitted scarf
-    - a knitted hat
-    - some knitted booties
-    - a knitted hood
-    - a knitted towel
-    - some knitted legwarmers
-    - some knitted gloves
-    - a knitted skirt
-    - a knitted shirt
-    - a knitted sweater
-    - some knitted hose
-    - a knitted cloak
+    - a knitted armband
     - a knitted blanket
+    - a knitted cloak
+    - a knitted hat
+    - a knitted headband
+    - a knitted hood
+    - a knitted napkin
+    - a knitted scarf
+    - a knitted shirt
+    - a knitted skirt
+    - a knitted sweater
+    - a knitted towel
+    - some knitted booties
+    - some knitted gloves
+    - some knitted hose
+    - some knitted legwarmers
+    - some knitted mittens
+    - some knitted slippers
+    - some knitted socks
+
+  shaping:
+    #T1 - No additions, Decorative wood Shaping
+    - a wood band
+    - a wood nose ring
+    - a wood toe ring
+    #T2 - No additions, Decorative wood Shaping
+    - a wood bracelet
+    - a wood anklet
+    - a wood pin
+    #T3 - No additions, Decorative wood Shaping
+    - a wood cloak pin
+    - a wood shallow wood cup
+    #T4 - No additions, Decorative wood Shaping
+    - a wood amulet
+    - a wood medallion
+    - a pair of wood earrings
+    #T5 - No additions, Decorative wood Shaping
+    - a wood earcuff
+    #T6 - No additions, Decorative wood Shaping
+    - a wood belt buckle
+    #T7 - No additions, Decorative wood Shaping
+    - a wood choker
+    #T8 - No additions, Decorative wood Shaping
+    - an articulated wood necklace
+    #T9 - No additions, Exotic Wood Adornments
+    - a wood crown
+    #T10 - Master Instructions, Exotic Wood Adornments
+    - a wood comb
+    #T11 - Master Instructions, Exotic Wood Adornments
+    - a wood haircomb
+
+  artificing:
+    # Also learn Artificer Specialization 
+    #T1 - Basic Artificing Principles
+    - radiant trinket 
+    #T2 - Basic Artificing Principles
+    - flash trinket 
+    #T3 - Basic Artificing Principles
+    - wind trinket  
+    #T4 - Basic Artificing Principles
+    - earth trinket 
+    #T5 - Advanced Runestone Creation
+    - manifest force runestone  
+    #T6 - Advanced Runestone Creation
+    - strange arrow runestone 
+    #T7 - Advanced Runestone Creation
+    - gauge flow runestone  
+    #T8 - Basic Runestone Creation
+    - dispel runestone  
+    #T9 - Advanced Runestone Creation
+    - lay ward runestone  
+
+  blacksmithing:
+    #T1 - No additions
+    - shallow metal cup
+    - slender metal rod
+    #T2 - No additions
+    - tall metal mug
+    - short metal mug
+    #T3 - No additions
+    - metal scratcher
+    - small metal flask
+    - short metal drawknife
+    - long metal drawknife
+    #T4 - No additions, Basic + Proficient Outfitting Tool Design
+    - a metal hide scraper
+    - some smooth knitting needles
+    #T5 - No additions, Basic + Proficient Outfitting Tool Design
+    - some plain sewing needles
+    - some straight metal scissors
+    #T6 - No additions, Basic + Proficient Outfitting Tool Design
+    - a curved hide scraper
+    - a pointed metal awl
+    - some tapered knitting needles
+    - some curved metal scissors
+    #T7 - No additions, Basic + Proficient Outfitting Tool Design
+    - some ribbed sewing needles
+    #T8 - No additions, Basic + Proficient Outfitting Tool Design
+    - a narrow metal awl
+    - some squat knitting needles
+    - some knobby sewing needles
+    - some bent metal scissors
+    #T9 - Master Instructions, Basic + Proficient Outfitting Tool Design
+    - a serrated hide scraper
+    - a compact metal awl
+    - some polished metal knitting needles
+    #T10 - Master Instructions, Basic + Proficient Outfitting Tool Design
+    - a slender metal awl
+    - some serrated scissors
+    #T11 - Master Instructions, Basic + Proficient Outfitting Tool Design
+    - some thin sewing needles
 ```
 
 **Engineering:**  Engineering is both practical and well supported.  Shaping is the preferred discipline due to tinkering requiring a long list tools or materials and carving requires heavy stones.  If you really must use tinkering or carving, visit [base.yaml](https://github.com/rpherbig/dr-scripts/blob/134f3e6f4ee5bc6837f9e5c427aa7d9110bb5615/profiles/base.yaml) and search for tinkering_tools or carving_tools for the list additional items required.
