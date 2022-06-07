@@ -9,12 +9,11 @@
     - Wait until it's all done.  It will say "All Done!".
   * Done.
 2. When the above is all done... consider the following  
-  *`;jinx install script lnet --repo=elanthia-online` Will install the lnet script, which allows you to use `;chat` in game
-    - `;autostart add lnet` Will add lnet to that character's autostart list
-    - `;autostart add --global lnet` Will add lnet to all character's autostart lists
-
-  *`;setupaliases` this will set up common commands that you can use, such as typing `map` to bring up narost, and `cc` to check your circle requirements.
-  * If you are just coming back from a long time away, make sure monsterbold is set. run `SET MONSTERBOLD`
+  * `;jinx install script lnet --repo=elanthia-online` Will install the lnet script, which allows you to use `;chat` in game 
+    - `;autostart add lnet` Will add lnet to that character's autostart list 
+    - `;autostart add --global lnet` Will add lnet to all character's autostart lists 
+  * `;setupaliases` this will set up common commands that you can use, such as typing `map` to bring up narost, and `cc` to check your circle requirements 
+  * If you are just coming back from a long time away, make sure monsterbold is set. run `SET MONSTERBOLD` 
   * We have some sample config files in [Samples](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples). They're named by class, and some folks have kindly shared the yamls they use. Use named yamls with care. The Samples are very good...
 
 3. You might want to add some scripts you download to run automatically when you log in:
