@@ -7,7 +7,7 @@
     - Navigate to c:\ruby4lich5\ and paste your lich5 folder.
   * Log into DR using the lich launcher (double click the lich.rbw in the lich5 folder, can make a shortcut to your desktop if you want)
     - Wait until it's all done.  It will say "All Done!".
-  * Done.
+  * Log out and then Log back into game - Done.
 2. When the above is all done... consider the following  
   * `;jinx install script lnet --repo=elanthia-online` Will install the lnet script, which allows you to use `;chat` in game 
     - `;autostart add lnet` Will add lnet to that character's autostart list 
