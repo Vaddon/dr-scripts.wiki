@@ -58,8 +58,13 @@ A set of trigger commands is provided for use by the user. These commands tell L
 
 | Trigger Command  | Description | Example      | Notes |
 | ------------- | ------------- | ------------- | ------ | 
-| `=exec`  | Execute a script.  | `=exec <script> [arguments]` | 
+| `=exec`   | Execute a script.  | `=exec <script> [arguments]` | 
 | `=execw`  | Execute a script and wait to complete the script before moving on. | `=execw <script> [arguments]` |
 | `=eval`   | Evaluate as Lich/Ruby code. | `=eval DRC.message("hello")` |
+| `=uvar`   | Set or delete a Lich User Variable. | `=uvar set MyUserVariable 22` OR `=uvar delete MyUserVariable` |
+| `=logf`   | Log to a file. | `=logf <filename> <text to log>` |
+| `=logw`   | Log to a window. | `=logw <windowname> <text to log>` |
+| `=pause`  | Pause a specified amount of seconds. | `=pause 10` |
+| `=if/=elsif/=else` | Allow if, elsif, else functionality. | `=if {3 > 2} {DRC.message("true")} =else {DRC.message("else")}` |
 
 
