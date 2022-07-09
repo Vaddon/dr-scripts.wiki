@@ -54,17 +54,17 @@ wave_hello:
 Here we've specified a single trigger but two responses. If Lich sees Bobafett enter the room, it will send the two responses as game commands one right after the other: `wave Bobafett` and `kick Bobafett`.
 
 ## Trigger Commands
-A set of trigger commands is provided for use by the user. These commands tell Lich treat trigger responses in various ways. Commands are always preceded by the `=` sign, which tells Lich to run it as a trigger command.
+A set of trigger commands is provided for use by the user. These commands tell Lich treat trigger responses in various ways. Commands are always preceded by the `=` sign, which tells Lich to run it as a trigger command. Trigger response lines must begin with these commands to be properly parsed. 
 
-| Trigger Command  | Description | Example      |
-| ------------- | ------------- | ------------- |
+| Trigger Command  | Description | Example      | Notes |
+| ------------- | ------------- | ------------- | ------ |
 | `=exec`   | Execute a script.  | `=exec <script> [arguments]` | 
 | `=execw`  | Execute a script and wait to complete the script before moving on. | `=execw <script> [arguments]` |
 | `=eval`   | Evaluate as Lich/Ruby code. | `=eval DRC.message("hello")` |
-| `=uvar`   | Set or delete a Lich User Variable. | `=uvar set MyUserVariable 22` OR `=uvar delete MyUserVariable` |
-| `=logf`   | Log to a file. | `=logf <filename> <text to log>` |
-| `=logw`   | Log to a window. | `=logw <windowname> <text to log>` |
+| `=uvar`   | Set or delete a Lich User Variable. | `=uvar set MyUserVariable 22`<br/>`=uvar delete MyUserVariable` | You can reference a stored user variable in your triggers via `$UserVarName`.
+| `=logf`   | Log to a file. | `=logf <filename> <text to log>` | Creates the file if it doesn't exist. Appends the data if it does. Includes a timestamp.
+| `=logw`   | Log to a window. | `=logw <windowname> <text to log>` | Creates the window if it doesn't exist. Includes a timestamp.
 | `=pause`  | Pause a specified amount of seconds. | `=pause 10` |
-| `=if/=elsif/=else` | Allow if, elsif, else functionality. | `=if {3 > 2} {DRC.message("true")} =else {DRC.message("else")}` |
+| `=if`<br/>`=elsif`<br/>`=else` | Allow if, elsif, else functionality. | `=if {3 > 2} {DRC.message("true")} =else {DRC.message("else")}` | Can have multiple `elsif`'s. Can have multiple actions for each `if/elsif/else`. Nesting of these commands not currently supported, but valid Ruby works within them. 
 
 
