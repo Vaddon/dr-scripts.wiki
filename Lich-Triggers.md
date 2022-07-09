@@ -54,4 +54,12 @@ wave_hello:
 Here we've specified a single trigger but two responses. If Lich sees Bobafett enter the room, it will send the two responses as game commands one right after the other: `wave Bobafett` and `kick Bobafett`.
 
 ## Trigger Commands
-A set of trigger commands is provided for use by the user. These commands tell Lich treat trigger responses in various ways.
+A set of trigger commands is provided for use by the user. These commands tell Lich treat trigger responses in various ways. Commands are always preceded by the `=` sign, which tells Lich to run it as a trigger command.
+
+| Trigger Command  | Description | Example      | Notes |
+| ------------- | ------------- | ------------- | ------ | 
+| `=exec`  | Execute a script.  | `=exec <script> [arguments]` | 
+| `=execw`  | Execute a script and wait to complete the script before moving on. | `=execw <script> [arguments]` |
+| `=eval`   | Evaluate as Lich/Ruby code. | `=eval DRC.message("hello")` |
+
+
