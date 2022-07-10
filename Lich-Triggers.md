@@ -69,7 +69,7 @@ A set of trigger commands is provided for use by the user. These commands tell L
 | `=logf`   | Log to a file. | `=logf <filename> <text to log>` | Creates the file if it doesn't exist. Appends the data if it does. Includes a timestamp.
 | `=logw`   | Log to a window. | `=logw <windowname> <text to log>` | Creates the window if it doesn't exist. Includes a timestamp.
 | `=pause`  | Pause a specified amount of seconds. | `=pause 10` |
-| `=if`<br/>`=elsif`<br/>`=else` | Allow if, elsif, else functionality. | `=if {3 > 2} {DRC.message("true")} =else {DRC.message("else")}` | Can have multiple `elsif`'s. Can have multiple actions for each `if/elsif/else`. Nesting of these commands not currently supported, but valid Ruby works within them. 
+| `=if`<br/>`=elsif`<br/>`=else` | Allow if, elsif, else functionality. | `=if {3 > 2} {DRC.message("true")} =else {DRC.message("else")}` | Can have multiple actions for each `if/elsif/else`. Can have multiple `elsif`'s. Nesting of these commands not currently supported, but valid Ruby works within them. Note the use of curly brackets, which are required.
 
 
 
