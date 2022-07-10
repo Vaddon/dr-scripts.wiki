@@ -63,7 +63,7 @@ lich_triggers:
 Here we've specified a single trigger but two responses. If Lich sees Bobafett enter the room, it will send the two responses as game commands one right after the other: `wave Bobafett` and `kick Bobafett`.
 
 ## Trigger Commands
-A set of trigger commands is provided for use by the user. These commands tell Lich treat trigger responses in various ways. Commands are always preceded by the `=` sign, which tells Lich to run it as a trigger command. Trigger response lines must begin with these commands to be properly parsed. 
+A set of trigger commands is provided for use by the user. These commands tell Lich to treat trigger responses in various ways. Commands are always preceded by the `=` sign, which tells Lich to run it as a trigger command. Trigger response lines must _begin_ with these commands to be properly parsed. With the exception of the `elsif/else` parts of `if` functionality, trigger commands cannot be embedded. However, since multiple trigger response lines are supported, just add additional response lines if you want to use additional trigger commands.
 
 | Trigger Command  | Description | Example      | Notes |
 | ------------- | ------------- | ------------- | ------ |
