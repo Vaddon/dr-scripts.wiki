@@ -100,8 +100,9 @@ You are aging at a normal rate for an Elf.
 [trigger-watcher]>say I am one hundred twenty-seven
 You say, "I am one hundred twenty-seven."
 ```
-
 To use UserVar substitutions, use the same `$` character and reference the UserVar by its name. The first character in a UserVar cannot be a number. Otherwise, no limitations on the name.
+
+NOTE: If you're using regex substitution, use only a single trigger line.
 
 
 
