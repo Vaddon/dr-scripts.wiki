@@ -28,6 +28,11 @@ lich_triggers:
 ```
 This trigger recognizes when a character named Bobafett enters the room, and it waves to them. What's happening behind the scenes is that Lich is watching all game output lines for `Bobafett just arrived`. When it sees that, it takes the action you've defined in `responses` and it will send `wave Bobafett` as a game input command.
 
+## Getting Started
+Only two things are necessary to be up and running with triggers:
+  1. Define your triggers in a `lich_triggers:` section in your `Charname-setup.yaml` _or_ set them up in a separate file named `Charname-triggers.yaml`. Both ways are supported.
+  2. Run the `trigger-watcher` script. It's recommended to add this to your autostarts.
+
 ## Some Finer Details
 Within a single trigger name, you can specify multiple triggers and multiple responses. Here are some simple examples:
 ```yaml
@@ -70,6 +75,34 @@ A set of trigger commands is provided for use by the user. These commands tell L
 | `=logw`   | Log to a window. | `=logw <windowname> <text to log>` | Creates the window if it doesn't exist. Includes a timestamp.
 | `=pause`  | Pause a specified amount of seconds. | `=pause 10` |
 | `=if`<br/>`=elsif`<br/>`=else` | Allow if, elsif, else functionality. | `=if {3 > 2} {DRC.message("true")} =else {DRC.message("else")}` | Can have multiple actions for each `if/elsif/else`. Can have multiple `elsif`'s. Nesting of these commands not currently supported, but valid Ruby works within them. Note the use of curly brackets, which are required.
+
+## Regex and Regex/UserVar Substitutions
+Triggers support regex and trigger responses support regex substitutions and Lich UserVar substitutions.
+
+To use regex substitutions, use capture groups in your trigger and reference them via `$1` through `$9`. You are limited to 9 regex substitutions. Named capture groups are not currently supported.
+
+```yaml
+lich_triggers:
+  regex_sub_test:
+    triggers:
+      - You are (.*) years old
+    responses:
+      - say I am $1
+```
+```
+>age
+You are one hundred twenty-seven years old.
+Among Elves, you are considered an adult.
+To the other races, you appear to be young.
+You are aging at a normal rate for an Elf.
+[Type AGE HELP for more options.]
+>
+[trigger-watcher]>say I am one hundred twenty-seven
+You say, "I am one hundred twenty-seven."
+```
+
+To use UserVar substitutions, use the same `$` character and reference the UserVar by its name. The first character in a UserVar cannot be a number. Otherwise, no limitations on the name.
+
 
 
 
