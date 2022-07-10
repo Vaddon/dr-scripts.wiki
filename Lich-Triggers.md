@@ -6,12 +6,12 @@ The concept of triggers is that Lich will respond automatically to certain game 
 ## Underlying Code Structure
 Lich's triggers are defined by the user in a yaml file along with the desired trigger responses. Triggers are then monitored for and acted upon with a persistent companion script called `trigger-watcher`. Fundamentally, Lich's triggers use `class Flags` which is defined in the `events` script and at a basic level monitor for user-defined game output. In order for Lich triggers to work, triggers must be defined properly in the yaml, and both the `events` and `trigger-watcher` script must stay running.
 
-## Simple Triggers and Responses
+## Structure of a Trigger
 The structure of each trigger is as follows:
 
 * The name of this specific trigger. This is arbitrary -- name it what you want.
 * Beneath that and indented, a section called `triggers:`. This represents the game output you want the trigger to look for and then take action.
-* Beneath that and indented, a section called `response:`. When Lich sees the output you defined in the `triggers` section, it will process these trigger responses.
+* Beneath that and indented, a section called `responses:`. When Lich sees the output you defined in the `triggers` section, it will process these trigger responses.
 
 Let's look at an extremely simple trigger.
 ```yaml
@@ -66,5 +66,6 @@ A set of trigger commands is provided for use by the user. These commands tell L
 | `=logw`   | Log to a window. | `=logw <windowname> <text to log>` | Creates the window if it doesn't exist. Includes a timestamp.
 | `=pause`  | Pause a specified amount of seconds. | `=pause 10` |
 | `=if`<br/>`=elsif`<br/>`=else` | Allow if, elsif, else functionality. | `=if {3 > 2} {DRC.message("true")} =else {DRC.message("else")}` | Can have multiple `elsif`'s. Can have multiple actions for each `if/elsif/else`. Nesting of these commands not currently supported, but valid Ruby works within them. 
+
 
 
