@@ -9,7 +9,8 @@ Lich's triggers are defined by the user in a yaml file along with the desired tr
 ## Structure of a Trigger
 The structure of each trigger is as follows:
 
-* The name of this specific trigger. This is arbitrary -- name it what you want.
+* The top level heading of `lich_triggers` (required)
+* Beneath that and indented, the name of this specific trigger. This is arbitrary -- name it what you want.
 * Beneath that and indented, a section called `triggers:`. This represents the game output you want the trigger to look for and then take action.
 * Beneath that and indented, a section called `responses:`. When Lich sees the output you defined in the `triggers` section, it will process these trigger responses.
 
@@ -18,11 +19,12 @@ Let's look at an extremely simple trigger.
 # LICH TRIGGERS
 # Yaml for Lich-based triggers
 
-wave_hello:
-  triggers:
-    - Bobafett just arrived
-  responses:
-    - wave Bobafett
+lich_triggers:
+  wave_hello:
+    triggers:
+      - Bobafett just arrived
+    responses:
+      - wave Bobafett
 ```
 This trigger recognizes when a character named Bobafett enters the room, and it waves to them. What's happening behind the scenes is that Lich is watching all game output lines for `Bobafett just arrived`. When it sees that, it takes the action you've defined in `responses` and it will send `wave Bobafett` as a game input command.
 
@@ -32,24 +34,26 @@ Within a single trigger name, you can specify multiple triggers and multiple res
 # LICH TRIGGERS
 # Yaml for Lich-based triggers
 
-wave_hello:
-  triggers:
-    - Bobafett just arrived
-    - Hansolo just arrived
-  responses:
-    - wave
+lich_triggers:
+  wave_hello:
+    triggers:
+      - Bobafett just arrived
+      - Hansolo just arrived
+    responses:
+      - wave
 ```
 Here we've specified two different triggers, and modified our response slightly. If Lich sees game output of _either_ `Bobafett just arrived` OR `Hansolo just arrived`, it will trigger a response of game input `wave`.
 ```yaml
 # LICH TRIGGERS
 # Yaml for Lich-based triggers
 
-wave_hello:
-  triggers:
-    - Bobafett just arrived
-  responses:
-    - wave Bobafett
-    - kick Bobafett
+lich_triggers:
+  wave_hello:
+    triggers:
+      - Bobafett just arrived
+    responses:
+      - wave Bobafett
+      - kick Bobafett
 ```
 Here we've specified a single trigger but two responses. If Lich sees Bobafett enter the room, it will send the two responses as game commands one right after the other: `wave Bobafett` and `kick Bobafett`.
 
