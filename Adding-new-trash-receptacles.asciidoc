@@ -24,7 +24,7 @@ We use _DRC.get_noun_ to get the noun of the receptacle (in this case, it's the 
 
 The noun according to lich is "tangle" which is what we append to https://github.com/rpherbig/dr-scripts/blob/5f726a64bc1653ba98e35287c942760e2a061950/common-items.lic#L13[@@trash_storage] in https://github.com/rpherbig/dr-scripts/blob/master/common-items.lic[common-items.lic]
 
-In this case, we don't actually use "tangle" in game, the in-game noun is "gap, hence we need to create a special case to map the "tangle" to "gap".
+In this case, we don't actually use "tangle" in game, the in-game noun is "gap", hence we need to create a special case to map the "tangle" to "gap".
 
 Note I opted to make it a "dark gap" which works in game, and is more specific than plain "gap". Try to always use adjective+noun when possible.
 ----
