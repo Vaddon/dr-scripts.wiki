@@ -1,0 +1,41 @@
+==== Do I need to add a trash receptacle?
+====== Yes if
+----
+   >;eq DRCI.dispose_trash("rock")
+   You drop a rock.
+----
+====== No if
+---- 
+  >;eq DRCI.dispose_trash("rock")
+  You drop a rock in a tangle of thick roots forming a dark gap.
+----
+
+==== How to determine the noun of the receptacle as determined by lich:
+In our example room we have two objects:
+----
+  >;eq echo DRRoom.room_objs
+  [exec1: ["sprig of four-leafed clover", "tangle of thick roots forming a dark gap"]]
+----  
+We use _DRC.get_noun_ to get the noun of the receptacle (in this case, it's the "tangle of thick roots forming a dark gap")
+----
+  >;eq echo DRRoom.room_objs.reject { |obj| obj =~ /azure \w+ tree/ }.map { |long_name| DRC.get_noun(long_name) }
+  [exec1: ["sprig", "tangle"]]
+----
+
+The noun according to lich is "tangle" which is what we append to https://github.com/rpherbig/dr-scripts/blob/5f726a64bc1653ba98e35287c942760e2a061950/common-items.lic#L13[@@trash_storage] in https://github.com/rpherbig/dr-scripts/blob/master/common-items.lic[common-items.lic]
+
+In this case, we don't actually use "tangle" in game, the in-game noun is "gap, hence we need to create a special case to map the "tangle" to "gap".
+
+Note I opted to make it a "dark gap" which works in game, and is more specific than plain "gap". Try to always use adjective+noun when possible.
+----
+>put my rock in tangle
+What were you referring to?
+>put my rock in dark gap
+You drop a rock in a tangle of thick roots forming a dark gap.
+----
+In the https://github.com/rpherbig/dr-scripts/blob/5f726a64bc1653ba98e35287c942760e2a061950/common-items.lic#L342[DRCI.dispose_trash] method, we need to add an `elsif` for this
+---
+      elsif trashcan == 'tangle'
+        trashcan = 'dark gap' if DRRoom.room_objs.include?('tangle of thick roots forming a dark gap')
+---
+If by contrast, "put my rock in tangle" we wouldn't need this special case, and just appending the noun to @@trash_storage would have sufficed.
