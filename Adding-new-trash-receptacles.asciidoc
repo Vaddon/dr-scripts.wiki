@@ -34,8 +34,8 @@ What were you referring to?
 You drop a rock in a tangle of thick roots forming a dark gap.
 ----
 In the https://github.com/rpherbig/dr-scripts/blob/5f726a64bc1653ba98e35287c942760e2a061950/common-items.lic#L342[DRCI.dispose_trash] method, we need to add an `elsif` for this
----
+----
       elsif trashcan == 'tangle'
         trashcan = 'dark gap' if DRRoom.room_objs.include?('tangle of thick roots forming a dark gap')
----
+----
 If by contrast, "put my rock in tangle" we wouldn't need this special case, and just appending the noun to @@trash_storage would have sufficed.
