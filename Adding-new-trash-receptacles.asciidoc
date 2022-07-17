@@ -38,7 +38,7 @@ In the https://github.com/rpherbig/dr-scripts/blob/5f726a64bc1653ba98e35287c9427
       elsif trashcan == 'tangle'
         trashcan = 'dark gap' if DRRoom.room_objs.include?('tangle of thick roots forming a dark gap')
 ----
-If by contrast, "put my rock in tangle" we wouldn't need this special case, and just appending the noun to `@@trash_storage` would have sufficed.
+If by contrast, "put my rock in tangle" worked, we wouldn't need this special case, and just appending "tangle" to `@@trash_storage` would have sufficed.
 
 ==== Two example PRs for adding receptacles.
 https://github.com/rpherbig/dr-scripts/pull/5919[PR#5919] Which has the example used above.
