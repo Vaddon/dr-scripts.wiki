@@ -352,7 +352,7 @@ crafting_training_spells:
 ```
 
 **Advanced options:**  None of these are required for basic training.
-```  
+```yaml
 # Workorder settings
 
 # Setting to force workorders to heal if true. 
@@ -361,7 +361,7 @@ workorders_force_heal: false
 
 # Difficulty of orders to ask for
 # Can also be a hash for multiple disciplines.
-```yaml
+
 workorder_diff: challenging
 ```
 
