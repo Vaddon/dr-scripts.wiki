@@ -2,7 +2,7 @@
 Training any of the crafts can be achieved with lich through workorders.lic or craft.lic.  In most cases craft.lic is more time effective but will cost coin where workorders.lic will receive a small payment for turning in completed workorders to the various society masters.  Other crafting scripts exist but they are more for making specific items than everyday training.
 
 To train with craft, you can use ;craft <skill> in a before/after or simply omit the train_workorders discipline.
-```
+```yaml
 hunting_info:
 - :zone:
   - young_blue_dappled_prereni
@@ -14,7 +14,7 @@ hunting_info:
 ```
 
 To train with workorders, you need to specify each discipline.  Below are the recommended (i.e. easiest and best supported) options.  It is also suggested that you do not learn any techniques at early ranks to ensure there are viable workorder recipes to accept.  Many items with unwieldy materials are not supported for workorders.  For this reason, weaponsmithing, tinkering, and carving in particular are not suggested for training purposes.
-```
+```yaml
 crossing_training:
 - Engineering
 - Forging
@@ -36,7 +36,7 @@ train_workorders:
 **Logbook:** If you are using workorders you additionally need a logbook such as `an engineering work order logbook`.  There will be one for each skill.  Remember to RUB it to make it yours.
 
 **Container:**  You will need to specify where to keep/get your crafting supplies otherwise the system defaults to backpack.  Additionally clerics may find it useful to list crafting items in contain due to interference between holy oil and forging oil.
-```
+```yaml
 crafting_container: backpack
 
 # list of items to only grab from crafting_container, aka - oil for forging
@@ -47,7 +47,7 @@ crafting_items_in_container:
 **Crafting Rooms:**  If you have all the tools required for your chosen skill, it is highly advisable to set crafting rooms to free up public rooms for those less fortunate and potential avoid those of stick-fingered persuasions.  The only two exceptions are forging for obvious reasons and enchanting if you don't have your own brazier.  (_Getting your own brazier is enormously helpful._)  It is also possible to use anchors to make it easy to update all the rooms with one edit. 
 
 Do not set your safe_room to somewhere with heavy traffic.  It is very bad manners to craft spam a room while people are trying to socialize. 
-```
+```yaml
 safe_room: &safe_room 8250
 engineering_room: *safe_room
 outfitting_room: *safe_room
@@ -184,7 +184,7 @@ workorder_recipes:
 ```
 
 **Engineering:**  Engineering is both practical and well supported.  Shaping is the preferred discipline due to tinkering requiring a long list tools or materials and carving requires heavy stones.  If you really must use tinkering or carving, visit [base.yaml](https://github.com/rpherbig/dr-scripts/blob/134f3e6f4ee5bc6837f9e5c427aa7d9110bb5615/profiles/base.yaml) and search for tinkering_tools or carving_tools for the list additional items required.
-```
+```yaml
 shaping_tools:
 - carving knife
 - shaper
@@ -194,7 +194,7 @@ shaping_tools:
 ```
 
 **Forging:**  Forging is by far the most restrictive of all crafts as it is time consuming and limited to locations with forges and/or crucibles.  Blacksmithing is the preferred discipline for workorders because of the simplicity of the items.  Weaponsmithing requires more parts and large quantities of metal.  Armorsmithing is not supported.  These tools are also large and heavy.
-```
+```yaml
 forging_tools:
 - diagonal-peen hammer    #many weapons are also hammers so be very specific on the adjective
 - tong 
@@ -203,7 +203,7 @@ forging_tools:
 ```
 
 **Remedies:**  Remedies are the blacksheep of the lich crafting family.  They are supported but minimally so.  Only recipes with ingredients that can be bought will be made.  _(There are plans to update but it is a complicated project.)_
-```
+```yaml
 alchemy_tools:
 - mortar
 - pestle
@@ -216,7 +216,7 @@ alchemy_tools:
 
 For your first time use, be sure to ``study rod`` which tells you how much potency it can be set to. Followed by ``adjust rod to <max number from study>`` followed by ``turn rod``
 
-```
+```yaml
 >study my rod
 This appears to be a tool used with enchanting.  A loose ring fitted around the handle indicates the device's charge level, and allows for adjusting it up or down.
 You think the device's charge level may be adjusted by ADJUST ROD TO a number between one and one hundred.
@@ -233,7 +233,7 @@ Roundtime: 9 sec.
 ```
 Set up your yaml. It is much easier to get this going by buying crafted items from another player for the below.
 
-```
+```yaml
 train_workorders:
 - Artificing
 
@@ -247,7 +247,7 @@ enchanting_tools:
 If your yaml looks like the above, and you have the equipment (replacing with the items in your inventory...) and you have adjusted/turned your rod. You are now ready to run ``;workorders artificing`` I recommend watching it go the first time to catch any errors.
 
 **Toolbelts:**  Toolbelts are also supported.  This setup is **in addition to** the the lists above.  These settings let various scripts know how to find and repair the tools, not actually use them.
-```
+```yaml
 forging_belt:
   name: blacksmithing toolbelt
   items:
@@ -288,7 +288,7 @@ enchanting_belt:
 ```
 
 **Tool Repair:**  If you are using workorders, tools will be repaired at the end of every order.  If you are using craft, you are responsible for your own repairs.  The easiest way to accomplish this is to add them to your gear: list with the rest of your armor and weapons to be repaired by the appropriate leather or metal repairman.  If using toolbelts, be sure to list the `:tie_to:` belt.
-```
+```yaml
 - :name: needles
   :adjective: knitting
   :is_leather: false
@@ -299,7 +299,7 @@ enchanting_belt:
 ```
 
 **Crafting Buffs:**  To put up buffs before each order, you will need to use [waggle sets.](https://github.com/rpherbig/dr-scripts/wiki/Waggle-Sets).  
-```
+```yaml
 waggle_sets:
   sew:
     Platinum Hands of Kertigen:
@@ -335,7 +335,8 @@ waggle_sets:
 ```
 
 **Training Magic While Crafting:**  Training magics between crafting activities is possible using high prepare amounts. _Do not add `cambrinth:` charges because using harnesss or cambrinth will cause interference._  These spells are used in other scripts where possible, most notably during outdoorsmanship.
-```
+
+```yaml
 crafting_training_spells:
   Utility:
     abbrev: GAF
@@ -358,22 +359,22 @@ crafting_training_spells:
 # Setting to force workorders to heal if true. 
 # Twitching, bleeders, and other wounds cause you not to untie from belts.
 workorders_force_heal: false
-
-# Difficulty of orders to ask for
-# Can also be a hash for multiple disciplines.
-
-workorder_diff: challenging
 ```
 
-or
-
 ```yaml
+# Difficulty of orders to ask for
+
+workorder_diff: challenging
+
+# Can also be a hash for multiple disciplines.
+
 workorder_diff:
   tailoring: hard
   blacksmithing: hard
   shaping: hard
 ```
 
+```yaml
 # Only accept orders asking for between min and max number of items.
 workorder_min_items: 2
 workorder_max_items: 3
