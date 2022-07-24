@@ -360,8 +360,19 @@ crafting_training_spells:
 workorders_force_heal: false
 
 # Difficulty of orders to ask for
-# Can also be a hash for multiple disciplines.  See Dartellum-setup for example
+# Can also be a hash for multiple disciplines.
+```yaml
 workorder_diff: challenging
+```
+
+or
+
+```yaml
+workorder_diff:
+  tailoring: hard
+  blacksmithing: hard
+  shaping: hard
+```
 
 # Only accept orders asking for between min and max number of items.
 workorder_min_items: 2
