@@ -101,9 +101,25 @@ You are aging at a normal rate for an Elf.
 [trigger-watcher]>say I am one hundred twenty-seven
 You say, "I am one hundred twenty-seven."
 ```
+NOTE: If you're using regex substitution, use only a single trigger line.
+
 To use UserVar substitutions, use the same `$` character and reference the UserVar by its name. The first character in a UserVar cannot be a number. Otherwise, no limitations on the name.
 
-NOTE: If you're using regex substitution, use only a single trigger line.
+```yaml
+lich_triggers:
+  uservar_test:
+    triggers:
+      - What are your friend's names?
+    responses:
+      - say My friends are $friends # friends is a UserVar
+```
+```
+Dilbert asks, "What are your friend's names?"
+>
+[trigger-watcher]>say My friends are ["Nelis", "Abalachre", "Maxlade", "Mahtra", "Taheton", "Kvofe"]
+You say, "My friends are ["Bob", "Bill", "Bernie", "Beatrice"]."
+```
+
 
 
 
