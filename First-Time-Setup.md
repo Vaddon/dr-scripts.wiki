@@ -4,7 +4,7 @@
   * download [Ruby4Lich5.exe](https://github.com/elanthia-online/lich-5/releases/latest) from github
   * Run the installer you just downloaded (new lich5 folder should be placed on your desktop)
   * Move your lich5 folder from your desktop.
-    - Cut, then Navigate to c:\ruby4lich5\ and paste your lich5 folder.
+    - Cut your folder, then Navigate to c:\ruby4lich5\ and paste your lich5 folder.
   * Log into DR using the lich launcher (double click the lich.rbw in the lich5 folder, a connection window will pop up for you to input your account info. You can make a shortcut to lich.rbw on your desktop if you want to.)
     - Wait until it's all done.  It will say "All Done!" in your in-game window when it's finished.
   * Log out and then Log back into game - Done.
