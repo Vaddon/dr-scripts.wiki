@@ -32,3 +32,4 @@
 * [If you're migrating from Lich 4 click here](https://github.com/rpherbig/dr-scripts/wiki/Migrating-from-Lich-4)
 * [OSX instructions](https://github.com/rpherbig/dr-scripts/wiki/Lich-5-for-Mac-OSX)
 * [If you're a genie user...](https://github.com/rpherbig/dr-scripts/wiki/Genie)
+* [If you want to use Frostbite...](https://github.com/rpherbig/dr-scripts/wiki/Frostbite)
