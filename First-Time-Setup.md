@@ -7,8 +7,8 @@
   * Run the installer you just downloaded (new lich5 folder should be placed on your desktop)
   * Move your lich5 folder from your desktop.
     - Cut your folder, then Navigate to c:\ruby4lich5\ and paste your lich5 folder.
-  * Log into DR using the lich launcher (double click the lich.rbw in the lich5 folder, a connection window should pop up for you to input your account info. You can make a shortcut to lich.rbw on your desktop if you want.)
-    - In the popup window, input your account name and password. Choose your desired client (if you're using genie/frostbite/profanity, it doesn't matter wiz or wrayth.) and make sure you tick "Save this info for quick game entry"
+  * Log into DR using the lich launcher (double click the lich.rbw in the lich5 folder, ![a connection window](https://user-images.githubusercontent.com/93822896/183578516-fa259c66-d070-401e-ac1e-f66ffe90952a.jpg) should pop up for you to input your account info. You can make a shortcut to lich.rbw on your desktop if you want.)
+    - In the popup window, ![input your account name and password.](https://user-images.githubusercontent.com/93822896/183577984-531a5709-abf5-4e1c-aaf8-2317e01a4659.jpg)Choose your desired client (if you're using genie/frostbite/profanity, it doesn't matter wiz or wrayth.) and make sure you tick "Save this info for quick game entry"
     - If you're using wrayth/wizard, your FE should launch when you click Play, and several automated steps will happen the first time to install DR scripts.
     - Wait until it's all done.  It will say "All Done!" in your in-game window when it's finished.
   * Log out and then Log back into game - Done.
