@@ -6,9 +6,11 @@ While looking through example YAMLs in the Lich profile directory (or in the [pr
 **N.B.** This document assumes a certain level of game knowledge. If you have questions pertaining to the game itself, please see [Elanthipedia](https://elanthipedia.play.net/Main_Page) and specifically the [new player guide](https://elanthipedia.play.net/Category:New_player_guides) for your chosen guild.
 
 ### Before we continue...
-Due to the formatting requirements articulated in the next section, you will likely require a more robust and YAML-friendly text editor over Notepad or Microsoft Word. A large portion of the Lich community uses [Notepad++](https://notepad-plus-plus.org/) or [Sublime](https://www.sublimetext.com/).
+Due to the formatting requirements articulated in the next section, you will likely require a more robust and YAML-friendly text editor over Notepad or Microsoft Word. Unless you are at least a hobby programmer with your own preference in code editors, we highly recommend [Visual Studio Code](https://code.visualstudio.com/) along with installing the [Red Hat YAML Plugin](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml).
 
-You will need to know [how to convert spaces to tabs in Notepad++](https://stackoverflow.com/questions/455037/convert-tabs-to-spaces-in-notepad) or [how to convert spaces to tabs in Sublime](https://css-tricks.com/changing-spaces-tabs-sublime-text/).
+Building a YAML file is one of the larger barriers to entry for new users of Lich, and like all computer code, proper formatting, including spacing and indentation, is absolutely critical to the proper functioning of the YAML. Visual Studio Code, with the specified plugin, will set you up for success by visually identifying many common formatting errors within the file.
+
+Within Visual Studio Code, we also recommend you convert tabs to two spaces. In VSC go to File -> Preferences -> Settings. A window will come up. In the search bar, search for `Tab Size`, then specify `2` in the box, so all tab indentations equal 2 spaces.
 
 ### YAML Format
 YAML files begin with the document header: \-\-\- (three dashes, no spaces, on their own line).
