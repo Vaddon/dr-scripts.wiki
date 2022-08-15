@@ -26,6 +26,7 @@ Using Lich is composed of three primary components: Installation, building your 
 * Have you run the script with the built-in `help` argument to try to understand how to use it? Example: `;alchemy help`
 
 ## Getting Help
+If you've done all of the above and need help:
 * Head over to the [Lich Discord](https://discord.gg/QD5HVYyQ)
 * Choose the appropriate channel. `#installation` is good for installation support. `#yaml-not-yml` is good for YAML support. `#general` is good for general Lich support.
 * If you are ready to ask a question, please be available for a reasonable period of time if a developer begins providing support. If you post a question and disappear, it's frustrating for those who are helping.
