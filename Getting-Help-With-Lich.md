@@ -2,6 +2,7 @@ The Lich Discord is our primary means of connecting with Lich users for support:
 
 Lich has a team of developers that give freely of their time for support. Note: no one gets paid to develop Lich. Those who help do so out of the kindness of their hearts. We ask you to keep that in mind and, before requesting support, we want you to have read the documentation, tried to figure it out yourself, and then, if you still need help, to ask for help in a certain way that allows the developers to diagnose your issue and give proper guidance.
 
+***NOTE: Do NOT start Direct Messaging the developers looking for help. Remember, our devs don't get paid to do this, and regularly get spammed with DMs requesting support. Further, asking for, and receiving help, in a public channel, allows more eyes on the issue as well as helps other new users understand what problems can arise and how they can be solved.***
 
 ## Before Asking for Help
 Using Lich is composed of three primary components: Installation, building your YAML(s), and running scripts. Before asking for help, make sure you've done the following:
@@ -28,10 +29,9 @@ Using Lich is composed of three primary components: Installation, building your 
 * Head over to the [Lich Discord](https://discord.gg/QD5HVYyQ)
 * Choose the appropriate channel. `#installation` is good for installation support. `#yaml-not-yml` is good for YAML support. `#general` is good for general Lich support.
 * If you are ready to ask a question, please be available for a reasonable period of time if a developer begins providing support. If you post a question and disappear, it's frustrating for those who are helping.
-* ***NOTE: Do NOT start Direct Messaging the developers looking for help. Remember, our devs don't get paid to do this, and regularly get spammed with DMs requesting support. Further, asking for, and receiving help, in a public channel, allows more eyes on the issue as well as helps other new users understand what problems can arise and how they can be solved.***
 
 **What We Need to Help You**
-* We need a clear and detailed description of what is going wrong. What, in your opinion, went wrong? What were you doing when it happened? In what way was it different than what you expected should happen?
+* We need a clear and detailed description of what is going wrong. What, in your opinion, went wrong? What were you doing when it happened? What script or scripts were you running? In what way was the behavior different than what you expected should happen?
     - This is a poor description: _"Lich isn't working, can anyone help?"_
     - This is also a poor description: _"Does anyone know why Lich keeps backfiring my spell casts?"_
     - This is a good description: _"I'm a new user and attempting to use the `;buff` script. I've reviewed the YAML samples and believe I'm specifying cambrinth use correctly in my YAML. `;buff` completes the casting but is not utilizing my cambrinth. I'm ready with a YAML snippet and a log of the issue."_
