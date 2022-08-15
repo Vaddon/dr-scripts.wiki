@@ -2,9 +2,10 @@ The Lich Discord is our primary means of connecting with Lich users for support:
 
 Lich has a team of developers that give freely of their time for support. Note: no one gets paid to develop Lich. Those who help do so out of the kindness of their hearts. We ask you to keep that in mind and, before requesting support, we want you to have read the documentation, tried to figure it out yourself, and then, if you still need help, to ask for help in a certain way that allows the developers to diagnose your issue and give proper guidance.
 
-Using Lich is composed of three primary components: Installation, building your YAML(s), and running scripts. Before asking for help, make sure you've done the following:
 
 ## Before Asking for Help
+Using Lich is composed of three primary components: Installation, building your YAML(s), and running scripts. Before asking for help, make sure you've done the following:
+
 **Installation**
 * Have you read the [First Time Setup Instructions](https://github.com/rpherbig/dr-scripts/wiki/First-Time-Setup) (don't skip steps!)?
 * If you're migrating from Lich4 to Lich5, have you read the [migration instructions](https://github.com/rpherbig/dr-scripts/wiki/Migrating-from-Lich-4)?
