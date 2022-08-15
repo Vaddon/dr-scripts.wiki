@@ -12,12 +12,12 @@ Using Lich is composed of three primary components: Installation, building your 
 
 **Building Your YAML(s)**
 * Have you read the complete series of [YAML Guides](https://github.com/rpherbig/dr-scripts/wiki#yamls-and-guides)?
-* Are you using Visual Studio Code with the Red Hat YAML plugin to [edit your YAML](https://github.com/rpherbig/dr-scripts/wiki/YAML-Basics:-Part-1#before-we-continue)?
+* Are you using [Visual Studio Code with the Red Hat YAML Plugin](https://github.com/rpherbig/dr-scripts/wiki/YAML-Basics:-Part-1#before-we-continue) to edit your YAML?
 * Are you starting _small_ with your YAML? If you've been given a complex YAML by another user, _they_ should support your use of it. It is highly recommended that you build your YAML yourself, and start small by getting a few scripts working.
 * Have you looked at the [guild YAML samples](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples)?
 * Have you reviewed the pinned messages in the Discord `#yaml-not-yml` channel?
 * Does your YAML `;validate`? Run `;validate` in game and review the output for errors.
-* Have you run your YAML file through a [validator](http://yaml-online-parser.appspot.com/)?
+* Have you run your YAML file through an online [validator](http://yaml-online-parser.appspot.com/)?
 
 **Running Scripts**
 * Have you read the [DR-Scripts tutorials](https://github.com/rpherbig/dr-scripts/wiki#tutorials-for-dr-scripts-scripts)?
