@@ -22,6 +22,7 @@ Using Lich is composed of three primary components: Installation, building your 
 **Running Scripts**
 * Have you read the [DR-Scripts tutorials](https://github.com/rpherbig/dr-scripts/wiki#tutorials-for-dr-scripts-scripts)?
 * Have you looked for help information for a specific script on [Elanthipedia](https://elanthipedia.play.net/Lich_script_repository) (be sure to click expand)?
+* Have you run the script with the built-in `help` argument to try to understand how to use it? Example: `;alchemy help`
 
 ## Getting Help
 * Head over to the [Lich Discord](https://discord.gg/QD5HVYyQ)
