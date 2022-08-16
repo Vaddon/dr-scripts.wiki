@@ -58,37 +58,47 @@ enchanting_room: *safe_room
 **Outfitting:**  Outfitting is arguably the easiest to train from 0 to around 450 because it can be done with only knitting needles and yarn.  After that you will need the optional tools listed in your -setup.yaml that are commented out below.
 ```yaml
 outfitting_tools:
-- knitting needle
-#- sewing needle
-#- slickstone
-#- yardstick
-#- scissor
-#- stamp
+  - knitting needles
+  - slender awl
+  - polished slickstone
+  - clockwork scissors
+  - sewing needles
+  - detailed yardstick
 
 
 workorder_recipes:
-  #adding this list to your -setup.yaml file ensures you only accept knitting orders.
   tailoring:
+    #T1 - Fabric Specialization, Threadcraft Theory, and Weaving Acumen
     - a knitted ankleband
+    - some knitted socks
     - a knitted armband
-    - a knitted blanket
-    - a knitted cloak
-    - a knitted hat
-    - a knitted headband
-    - a knitted hood
     - a knitted napkin
+    #T2
+    - some knitted mittens
+    - a knitted headband
+    #T3
+    - some knitted slippers
     - a knitted scarf
+    - a knitted hat
+    - some knitted booties
+    - a knitted hood
+    #T4
+    - a knitted towel
+    - some knitted legwarmers
+    - some knitted gloves
     - a knitted shirt
     - a knitted skirt
+    #T5
     - a knitted sweater
-    - a knitted towel
-    - some knitted booties
-    - some knitted gloves
     - some knitted hose
-    - some knitted legwarmers
-    - some knitted mittens
-    - some knitted slippers
-    - some knitted socks
+    #T6
+    - a knitted cloak
+    #T7
+    - a knitted blanket
+    #T8 - Leather Decorative Wear Design
+    - a small cloth rucksack
+    #T10 - Leather Decorative Wear Design
+    - a cloth rucksack
 
   shaping:
     #T1 - No additions, Decorative wood Shaping
@@ -122,25 +132,30 @@ workorder_recipes:
     - a wood haircomb
 
   artificing:
-    # Also learn Artificer Specialization 
-    #T1 - Basic Artificing Principles
-    - radiant trinket 
-    #T2 - Basic Artificing Principles
-    - flash trinket 
-    #T3 - Basic Artificing Principles
-    - wind trinket  
-    #T4 - Basic Artificing Principles
-    - earth trinket 
-    #T5 - Advanced Runestone Creation
-    - manifest force runestone  
-    #T6 - Advanced Runestone Creation
-    - strange arrow runestone 
-    #T7 - Advanced Runestone Creation
-    - gauge flow runestone  
-    #T8 - Basic Runestone Creation
-    - dispel runestone  
-    #T9 - Advanced Runestone Creation
-    - lay ward runestone  
+    # Also learn Artificer Specialization
+    # T1 - Basic Artificing Principles
+    - radiant trinket
+    # T2 - Basic Artificing Principles
+    - flash trinket
+    - mana trinket
+    # T3 - Basic Artificing Principles
+    - wind trinket
+    # Basic Runestone Creation
+    - seal cambrinth runestone
+    # T4 - Basic Artificing Principles
+    - earth trinket
+    # Basic Runestone Creation
+    - burden runestone
+    # T5 - Advanced Runestone Creation
+    - manifest force runestone
+    # T6 - Advanced Runestone Creation
+    - strange arrow runestone
+    # T7 - Advanced Runestone Creation
+    - gauge flow runestone
+    # T8 - Basic Runestone Creation
+    - dispel runestone
+    # T9 - Advanced Runestone Creation
+    - lay ward runestone
 
   blacksmithing:
     #T1 - No additions
@@ -248,43 +263,58 @@ If your yaml looks like the above, and you have the equipment (replacing with th
 
 **Toolbelts:**  Toolbelts are also supported.  This setup is **in addition to** the the lists above.  These settings let various scripts know how to find and repair the tools, not actually use them.
 ```yaml
-forging_belt:
-  name: blacksmithing toolbelt
-  items:
-    - bellows
-    - diagonal-peen hammer
-    - shovel
-    - tongs
 engineering_belt:
-  name: shaper toolbelt
+  name: odaj
   items:
-    - carving knife
-    - shaper
-    - drawknife
-    - rasp
-outfitting_belt:
-  name: tailor toolbelt
+  - carving knife
+  - jagged shaper
+  - sharpened drawknife
+  - tapered rasp
+
+shaping_tools:
+  - carving knife
+  - jagged shaper
+  - sharpened drawknife
+  - tapered rasp
+
+forging_belt:
+  name: odaj
   items:
-    - knitting needle
-    #- sewing needle
-    #- slickstone
-    #- yardstick
-    #- scissor
-alchemy_belt:
-  name: alchemist belt
-  items:
-    - mortar
-    - pestle
-    - bowl
-    - mixing stick
-    - sieve
+  - stirring rod
+  - clockwork tongs
+  - wide shovel
+  - bellows
+  - pliers
+
+forging_tools:
+  - stirring rod
+  - clockwork tongs
+  - wide shovel
+  - bellows
+  - pliers
+  - silversteel mallet
+
+alchemy_tools:
+  - mixing stick
+  - mortar
+  - grooved pestle
+  - wire sieve
+  - bowl
+  - clockwork scissors
+
 enchanting_belt:
-    name: enchant toolbelt
+  name: enchanter's.toolbelt
   items:
-    - burin
-    - fey-bone rod
-    - loop
-    #- brazier
+  - brazier
+  - augmenting loop
+  - precise burin
+  - imbuement rod
+
+enchanting_tools:
+  - brazier
+  - augmenting loop
+  - precise burin
+  - imbuement rod
 ```
 
 **Tool Repair:**  If you are using workorders, tools will be repaired at the end of every order.  If you are using craft, you are responsible for your own repairs.  The easiest way to accomplish this is to add them to your gear: list with the rest of your armor and weapons to be repaired by the appropriate leather or metal repairman.  If using toolbelts, be sure to list the `:tie_to:` belt.
