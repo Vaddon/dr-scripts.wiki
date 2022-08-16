@@ -95,10 +95,14 @@ workorder_recipes:
     - a knitted cloak
     #T7
     - a knitted blanket
-    #T8 - Leather Decorative Wear Design
+    #T8 - Knitted Fabric Design
     - a small cloth rucksack
-    #T10 - Leather Decorative Wear Design
-    - a cloth rucksack
+    #T10 - Knitted Fabric Design
+    - cloth mining belt
+    #T11 - Cloth Container Design
+    - cloth survival belt
+    #T12 - Cloth Container Design
+    - cloth artisan's belt
 
   shaping:
     #T1 - No additions, Decorative wood Shaping
