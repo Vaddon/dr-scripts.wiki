@@ -31,6 +31,10 @@ DR-Scripts uses YAML files for customizing the scripts to your character. Start 
 
 [[Waggle Sets]] - in depth on using Waggle Sets for the `buff` script
 
+## Getting Help With Lich
+
+Read [this FIRST](https://github.com/rpherbig/dr-scripts/wiki/Getting-Help-With-Lich) before asking for help in Discord.
+
 ## Tutorials for DR-Scripts scripts
 [[DR-Scripts Tutorials]] - player written guides for using and making the most out of the Dependency suite's scripts
 
