@@ -67,6 +67,7 @@ outfitting_tools:
 
 
 workorder_recipes:
+  # Tailoring List
   tailoring:
     #T1 - Fabric Specialization, Threadcraft Theory, and Weaving Acumen
     - a knitted ankleband
@@ -103,7 +104,7 @@ workorder_recipes:
     - cloth survival belt
     #T12 - Cloth Container Design
     - cloth artisan's belt
-
+  # Shaping list
   shaping:
     #T1 - No additions, Decorative wood Shaping
     - a wood band
@@ -134,7 +135,7 @@ workorder_recipes:
     - a wood comb
     #T11 - Master Instructions, Exotic Wood Adornments
     - a wood haircomb
-
+  # artificing list
   artificing:
     # Also learn Artificer Specialization
     # T1 - Basic Artificing Principles
@@ -160,7 +161,7 @@ workorder_recipes:
     - dispel runestone
     # T9 - Advanced Runestone Creation
     - lay ward runestone
-
+  # blacksmithing list
   blacksmithing:
     #T1 - No additions
     - shallow metal cup
