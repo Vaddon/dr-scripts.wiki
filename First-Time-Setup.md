@@ -1,4 +1,4 @@
-### **Before proceeding to install lich, please ensure you have a working method to get into the game. Be it genie, or Wrayth, please do not proceed to use lich prior to being able to get in game with either client without lich.**
+### **Before proceeding to install Lich, please ensure you have a working method to get into the game. Be it Genie, Frostbite, Wrayth or whatever your FE of choice may be, please do not proceed to use Lich prior to being able to get in game using your client without Lich.**
 
 ## New installs on Windows
 
