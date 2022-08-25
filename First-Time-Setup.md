@@ -1,3 +1,5 @@
+### Before proceeding to install lich, please ensure you have a working method to get into the game. Be it genie, or Wrayth, please do not proceed to use lich prior to being able to get in game with either client.
+
 ## New installs on Windows
 
 ### If you need help with these instructions, please see us on [the lich Discord](https://discord.gg/wWC7Rv8t), in the #install channel.
