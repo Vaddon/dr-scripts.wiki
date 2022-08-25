@@ -1,4 +1,4 @@
-### Before proceeding to install lich, please ensure you have a working method to get into the game. Be it genie, or Wrayth, please do not proceed to use lich prior to being able to get in game with either client.
+### Before proceeding to install lich, please ensure you have a working method to get into the game. Be it genie, or Wrayth, please do not proceed to use lich prior to being able to get in game with either client without lich.
 
 ## New installs on Windows
 
