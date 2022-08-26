@@ -81,9 +81,9 @@ As you can see, you need a working understanding of all the scripts, what they d
 
 Most classes can train the same basic way, and there are many styles to choose from. Simple single loop Yamls like Chuno and Shagium, or much more complex like Leustyin and Sseng.
 
-**Barbarian:** [Chuno](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Barbarian/Chuno-setup.yaml), [Mozof](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Thief/Mozof-setup.yaml)  
+**Barbarian:** [Chuno](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/archived/Barbarian/Chuno-setup.yaml), [Mozof](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Barbarian/Mozof-setup.yaml)  
 **Thief:** [Moza](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Thief/Moza-setup.yaml), [Shagium](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Shagium-setup.yaml), [Foedari](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Thief/Foedari-setup.yaml)  
-**Warrior Mage:** [Leustyin](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/WarriorMage/Leustyin-setup.yaml), [Zamecki](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/WarriorMage/Zamecki-setup.yaml), [Qetu](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/WarriorMage/Qetu-setup.yaml)  
+**Warrior Mage:** [Leustyin](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/archived/WarriorMage/Leustyin-setup.yaml), [Zamecki](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/WarriorMage/Zamecki-setup.yaml), [Qetu](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/archived/WarriorMage/Qetu-setup.yaml)  
 **Moon Mage:** [Jardani](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/MoonMage/Jardani-setup.yaml)  
 **Empath:** [Rizzoli](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Rizzoli-setup.yaml), [Ssarek](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Empath/Ssarek-setup.yaml)  
 **Paladin:** [Vuulag](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Paladin/Vuulag-setup.yaml), [Valkiss](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Valkiss-setup.yaml)  
