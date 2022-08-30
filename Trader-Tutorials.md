@@ -234,3 +234,7 @@ Note that this will mean you will continue to cast this spell even if it cannot 
 
 # Running a Trader Shop
 Restocking your shop wares can be done with the `restock-shop` script.
+
+# Example MM YAMLs
+[Azad - HLC](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples/Trader/Azad-setup.yaml)  
+[Sample Profiles](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples/Trader) 
