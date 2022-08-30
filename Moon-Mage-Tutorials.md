@@ -144,3 +144,6 @@ If you do not possess the 100th circle ability yet, then you will need to stand 
 ### Above 100th circle
 The script will enter the ways from anywhere by casting grazhir. Just run the script to start walking.
 
+# Example MM YAMLs
+[Jardani - HLC](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples/MoonMage/Jardani-setup.yaml) 
+[Sample Profiles](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples/MoonMage)  
