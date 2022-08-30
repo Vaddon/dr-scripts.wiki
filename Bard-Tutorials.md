@@ -48,3 +48,6 @@ hunting_info:
   - go2 ROOMNUMBER
   - performance
 ```
+
+## Example Bard YAMLs
+[All Bard Samples](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Bard)
