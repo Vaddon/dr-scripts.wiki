@@ -100,3 +100,7 @@ zombie:
 
 You can use harvested material to heal in your safe room. The simple YAML setting `necro_safe_room_use_devour: true` enables this.
 ```
+
+# Example Necromancer YAMLs
+[Raistan- HLC](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples/Necromancer/Raistan-setup.yaml)  
+[Sample Profiles](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples/Necromancer)  
