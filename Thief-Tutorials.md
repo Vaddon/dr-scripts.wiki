@@ -121,4 +121,9 @@ buff_nonspells:
 [Moza](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Moza-setup.yaml) - 200th, very capped, uses T2  
 [Shagium](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Shagium-setup.yaml) - Slightly outdated, 165th, uses T2  
 [Foedari](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Foedari-setup.yaml) - Slightly outdated, very fresh, circle 30ish, uses T2  
-[Evissam](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Evissam-setup.yaml) - Outdated, but uses Combat-Trainer
+
+## YAML Examples
+[Moza](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Thief/Moza-setup.yaml)  
+[Shagium](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Thief/Shagium-setup.yaml)  
+[Foedari](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Thief/Foedari-setup.yaml)  
+[Sample Profiles](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Thief)
