@@ -175,3 +175,7 @@ buff_spells: &buff_spells
 > Use `priority_defense: Evasion` to help you climb easier. This is our main defense and we can buff it, the others are tertiary and are unbuffable with our base spells. You'll be surprised how much Evasion plays a part, and if focused on it, you can hunt at level with just Evasion.
 
 > Some areas which train your primary and secondary skills will not train weapons. I've had to simply neglect them at times. Once you get high enough Athletics, you can be most places quickly, greatly reducing this stalemate.
+
+# Example Empath YAMLs
+[Ssarek - Circle 200](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples/Empath/Ssarek-setup.yaml) 
+[Sample Profiles](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples/Empath)  
