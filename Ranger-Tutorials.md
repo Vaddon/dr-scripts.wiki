@@ -270,5 +270,6 @@ combat_spell_training: &cst
     symbiosis: true
     mana: 5
 ```
-### HLC YAML Examples
-[Paven](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Paven-setup.yaml): Hunting Intercessors+
+## YAML Examples
+[Paven - HLC](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Ranger/Paven-setup.yaml)  
+[Sample Profiles](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Ranger)
