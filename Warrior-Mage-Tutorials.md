@@ -131,6 +131,6 @@ crossing_training:
 - Utility
 ```
 ## Example Warrior Mage YAMLs
-[Leustyin](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Leustyin-setup.yaml)  
-[Zamecki](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Zamecki-setup.yaml)  
-[Qetu](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Qetu-setup.yaml) - A bit outdated, but may be easier to follow for newer users!
+[Zamecki](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples/WarriorMage/Zamecki-setup.yaml) 
+[Leustyin](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/WarriorMage/Leustyin-setup.yaml)  
+[All WM Samples](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/WarriorMage) - A bit outdated, but may be easier to follow for newer users!
