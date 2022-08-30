@@ -1,5 +1,5 @@
 # Combat Training
-Training a Barbarian in DR-Scripts is pretty straight forward. Train all the weapons evenly, maintain stealth training (because it's easy), and climb the ladder. For a capped Barbarian example YAML, please check out [Chuno's](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Barbarian/Chuno-setup.yaml) on the Github. 
+Training a Barbarian in DR-Scripts is pretty straight forward. Train all the weapons evenly, maintain stealth training (because it's easy), and climb the ladder.
 ## Weapons
 The biggest question to begin with is how to train your weapons. There are 3 basic options:
 1. Train all weapons in a single hunt (my personal recommendation). 
@@ -161,5 +161,5 @@ Barbarian's have a very simple skillset, and apart from hunting, take minimal sk
 
 It is imperative you train all weapons. Not doing so is a huge detriment to our guild. Lich is setup to do just that, take advantage of it. Don't be _that_ Barb!
 
-
-
+## Example Barbarian YAMLs
+[All Barb Samples](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Barbarian)
