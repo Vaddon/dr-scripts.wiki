@@ -326,5 +326,5 @@ hunting_info:
   - restock
 ```
 ## HLC YAML Examples
-[Vuulag - HLC](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Paladin/Vuulag-setup.yaml)
+[Vuulag - HLC](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Paladin/Vuulag-setup.yaml)  
 [Sample Profiles](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Paladin)
