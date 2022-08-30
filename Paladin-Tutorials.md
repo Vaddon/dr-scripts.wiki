@@ -326,5 +326,5 @@ hunting_info:
   - restock
 ```
 ## HLC YAML Examples
-[Vuulag](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Vuulag-setup.yaml): Paladin hunting Intercessors+  
-[Valkiss](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Valkiss-setup.yaml): Somewhat outdated
+[Vuulag - HLC](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Paladin/Vuulag-setup.yaml)
+[Sample Profiles](https://github.com/rpherbig/dr-scripts/blob/master/profiles/Samples/Paladin)
