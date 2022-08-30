@@ -177,5 +177,5 @@ buff_spells: &buff_spells
 > Some areas which train your primary and secondary skills will not train weapons. I've had to simply neglect them at times. Once you get high enough Athletics, you can be most places quickly, greatly reducing this stalemate.
 
 # Example Empath YAMLs
-[Ssarek - Circle 200](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples/Empath/Ssarek-setup.yaml)  
+[Rizzoli- HLC](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples/Empath/Rizzoli-setup.yaml)  
 [Sample Profiles](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples/Empath)  
