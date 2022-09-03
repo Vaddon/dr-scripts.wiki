@@ -63,17 +63,17 @@ lich_triggers:
 Here we've specified a single trigger but two responses. If Lich sees Bobafett enter the room, it will send the two responses as game commands one right after the other: `wave Bobafett` and `kick Bobafett`.
 
 ## Trigger Commands
-A set of trigger commands is provided for use by the user. These commands tell Lich to treat trigger responses in various ways. Commands are always preceded by the `=` sign, which tells Lich to run it as a trigger command. Trigger response lines must _begin_ with these commands to be properly parsed. With the exception of the `elsif/else` parts of `if` functionality, trigger commands cannot be embedded. However, since multiple trigger response lines are supported, just add additional response lines if you want to use additional trigger commands.
+A set of trigger commands is provided for use by the user. These commands tell Lich to treat trigger responses in various ways. Commands are always preceded by the `=` sign, which tells Lich to run it as a trigger command. Trigger response lines must _begin_ with these commands to be properly parsed. With the exception of the `elsif/else` parts of `if` functionality, trigger commands cannot be embedded. However, since multiple trigger response lines are supported, just add additional response lines if you want to use additional trigger commands. **NOTE: Enclose all trigger command responses in curly braces.**
 
 | Trigger Command  | Description | Example      | Notes |
 | ------------- | ------------- | ------------- | ------ |
-| `=exec`   | Execute a script.  | `=exec <script> [arguments]` | 
-| `=execw`  | Execute a script and wait to complete the script before moving on. | `=execw <script> [arguments]` |
-| `=eval`   | Evaluate as Lich/Ruby code. | `=eval DRC.message("hello")` |
+| `=exec`   | Execute a script.  | `=exec {<script> [arguments]}` | 
+| `=execw`  | Execute a script and wait to complete the script before moving on. | `=execw {<script> [arguments]}` |
+| `=eval`   | Evaluate as Lich/Ruby code. | `=eval {DRC.message("hello")}` |
 | `=uvar`   | Set or delete a Lich User Variable. | `=uvar set MyUserVariable 22`<br/>`=uvar delete MyUserVariable` | You can reference a stored user variable in your triggers via `$UserVarName`.
-| `=logf`   | Log to a file. | `=logf <filename> <text to log>` | Creates the file if it doesn't exist. Appends the data if it does. Includes a timestamp.
-| `=logw`   | Log to a window. | `=logw <windowname> <text to log>` | Creates the window if it doesn't exist. Includes a timestamp.
-| `=pause`  | Pause a specified amount of seconds. | `=pause 10` |
+| `=logf`   | Log to a file. | `=logf {<filename> <text to log>}` | Creates the file if it doesn't exist. Appends the data if it does. Includes a timestamp.
+| `=logw`   | Log to a window. | `=logw {<windowname> <text to log>}` | Creates the window if it doesn't exist. Includes a timestamp.
+| `=pause`  | Pause a specified amount of seconds. | `=pause {10}` |
 | `=if`<br/>`=elsif`<br/>`=else` | Allow if, elsif, else functionality. | `=if {3 > 2} {DRC.message("true")} =else {DRC.message("else")}` | Can have multiple actions for each `if/elsif/else`. Can have multiple `elsif`'s. Nesting of these commands not currently supported, but valid Ruby works within them. Note the use of curly brackets, which are required.
 | `=reload` | Reloads yaml trigger settings without killing the script. | `=reload` | Takes no arguments. An easy way to use this is to set up a trigger that uses this command when it sees a known phrase. Then type in game `echo <the phrase to trigger>`. Set it to an alias for even easier use.
 
@@ -101,7 +101,7 @@ You are aging at a normal rate for an Elf.
 [trigger-watcher]>say I am one hundred twenty-seven
 You say, "I am one hundred twenty-seven."
 ```
-NOTE: If you're using regex substitution, use only a single trigger line.
+NOTE: If you're using regex substitution, use only a single trigger response.
 
 To use UserVar substitutions, use the same `$` character and reference the UserVar by its name. The first character in a UserVar cannot be a number. Otherwise, no limitations on the name.
 
