@@ -70,9 +70,9 @@ A set of trigger commands is provided for use by the user. These commands tell L
 | `=exec`   | Execute a script.  | `=exec {<script> [arguments]}` | 
 | `=execw`  | Execute a script and wait to complete the script before moving on. | `=execw {<script> [arguments]}` |
 | `=eval`   | Evaluate as Lich/Ruby code. | `=eval {DRC.message("hello")}` |
-| `=uvar`   | Set or delete a Lich User Variable. | `=uvar set MyUserVariable 22`<br/>`=uvar delete MyUserVariable` | You can reference a stored user variable in your triggers via `$UserVarName`.
-| `=logf`   | Log to a file. | `=logf {<filename> <text to log>}` | Creates the file if it doesn't exist. Appends the data if it does. Includes a timestamp.
-| `=logw`   | Log to a window. | `=logw {<windowname> <text to log>}` | Creates the window if it doesn't exist. Includes a timestamp.
+| `=uvar`   | Set or delete a Lich User Variable. | `=uvar set MyUserVariable 22`<br/>`=uvar delete MyUserVariable` | You can reference a stored user variable in your triggers via `$UserVarName`. Can embed _simple_ Lich/Ruby code, enclosed in curly braces, to be evaluated before logging.
+| `=logf`   | Log to a file. | `=logf {<filename> <text to log>}` | Creates the file if it doesn't exist. Appends the data if it does. Includes a timestamp. Can embed _simple_ Lich/Ruby code, enclosed in curly braces, to be evaluated before logging.
+| `=logw`   | Log to a window. | `=logw {<windowname> <text to log>}` | Creates the window if it doesn't exist. Includes a timestamp. Can embed _simple_ Lich/Ruby code, enclosed in curly braces, to be evaluated before logging.
 | `=pause`  | Pause a specified amount of seconds. | `=pause {10}` |
 | `=if`<br/>`=elsif`<br/>`=else` | Allow if, elsif, else functionality. | `=if {3 > 2} {DRC.message("true")} =else {DRC.message("else")}` | Can have multiple actions for each `if/elsif/else`. Can have multiple `elsif`'s. Nesting of these commands not currently supported, but valid Ruby works within them. Note the use of curly brackets, which are required.
 | `=reload` | Reloads yaml trigger settings without killing the script. | `=reload` | Takes no arguments. An easy way to use this is to set up a trigger that uses this command when it sees a known phrase. Then type in game `echo <the phrase to trigger>`. Set it to an alias for even easier use.
@@ -120,7 +120,21 @@ Dilbert asks, "What are your friend's names?"
 You say, "My friends are ["Bob", "Bill", "Bernie", "Beatrice"]."
 ```
 
+## Advanced Trigger Usage
+With use of the `=eval` trigger command, as well as embedded code evaluation in trigger responses, you can structure advanced triggers. If desired, you can also specify each individual trigger to only fire if one of a list of specified scripts is running by way of a `use_with_scripts` section in the trigger.
 
+With advanced trigger responses, you will need to wrap the entire response line in quotes and then be careful about nested quotes. The use of Visual Studio code is recommended here, as it will visually color the line to let you know whether it's excepting it as a single trigger response string.
+
+The following advanced trigger example tries to teach anyone who enters the room, but only if script `afk` is running, and only if their name is included in your `UserVars.friends` user variable and only if you're currently in room 1234.
+```yaml
+teach_friends:
+    use_with_scripts:
+      - afk
+    triggers:
+      - 'Also here: (\w+)'
+    responses:
+      - '=eval {UserVars.RoomOccupants.each {|name| fput("teach #{name}") if UserVars.friends.include?(name) && Room.current.id == 1234}}'
+```
 
 
 
