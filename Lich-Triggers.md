@@ -123,9 +123,9 @@ You say, "My friends are ["Bob", "Bill", "Bernie", "Beatrice"]."
 ## Advanced Trigger Usage
 With use of the `=eval` trigger command, as well as embedded code evaluation in trigger responses, you can structure advanced triggers. If desired, you can also specify each individual trigger to only fire if one of a list of specified scripts is running by way of a `use_with_scripts` section in the trigger.
 
-With advanced trigger responses, you will need to wrap the entire response line in quotes and then be careful about nested quotes. The use of Visual Studio code is recommended here, as it will visually color the line to let you know whether it's excepting it as a single trigger response string.
+With advanced trigger responses, you will need to wrap the entire response line in quotes and then be careful about nested quotes. The use of Visual Studio code is recommended here, as it will visually color the line to let you know whether it's accepting it as a single trigger response string.
 
-The following advanced trigger example tries to teach anyone who enters the room, but only if script `afk` is running, and only if their name is included in your `UserVars.friends` user variable and only if you're currently in room 1234.
+The following advanced trigger example tries to teach anyone who enters the room, but only if script `afk` is running, and only if their name is included in your `UserVars.friends` user variable, and only if you're currently in room 1234.
 ```yaml
 teach_friends:
     use_with_scripts:
