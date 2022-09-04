@@ -70,7 +70,7 @@ A set of trigger commands is provided for use by the user. These commands tell L
 | `=exec`   | Execute a script.  | `=exec {<script> [arguments]}` | 
 | `=execw`  | Execute a script and wait to complete the script before moving on. | `=execw {<script> [arguments]}` |
 | `=eval`   | Evaluate as Lich/Ruby code. | `=eval {DRC.message("hello")}` |
-| `=uvar`   | Set or delete a Lich User Variable. | `=uvar set MyUserVariable 22`<br/>`=uvar delete MyUserVariable` | You can reference a stored user variable in your triggers via `$UserVarName`. Can embed _simple_ Lich/Ruby code, enclosed in curly braces, to be evaluated before logging.
+| `=uvar`   | Set or delete a Lich User Variable. | `=uvar set MyUserVariable 22`<br/>`=uvar delete MyUserVariable` | You can reference a stored user variable in your triggers via `$UserVarName`. Can embed _simple_ Lich/Ruby code, enclosed in curly braces to be evaluated.
 | `=logf`   | Log to a file. | `=logf {<filename> <text to log>}` | Creates the file if it doesn't exist. Appends the data if it does. Includes a timestamp. Can embed _simple_ Lich/Ruby code, enclosed in curly braces, to be evaluated before logging.
 | `=logw`   | Log to a window. | `=logw {<windowname> <text to log>}` | Creates the window if it doesn't exist. Includes a timestamp. Can embed _simple_ Lich/Ruby code, enclosed in curly braces, to be evaluated before logging.
 | `=pause`  | Pause a specified amount of seconds. | `=pause {10}` |
