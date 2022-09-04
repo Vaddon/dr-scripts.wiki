@@ -13,6 +13,7 @@ The structure of each trigger is as follows:
 * Beneath that and indented, the name of this specific trigger. This is arbitrary -- name it what you want.
 * Beneath that and indented, a section called `triggers:`. This represents the game output you want the trigger to look for and then take action.
 * Beneath that and indented, a section called `responses:`. When Lich sees the output you defined in the `triggers` section, it will process these trigger responses.
+* Optionally, a section called `use_with_scripts:` that specifies that the trigger should _only_ fire when one or more of those scripts are running.
 
 Let's look at an extremely simple trigger.
 ```yaml
