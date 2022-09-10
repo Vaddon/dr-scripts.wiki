@@ -2,7 +2,7 @@
 
 ## New installs on Windows
 
-### If you need help with these instructions, please see us on [the lich Discord](https://discord.gg/wWC7Rv8t), in the #install channel.
+### If you need help with these instructions, please see us on [the lich Discord](https://discord.gg/uxZWxuX), in the #install channel.
 
 1. Steps for new installs using Wrayth (formerly known as Stormfront)
   * download [Ruby4Lich5.exe](https://github.com/elanthia-online/lich-5/releases/latest) from github
