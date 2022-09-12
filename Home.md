@@ -3,9 +3,6 @@
 
 [What is DR-Scripts?](https://elanthipedia.play.net/Dr-scripts)
 
-### What's New with DR-Scripts!
-[What's new!](https://github.com/rpherbig/dr-scripts/wiki/dr-scripts-update-summary) - Check out what's been recently updated, added, or removed from the DR-Scripts suite. We try to update this weekly!
-
 ### Setting up DR-Scripts
 [[First Time Setup]] - step-by-step instructions for getting started with our scripts
 
