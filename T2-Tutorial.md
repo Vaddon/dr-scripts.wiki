@@ -18,7 +18,7 @@ The anatomy of T2 is fairly straight forward, it contains 4 YAML "Tags". One hea
 ***
 
 _Everything needs to be accounted for!_ 
-* Did hunting-buddy just finish!? You didn't add a go2 to your list, and now you are locksmithing, AND SITTING, in your hunting room...
+* Did hunting-buddy just finish!? You didn't add a go2 to your list, and now you are locksmithing, AND SITTING, in your hunting room... :D
 * Did you just sell all your loot and now you wanted to practice your magic, but you didn't go2 a new room, you're sitting in the bank window constantly trying to spam spells, endless loop!
 * Did you remember to go to a room to practice your magic, but failed to realize you were practicing sorcery also, and used go2 to sit in town! Now you're a heretic necromancer with SO! Good job!
 
