@@ -5,7 +5,7 @@
 ### If you need help with these instructions, please see us on [the lich Discord](https://discord.gg/uxZWxuX), in the #install channel.
 
 1. Steps for new installs using Wrayth (formerly known as Stormfront)
-  * download [Ruby4Lich5.exe](https://github.com/elanthia-online/lich-5/releases/latest) from github
+  * download [Ruby4Lich5.exe](https://github.com/elanthia-online/lich-5/releases/tag/v5.6.1) from github
   * Run the installer you just downloaded (a new lich5 folder should be placed on your desktop by the installer) (do not change any paths in the installer)
   * Move your lich5 folder from your desktop.
     - Cut your folder, then Navigate to c:\ruby4lich5\ and paste your lich5 folder.
