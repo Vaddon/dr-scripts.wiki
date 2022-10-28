@@ -25,7 +25,7 @@ If you're planning to use Wrayth, please make sure to install the [Simutronics L
     - [Log of installing lnet, and using it.](https://pastebin.com/aM6MH96t)
   * `;setupaliases` this will set up common commands that you can use, such as typing `map` to bring up narost, and `cc` to check your circle requirements 
   * If you are just coming back from a long time away, make sure monsterbold is set. run `SET MONSTERBOLD` 
-  * We have some sample config files in [Samples](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples). They're named by class, and some folks have kindly shared the yamls they use. Use named yamls with care. The Samples are very good...
+  * We have some sample config files in [Samples](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples). They're named by class, and some folks have kindly shared the yamls they use. Use named yamls with care. The Samples are very good... They are intended to be reference material, not copy/paste and things will run perfectly.
 
 3. You might want to add some scripts you download to run automatically when you log in:
     * `;e autostart('script-name')` will start it for all of your characters
