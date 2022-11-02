@@ -5,29 +5,29 @@ To train with craft, you can use ;craft <skill> in a before/after or simply omit
 ```yaml
 hunting_info:
 - :zone:
-  - young_blue_dappled_prereni
+    - young_blue_dappled_prereni
   :duration: 30
   stop_on:
-  - Brawling
+    - Brawling
   before: 
-  - craft engineering
+    - craft engineering
 ```
 
 To train with workorders, you need to specify each discipline.  Below are the recommended (i.e. easiest and best supported) options.  It is also suggested that you do not learn any techniques at early ranks to ensure there are viable workorder recipes to accept.  Many items with unwieldy materials are not supported for workorders.  For this reason, weaponsmithing, tinkering, and carving in particular are not suggested for training purposes.
 ```yaml
 crossing_training:
-- Engineering
-- Forging
-- Alchemy
-- Outfitting
-- Enchanting 
+  - Engineering
+  - Forging
+  - Alchemy
+  - Outfitting
+  - Enchanting 
 
 train_workorders:
-- Tailoring
-- Blacksmithing
-- Shaping
-- Artificing
-- Remedies
+  - Tailoring
+  - Blacksmithing
+  - Shaping
+  - Artificing
+  - Remedies
 ```
 
 ### Tools
@@ -57,179 +57,174 @@ enchanting_room: *safe_room
 
 **Outfitting:**  Outfitting is arguably the easiest to train from 0 to around 450 because it can be done with only knitting needles and yarn.  After that you will need the optional tools listed in your -setup.yaml that are commented out below.
 ```yaml
-outfitting_tools:
-  - knitting needles
-  - slender awl
-  - polished slickstone
-  - clockwork scissors
-  - sewing needles
-  - detailed yardstick
-
-
 workorder_recipes:
-  # Tailoring List
   tailoring:
-    #T1 - Fabric Specialization, Threadcraft Theory, and Weaving Acumen
+    # T1 - Fabric Specialization, Threadcraft Theory, and Weaving Acumen, Knitted Fabric Design
     - a knitted ankleband
     - some knitted socks
     - a knitted armband
     - a knitted napkin
-    #T2
+    # T2
     - some knitted mittens
     - a knitted headband
-    #T3
+    # T3
     - some knitted slippers
     - a knitted scarf
     - a knitted hat
     - some knitted booties
     - a knitted hood
-    #T4
+    # T4
     - a knitted towel
     - some knitted legwarmers
     - some knitted gloves
     - a knitted shirt
     - a knitted skirt
-    #T5
+    # T5
     - a knitted sweater
     - some knitted hose
-    #T6
+    # T6
     - a knitted cloak
-    #T7
+    # T7
     - a knitted blanket
-    #T8 - Knitted Fabric Design
+    # T8
     - a small cloth rucksack
-    #T10 - Knitted Fabric Design
-    - cloth mining belt
-    #T11 - Cloth Container Design
-    - cloth survival belt
-    #T12 - Cloth Container Design
-    - cloth artisan's belt
-  # Shaping list
+    # T9 - Cloth Accessory Design
+    - a cloth mage's robe
+    # T10 - Cloth Decorative Wear Design, Cloth Container Design
+    - a cloth rucksack
+    - a cloth mining belt
+    # T11
+    - a cloth survival belt
+    # T12
+    - a cloth artisan's belt
+
   shaping:
-    #T1 - No additions, Decorative wood Shaping
+    # T1 - Shaper Specialization, Shaper Theory, Shaper Acumen, Decorative wood Shaping
     - a wood band
     - a wood nose ring
     - a wood toe ring
-    #T2 - No additions, Decorative wood Shaping
+    # T2
     - a wood bracelet
     - a wood anklet
     - a wood pin
-    #T3 - No additions, Decorative wood Shaping
+    # T3
     - a wood cloak pin
     - a wood shallow wood cup
-    #T4 - No additions, Decorative wood Shaping
+    # T4
     - a wood amulet
     - a wood medallion
     - a pair of wood earrings
-    #T5 - No additions, Decorative wood Shaping
+    # T5
     - a wood earcuff
-    #T6 - No additions, Decorative wood Shaping
+    # T6
     - a wood belt buckle
-    #T7 - No additions, Decorative wood Shaping
+    # T7
     - a wood choker
-    #T8 - No additions, Decorative wood Shaping
+    # T8
     - an articulated wood necklace
-    #T9 - No additions, Exotic Wood Adornments
+    # T9 - Exotic Wood Adornments
     - a wood crown
-    #T10 - Master Instructions, Exotic Wood Adornments
+    # T10
     - a wood comb
-    #T11 - Master Instructions, Exotic Wood Adornments
+    # T11
     - a wood haircomb
-  # artificing list
+    # T12 
+    - an ornate wood burin
+
   artificing:
-    # Also learn Artificer Specialization
-    # T1 - Basic Artificing Principles
+    # T1 - Basic Artificing Principles, Artificer Specialization, Artificer Theory, Artificer Acumen
     - radiant trinket
-    # T2 - Basic Artificing Principles
+    # T2
     - flash trinket
     - mana trinket
-    # T3 - Basic Artificing Principles
+    # T3 - Advanced Artificing Design, Basic Runestone Creation
     - wind trinket
-    # Basic Runestone Creation
     - seal cambrinth runestone
-    # T4 - Basic Artificing Principles
+    # T4
     - earth trinket
-    # Basic Runestone Creation
     - burden runestone
     # T5 - Advanced Runestone Creation
     - manifest force runestone
-    # T6 - Advanced Runestone Creation
+    # T6
     - strange arrow runestone
-    # T7 - Advanced Runestone Creation
+    # T7
     - gauge flow runestone
-    # T8 - Basic Runestone Creation
+    # T8
     - dispel runestone
-    # T9 - Advanced Runestone Creation
+    # T9
     - lay ward runestone
-  # blacksmithing list
+
   blacksmithing:
-    #T1 - No additions
+    # T1 - Utility Forging
     - shallow metal cup
     - slender metal rod
-    #T2 - No additions
+    # T2
     - tall metal mug
     - short metal mug
-    #T3 - No additions
-    - metal scratcher
+    # T3
+    - a back scratcher
+    # T4 - Basic Outfitting Design
     - small metal flask
-    - short metal drawknife
-    - long metal drawknife
-    #T4 - No additions, Basic + Proficient Outfitting Tool Design
-    - a metal hide scraper
-    - some smooth knitting needles
-    #T5 - No additions, Basic + Proficient Outfitting Tool Design
+    - metal hide scraper
+    - smooth knitting needles
+    # T5
+    - metal flask
     - some plain sewing needles
-    - some straight metal scissors
-    #T6 - No additions, Basic + Proficient Outfitting Tool Design
+    - metal lockpick ring
+    - metal razor
+    # T6 - Proficient Outfitting Design
     - a curved hide scraper
     - a pointed metal awl
     - some tapered knitting needles
     - some curved metal scissors
-    #T7 - No additions, Basic + Proficient Outfitting Tool Design
+    # T7
     - some ribbed sewing needles
-    #T8 - No additions, Basic + Proficient Outfitting Tool Design
+    - some metal clippers
+    # T8
     - a narrow metal awl
     - some squat knitting needles
     - some knobby sewing needles
     - some bent metal scissors
-    #T9 - Master Instructions, Basic + Proficient Outfitting Tool Design
+    # T9
     - a serrated hide scraper
     - a compact metal awl
     - some polished metal knitting needles
-    #T10 - Master Instructions, Basic + Proficient Outfitting Tool Design
+    # T10
     - a slender metal awl
     - some serrated scissors
-    #T11 - Master Instructions, Basic + Proficient Outfitting Tool Design
+    # T11
     - some thin sewing needles
+    # T12 - Basic Alchemy Design, Proficient Alchemy Design
+    - trapezoidal wire sieve
 ```
 
 **Engineering:**  Engineering is both practical and well supported.  Shaping is the preferred discipline due to tinkering requiring a long list tools or materials and carving requires heavy stones.  If you really must use tinkering or carving, visit [base.yaml](https://github.com/rpherbig/dr-scripts/blob/134f3e6f4ee5bc6837f9e5c427aa7d9110bb5615/profiles/base.yaml) and search for tinkering_tools or carving_tools for the list additional items required.
 ```yaml
 shaping_tools:
-- carving knife
-- shaper
-- drawknife
-- rasp
-- clamps
+  - carving knife
+  - shaper
+  - drawknife
+  - rasp
+  - clamps
 ```
 
 **Forging:**  Forging is by far the most restrictive of all crafts as it is time consuming and limited to locations with forges and/or crucibles.  Blacksmithing is the preferred discipline for workorders because of the simplicity of the items.  Weaponsmithing requires more parts and large quantities of metal.  Armorsmithing is not supported.  These tools are also large and heavy.
 ```yaml
 forging_tools:
-- diagonal-peen hammer    #many weapons are also hammers so be very specific on the adjective
-- tong 
-- bellow
-- shovel
+  - diagonal-peen hammer    #many weapons are also hammers so be very specific on the adjective
+  - tong 
+  - bellow
+  - shovel
 ```
 
 **Remedies:**  Remedies are the blacksheep of the lich crafting family.  They are supported but minimally so.  Only recipes with ingredients that can be bought will be made.  _(There are plans to update but it is a complicated project.)_
 ```yaml
 alchemy_tools:
-- mortar
-- pestle
-- bowl
-- mixing stick
-- sieve
+  - mortar
+  - pestle
+  - bowl
+  - mixing stick
+  - sieve
 ```
 
 **Enchanting:**  Artificing is the only discipline currently live so it is the only option.  Only recipes with ingredients that can be bought will be made. Sigil books or player-supplied base items are not currently an option.  Public braziers often have incomplete projects on them and it is _highly_ recommended to get your own enchanted brazier for use in your enchanting_room to avoid hangups and frustration.
@@ -255,13 +250,13 @@ Set up your yaml. It is much easier to get this going by buying crafted items fr
 
 ```yaml
 train_workorders:
-- Artificing
+  - Artificing
 
 enchanting_tools:
-- small brazier
-- augmenting loop
-- precise burin
-- imbuement rod
+  - small brazier
+  - augmenting loop
+  - precise burin
+  - imbuement rod
 #- fount   #not necessary as the scripts will source but you can get higher quality. If it's just for workorders, leave this as is unless you know better.
 ```
 If your yaml looks like the above, and you have the equipment (replacing with the items in your inventory...) and you have adjusted/turned your rod. You are now ready to run ``;workorders artificing`` I recommend watching it go the first time to catch any errors.
@@ -271,10 +266,10 @@ If your yaml looks like the above, and you have the equipment (replacing with th
 engineering_belt:
   name: odaj
   items:
-  - carving knife
-  - jagged shaper
-  - sharpened drawknife
-  - tapered rasp
+    - carving knife
+    - jagged shaper
+    - sharpened drawknife
+    - tapered rasp
 
 shaping_tools:
   - carving knife
@@ -285,41 +280,41 @@ shaping_tools:
 forging_belt:
   name: odaj
   items:
-  - stirring rod
-  - clockwork tongs
-  - wide shovel
-  - bellows
-  - pliers
+    - stirring rod
+    - clockwork tongs
+    - wide shovel
+    - bellows
+    - pliers
 
 forging_tools:
-  - stirring rod
-  - clockwork tongs
-  - wide shovel
-  - bellows
-  - pliers
-  - silversteel mallet
+    - stirring rod
+    - clockwork tongs
+    - wide shovel
+    - bellows
+    - pliers
+    - silversteel mallet
 
 alchemy_tools:
-  - mixing stick
-  - mortar
-  - grooved pestle
-  - wire sieve
-  - bowl
-  - clockwork scissors
+    - mixing stick
+    - mortar
+    - grooved pestle
+    - wire sieve
+    - bowl
+    - clockwork scissors
 
 enchanting_belt:
   name: enchanter's.toolbelt
   items:
-  - brazier
-  - augmenting loop
-  - precise burin
-  - imbuement rod
+    - brazier
+    - augmenting loop
+    - precise burin
+    - imbuement rod
 
 enchanting_tools:
-  - brazier
-  - augmenting loop
-  - precise burin
-  - imbuement rod
+    - brazier
+    - augmenting loop
+    - precise burin
+    - imbuement rod
 ```
 
 **Tool Repair:**  If you are using workorders, tools will be repaired at the end of every order.  If you are using craft, you are responsible for your own repairs.  The easiest way to accomplish this is to add them to your gear: list with the rest of your armor and weapons to be repaired by the appropriate leather or metal repairman.  If using toolbelts, be sure to list the `:tie_to:` belt.
@@ -447,6 +442,3 @@ herb_container:
 # trader specific
 lumber_quantity: 15
 ```
-
-
-
