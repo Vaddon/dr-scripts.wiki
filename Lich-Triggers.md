@@ -117,7 +117,7 @@ lich_triggers:
 ```
 Dilbert asks, "What are your friend's names?"
 >
-[trigger-watcher]>say My friends are ["Nelis", "Abalachre", "Maxlade", "Mahtra", "Taheton", "Kvofe"]
+[trigger-watcher]>say My friends are ["Bob", "Bill", "Bernie", "Beatrice"]
 You say, "My friends are ["Bob", "Bill", "Bernie", "Beatrice"]."
 ```
 
