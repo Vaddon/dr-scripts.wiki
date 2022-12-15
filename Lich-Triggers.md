@@ -122,7 +122,7 @@ You say, "My friends are ["Bob", "Bill", "Bernie", "Beatrice"]."
 ```
 
 ## Advanced Trigger Usage
-With use of the `=eval` trigger command, as well as embedded code evaluation in trigger responses, you can structure advanced triggers. If desired, you can also specify each individual trigger to only fire if one of a list of specified scripts is running by way of a `use_with_scripts` section in the trigger.
+With use of the `=eval` trigger command, as well as embedded code evaluation in trigger responses, you can structure advanced triggers. If desired, you can also specify each individual trigger to only fire if one of a list of specified scripts is running by way of a `use_with_scripts` section in the trigger, or to NOT fire if one of a list of specified `no_use_scripts` is running. Triggers will always favor a decision based on `no_use_scripts`, meaning if any of the `no_use_scripts` are running, the trigger will not fire even if one of the `use_with_scripts` is running.
 
 With advanced trigger responses, you will need to wrap the entire response line in quotes and then be careful about nested quotes. The use of Visual Studio code is recommended here, as it will visually color the line to let you know whether it's accepting it as a single trigger response string.
 
