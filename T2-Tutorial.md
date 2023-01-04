@@ -4,7 +4,9 @@ _**DISCLAIMER:**_ This is an advanced feature meant for people that have experie
 
 T2 is the more advanced (see DISCLAIMER above), alternative training script to Training Manager (training-manager). T2 was originally used by two people for years, and eventually released to the public upon request. It's designed to give the user more freedom and control than training-manager; with it you can essentially control every single action of your character.
 
-At the core, T2 is a list of skills that train in order from top to bottom based on skill mindstate for said skill(s). Each entry in this list can be one skill, but can also be a group of skills. If the skill is under OR EQUAL TO the configured mindstate, it will execute a list of configured scripts. When paired with scripts that execute a single experience-generating action or a timed set of actions, this system can be very modular and granular for the individual who has a solid grasp of DragonRealms as well as Lich and the dr-scripts suite.
+At the core, T2 is a list of skills that train in order from top to bottom based on skill mindstate for said skill(s). Each entry in this list can be one skill, or can be a group of skills. If the skill (or any of the skills for a list) is under OR EQUAL TO the configured mindstate, it will execute a list of configured scripts. When paired with scripts that execute a single experience-generating action or a timed set of actions, this system can be very modular and granular for the individual who has a solid grasp of DragonRealms as well as Lich and the dr-scripts suite.
+
+T2 does NOT remember it's place and only check the next skill(s) after the section it was in just finished it's scripts.  T2 starts from the top of the training list after finishing every script in the `scripts` entry it was on.
 
 # Settings
 
