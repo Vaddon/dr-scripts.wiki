@@ -232,11 +232,12 @@ training_list:
 
 ## Using exp_timers
 
-Don't train First Aid for 11 minutes regardless of mindstate.
+Exp Timers ONLY apply to sections with a single skill entry in them.  If you have a list of skills, even a list of 1 skill, it will not apply.  In the below example, the timer will be properly checked for First Aid, and t2 will not train First Aid for 11 minutes regardless of mindstate once it reaches that section, but will continue to train forging again, if it's mind state is below the listed start value.
 
 ```yaml
 exp_timers:
   First Aid: 660
+  Forging: 600
 
 training_list:
   - skill: First Aid
@@ -247,6 +248,15 @@ training_list:
     - hunting-buddy fa_skin
     - sell-loot
     - safe-room
+  - skill: 
+    - Forging        # I want to train Forging!
+    start: 18             # If Forging is < 34, run this!
+    scripts:
+      - go2 792             # Go to room number 792.
+      - workorders forging  # Run the workorders script, training "forging".
+      - sell-loot           # Run the sell-loot script.
+      - go2 984             # Go to room number 984.
+
 ```
 
 As you can see, you need a working understanding of all the scripts, what they do when they start, run, and complete, and how to control what your character needs. 
