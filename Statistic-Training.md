@@ -14,7 +14,7 @@
 
 ### General Statistic Training
 
-My Experience: Just a guy that has leveled all guilds except Trader, around 16, to HLC status.
+My Experience: Just a person that has leveled all guilds, some multiple times, to at least 180th circle, most 200th.
 
 I generally focus on getting to 50 Strength ASAP, I train all weapons on every guild, no matter. If I didn't train every weapon, I would deprioritize this somewhat. My goal is to be efficient with training, so 50 Strength gives me the reduced RT to make swinging my weapons quicker thus increasing my training ability. I tend to keep Reflex slightly below during this part, so when my Strength hits 50, my Reflex would be around 35.
 
