@@ -128,7 +128,7 @@ workorder_recipes:
     - a wood comb
     # T11
     - a wood haircomb
-    # T12 
+    # T12
     - an ornate wood burin
 
   artificing:
@@ -153,6 +153,10 @@ workorder_recipes:
     - dispel runestone
     # T9
     - lay ward runestone
+    # T10
+    - frost focus
+    # T11
+    - electric focus
 
   blacksmithing:
     # T1 - Utility Forging
