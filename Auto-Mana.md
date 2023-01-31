@@ -24,11 +24,14 @@ If you aren't familiar with Symbiosis and/or Sorcery, they are more advanced top
 
 [Sorcery](https://elanthipedia.play.net/Sorcery)
 
+
 ### How Do I Use It?
 
 Thankfully, the actual usage of auto mana for symbiosis and sorcery spells isn't any more complicated than with regular spells. Just set the `use_auto_mana: true` property on the spell and `combat-trainer` will take care of the rest.
 
 Please note that if you are using a script other than `combat-trainer` for magic training, auto mana is not currently supported for symbiosis and sorcery spells.
+
+
 
 ### Okay, but How Does it Work?
 
@@ -37,6 +40,7 @@ Each time `combat-trainer` prepares a standard auto mana spell, `common-arcana` 
 For symbiosis and sorcery auto mana spells, `common-arcana` short circuits this logic and sets two important values in the discern data: `min` and `more`. `min` reflects the minimum mana required to prepare a given spell. `more` is initially set to 0 the first time the spell is discerned. Once the `min` value is present, `common-arcana` will no longer discern the mana cost of this spell and just utilize the more value to determine the total mana that should be utilized by the spell, both for the initial prep and any cambrinth or harness that should be included.
 
 So what makes `more` increase from 0? Each time `combat-trainer` casts a symbiosis or sorcery spell, the script checks how much experience was gained from casting the spell and compares it to the YAML setting `symbiosis_learning_threshold` (default value is 2). If the experience is equal to or more than the threshold, no changes will be made. If the spell fails to reach the specified threshold, however, then the script will increase `more` by 1. The next time the spell is prepared, `common-arcana` will provide new mana and cambrinth values based on the new more value. This will repeat until the threshold is reached or the spell backfires, in which case combat-trainer will reduce more by 1 and stop increasing it for this session.
+
 
 
 ### So I Have to Wait for the Spell to Slowly Increase by 1 Each Time?
