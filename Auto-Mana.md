@@ -35,7 +35,7 @@ Each time `combat-trainer` prepares a standard auto mana spell, `common-arcana` 
 
 For symbiosis and sorcery auto mana spells, `common-arcana` short circuits this logic and sets two important values in the discern data: `min` and `more`. `min` reflects the minimum mana required to prepare a given spell. `more` is initially set to 0 the first time the spell is discerned. Once the `min` value is present, `common-arcana` will no longer discern the mana cost of this spell and just utilize the more value to determine the total mana that should be utilized by the spell, both for the initial prep and any cambrinth or harness that should be included.
 
-So what makes `more` increase from 0? Each time `combat-trainer` casts a symbiosis or sorcery spell, the script checks how much experience was gained from casting the spell and compares it to the YAML variable `symbiosis_learning_threshold` (default value is 2). If the experience is equal to or more than the threshold, no changes will be made. If the spell fails to reach the specified threshold, however, then the script will increase `more` by 1. The next time the spell is prepared, `common-arcana` will provide new mana and cambrinth values based on the new more value. This will repeat until the threshold is reached or the spell backfires, in which case combat-trainer will reduce more by 1 and stop increasing it for this session.
+So what makes `more` increase from 0? Each time `combat-trainer` casts a symbiosis or sorcery spell, the script checks how much experience was gained from casting the spell and compares it to the YAML setting `symbiosis_learning_threshold` (default value is 2). If the experience is equal to or more than the threshold, no changes will be made. If the spell fails to reach the specified threshold, however, then the script will increase `more` by 1. The next time the spell is prepared, `common-arcana` will provide new mana and cambrinth values based on the new more value. This will repeat until the threshold is reached or the spell backfires, in which case combat-trainer will reduce more by 1 and stop increasing it for this session.
 
 
 ### So I Have to Wait for the Spell to Slowly Increase by 1 Each Time?
@@ -44,4 +44,14 @@ Yes, but there's a shortcut. There's a helper script called `discern` that provi
 
 Let's say you currently have your sorcery spell, Calm, set to 15. By default, if you turned on `use_auto_mana`, it would start at the minimum prep (1) and increase by 1 until it passed the threshold. But we can fast track this by setting the `more` value to something closer to our goal.
 
-This is easy to do. Just call the script `discern` with the arguments set, your spell name or abbreviation, and the total mana you would like to set.
+This is easy to do. Just call the script `discern` with the arguments set, your spell name or abbreviation, and the total mana you would like to set. Your mana and cambrinth charges will be set accordingly and on the next cast, `combat-trainer` will continue to automatically adjust from the new value. Remember that the `prep_scaling_factor` will affect the final calculation.
+
+Using the above Calm example and the default `prep_scaling_factor` of 0.85, we need to set our discern value for calm to 18 (15 / 0.85). To set the discern values so that `combat-trainer` will cast Calm at 15 mana, we can use the below command:
+
+```
+;discern set calm 18
+```
+
+`combat-trainer` will now start casting at 15 total mana and adjust automatically.
+
+
