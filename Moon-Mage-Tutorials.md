@@ -38,9 +38,7 @@ training_abilities:
 Please note that `PercMana` is not the same as `Perc` which the other guilds use. `Perc` does not work via the scripts for Moon Mages. Also note that astrology is trained via predict weather, which teaches terribly or not at all beyond ~200 ranks.
 
 ### Using moon slivers for TKT and TKS
-To use moon slivers in combat you need to make two modifications to your settings:
-  1. Remove `tk_ammo` from your yaml, you will use slivers instead. (Note that a moon is require for this, if it's not available, these spells will fail to cast without an object to affect.
-  2. Add `slivers: true` to you spell's data
+To use moon slivers in combat you need to add `slivers: true` to your spell's data. It's suggested to use `tk_ammo` in conjunction with the slivers. Slivers can only be used when a moon is present, and `tk_ammo` will be used as a backup. You will drop the `tk_ammo` at the beginning of combat like always, and the slivers will be used before the ammo by DR.
 
 Here is an example of those settings:
 ```yaml
