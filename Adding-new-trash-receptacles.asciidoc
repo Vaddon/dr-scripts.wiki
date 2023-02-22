@@ -44,4 +44,4 @@ If by contrast, "put my rock in tangle" worked, we wouldn't need this special ca
 https://github.com/rpherbig/dr-scripts/pull/5919[PR#5919] Which has the example used above.
 
 https://github.com/rpherbig/dr-scripts/pull/5891[PR#5891] Which has a simple example where the nouns match.
-https://github.com/rpherbig/dr-scripts/pull/6412[PR#6412] Which has a gelapod at the pond, which wasn't even seen as a room object.
+https://github.com/rpherbig/dr-scripts/pull/6409[PR#6409] Which has a gelapod at the pond, which wasn't even seen as a room object.
