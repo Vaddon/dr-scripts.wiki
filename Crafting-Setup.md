@@ -59,7 +59,7 @@ enchanting_room: *safe_room
 ```yaml
 workorder_recipes:
   tailoring:
-    # T1 - Fabric Specialization, Threadcraft Theory, and Weaving Acumen, Knitted Fabric Design
+    # T1 - Fabric Specialization, Threadcraft Theory, and Weaving Acumen, Cloth Decorative Wear Design, Knitted Fabric Design
     - a knitted ankleband
     - some knitted socks
     - a knitted armband
@@ -88,9 +88,10 @@ workorder_recipes:
     - a knitted blanket
     # T8
     - a small cloth rucksack
+    - a deeply-hooded cloak
     # T9 - Cloth Accessory Design
     - a cloth mage's robe
-    # T10 - Cloth Decorative Wear Design, Cloth Container Design
+    # T10
     - a cloth rucksack
     - a cloth mining belt
     # T11
@@ -153,7 +154,7 @@ workorder_recipes:
     - dispel runestone
     # T9
     - lay ward runestone
-    # T10
+    # T10 - Ritual Foci Creation, Advanced Foci Creation
     - frost focus
     # T11
     - electric focus
