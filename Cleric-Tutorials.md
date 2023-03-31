@@ -222,6 +222,7 @@ training_list:
 
 # Cleric Guild Quests
 Clerics have the requirements of quests for leveling at some circles. There is a [script](https://github.com/rpherbig/dr-scripts/blob/master/cleric-quests.lic) that is able to complete or assist in most of these, you can also check [Elanthipedia](https://elanthipedia.play.net/Cleric_quest_walkthroughs) for the guides.
+Note: This script will not do Truffenyi Commune (circle 60 mandatory quest), Fires of Ushnish (Fou), Infuse, Rezz or Murella's Flames (MF) quests.
 
 # Example Cleric YAMLs
 [Sseng - Circle 200](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples/Cleric/Sseng-setup.yaml)  
