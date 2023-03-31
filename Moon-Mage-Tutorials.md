@@ -16,7 +16,10 @@ Invocation of the Spheres:
   - Wisdom                     
 ```
 
-The list called `stats` is specific to this spell. This is a list of stats you want to buff, in order. So, in this example the spell will attempt to cast on an agility buffing planet. If no planet is out that buffs agility, then it will try for a discipline planet. 
+The list called `stats` is specific to this spell. This is a list of stats you want to buff, in order.  Because of how the spell works, and the planets work, you should pick from at least two of the three stat combos available. These are Agility/Reflex, Discipline/Intelligence, Wisdom/Charisma.  They are always paired this way, so specifying Both Agility and Reflex would be redundant.
+
+In the above example the spell will attempt to cast on an agility (+reflex) buffing planet (Verena, Szeldia, Dawgolesh, Merewalda). If no planet is out that buffs agility, then it will try for a discipline planet (Estrilda, Penhetia, Morleena, Amlothi), finally one of the wisdom planets (Durgaulda, Yoakena, Ismenia, Er'qutra) if the first two fail.
+
 
 ### Telescope storage ###
 Telescope storage uses the same format as divination bone storage, namely:
