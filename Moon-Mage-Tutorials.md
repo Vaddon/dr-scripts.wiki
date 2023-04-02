@@ -36,7 +36,7 @@ You can train attunement and astrology with the following settings
 ```yaml
 training_abilities:
   PercMana: 60
-  Astrology: 300
+  Astro: 300
 ```
 Please note that `PercMana` is not the same as `Perc` which the other guilds use. `Perc` does not work via the scripts for Moon Mages. Also note that astrology is trained via predict weather, which teaches terribly or not at all beyond ~200 ranks.
 
