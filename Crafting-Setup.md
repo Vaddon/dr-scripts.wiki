@@ -13,7 +13,8 @@ hunting_info:
     - craft engineering
 ```
 
-To train with workorders, you need to specify each discipline.  Below are the recommended (i.e. easiest and best supported) options.  It is also suggested that you do not learn any techniques at early ranks to ensure there are viable workorder recipes to accept.  Many items with unwieldy materials are not supported for workorders.  For this reason, weaponsmithing, tinkering, and carving in particular are not suggested for training purposes.
+To train with workorders, you need to specify each discipline.  Below are the recommended (i.e. easiest and best supported) options.
+
 ```yaml
 crossing_training:
   - Engineering
@@ -30,7 +31,6 @@ train_workorders:
   - Remedies
 ```
 
-### Tools
 **Discipline Book:** If you are using craft.lic you only need the appropriate discipline book such as `a book of master tailoring instructions` or similiar according to your skill, budget, and type of crafting.
 
 **Logbook:** If you are using workorders you additionally need a logbook such as `an engineering work order logbook`.  There will be one for each skill.  Remember to RUB it to make it yours.
@@ -41,7 +41,11 @@ crafting_container: backpack
 
 # list of items to only grab from crafting_container, aka - oil for forging
 crafting_items_in_container:
-- oil
+  - polish
+  - sandpaper
+  - wood glue
+  - wood stain
+  - oil
 ```
 
 **Crafting Rooms:**  If you have all the tools required for your chosen skill, it is highly advisable to set crafting rooms to free up public rooms for those less fortunate and potential avoid those of stick-fingered persuasions.  The only two exceptions are forging for obvious reasons and enchanting if you don't have your own brazier.  (_Getting your own brazier is enormously helpful._)  It is also possible to use anchors to make it easy to update all the rooms with one edit. 
@@ -203,6 +207,27 @@ workorder_recipes:
     - trapezoidal wire sieve
 ```
 
+**Outfitting:**  Tailoring is very well supported. Knitting will take you through 500ish ranks. Sewing from there. You only need the knitting needles up to that point. 
+```yaml
+outfitting_belt:
+  name: tailor's.toolbelt
+  items:
+    - knitting needles
+    - slender awl
+    - polished slickstone
+    - scissors
+    - sewing needles
+    - detailed yardstick
+
+outfitting_tools:
+  - knitting needles
+  - slender awl
+  - polished slickstone
+  - scissors
+  - sewing needles
+  - detailed yardstick
+```
+
 **Engineering:**  Engineering is both practical and well supported.  Shaping is the preferred discipline due to tinkering requiring a long list tools or materials and carving requires heavy stones.  If you really must use tinkering or carving, visit [base.yaml](https://github.com/rpherbig/dr-scripts/blob/134f3e6f4ee5bc6837f9e5c427aa7d9110bb5615/profiles/base.yaml) and search for tinkering_tools or carving_tools for the list additional items required.
 ```yaml
 shaping_tools:
@@ -268,6 +293,24 @@ If your yaml looks like the above, and you have the equipment (replacing with th
 
 **Toolbelts:**  Toolbelts are also supported.  This setup is **in addition to** the the lists above.  These settings let various scripts know how to find and repair the tools, not actually use them.
 ```yaml
+outfitting_belt:
+  name: tailor's.toolbelt
+  items:
+    - knitting needles
+    - slender awl
+    - polished slickstone
+    - scissors
+    - sewing needles
+    - detailed yardstick
+
+outfitting_tools:
+  - knitting needles
+  - slender awl
+  - polished slickstone
+  - scissors
+  - sewing needles
+  - detailed yardstick
+
 engineering_belt:
   name: odaj
   items:
@@ -446,4 +489,15 @@ herb_container:
 # amount of balsa lumber to keep on hand in trade.lic
 # trader specific
 lumber_quantity: 15
+```
+
+**swappable tongs** are also supported
+```yaml
+adjustable_tongs: true
+``` 
+is all you need if you have clockwork/adjustable tongs.
+
+**HE fest cube** is also supported. Attach it to an item, then list that item here
+```yaml
+cube_armor_piece: pugilist armguard
 ```
