@@ -79,7 +79,7 @@ The following spell settings can be used. If a value is left out of your spell d
 | cambrinth | A list of mana amounts to charge cambrinth with                       | None                       |
 | skill     | Magic skill used by spell (e.g. Warding)                              | Magic Skill                |
 | recast    | Minutes left on spell timer before spell is recast                    | Varies by spell, usually 1 |
-| prepare   | Command used to prepare the spell (e.g. prepare)                      | Varies by spell            |
+| prep      | Command used to prepare the spell (e.g. prepare)                      | Varies by spell            |
 | cast      | What to cast the spell at (e.g. cast katamba)                         | cast                       |
 | prep_time | Number of seconds to wait before casting. A value of 1 will snap cast after 1 second of prep time, a value of 5 will snap cast after 5 seconds of prep time, etc. | None                       |
 | cyclic    | set to `true` if the spell is cyclic                                  | `true` if the spell is cyclic                           |
