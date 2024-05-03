@@ -4,7 +4,7 @@
 
 If you're planning to use Wrayth, please make sure to install the [Simutronics Launcher](https://www.play.net/dr/play/launcher.asp) and login to the game using Wrayth at least once before proceeding.
 
-### If you need help with these instructions, please see us on [the lich Discord](https://discord.gg/uxZWxuX), in the #install channel.
+### If you need help with these instructions, please see us on [the lich Discord](https://discord.gg/qz4VYnXtNp), in the #install channel.
 
 1. Steps for new installs using Wrayth (formerly known as Stormfront)
   * download [Ruby4Lich5.exe](https://github.com/elanthia-online/lich-5/releases/latest) from github
