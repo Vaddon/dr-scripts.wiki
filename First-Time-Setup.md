@@ -11,8 +11,13 @@ If you're planning to use Wrayth, please make sure to install the [Simutronics L
   * Run the installer you just downloaded (a new lich5 folder should be placed on your desktop by the installer) (do not change any paths in the installer)
   * Move your lich5 folder from your desktop.
     - Cut your folder, then Navigate to c:\ruby4lich5\ and paste your lich5 folder.
-  * Log into DR using the lich launcher (double click the lich.rbw in the lich5 folder, ![a connection window](https://user-images.githubusercontent.com/93822896/183578516-fa259c66-d070-401e-ac1e-f66ffe90952a.jpg) should pop up for you to input your account info. You can make a shortcut to lich.rbw on your desktop if you want.)
-    - In the popup window, ![input your account name and password.](https://user-images.githubusercontent.com/93822896/183577984-531a5709-abf5-4e1c-aaf8-2317e01a4659.jpg)Choose your desired client (if you're using genie/frostbite/profanity, it doesn't matter wiz or wrayth.) and make sure you tick "Save this info for quick game entry"
+  * Log into DR using the lich launcher (double click the lich.rbw in the lich5 folder,
+
+![Lich Launcher window](https://github.com/rpherbig/dr-scripts/assets/93822896/128d5e12-ff4c-4ace-9c5d-593ddb7724f9) 
+
+should pop up for you to input your account info. You can make a shortcut to lich.rbw on your desktop if you want.)
+    - In the popup window, ![input your account name and password](https://github.com/rpherbig/dr-scripts/assets/93822896/d34f0d05-597c-4b66-b512-f1df8b7413d7)
+Choose your desired client (if you're using genie/frostbite/profanity, it doesn't matter wiz or wrayth.) and make sure you tick "Save this info for quick game entry"
     - If you're using wrayth/wizard, your FE should launch when you click Play, and several automated steps will happen the first time to install DR scripts.
     - The install process is very wordy. It will go through some steps to install DR Scripts, after which it will download maps. This step takes a few minutes, and [here is a log of what this step looks like in case there is doubt.](https://pastebin.com/2H2ZtLEX)
     - After the maps are downloaded, and the alias service starts (this is the very last line of the install process, see log above) you should update lich (this step will be deprecated when the Windows installer is updated) by running `;lich5-update --update` [a log of which can be found here.](https://pastebin.com/ECtLFb34)
