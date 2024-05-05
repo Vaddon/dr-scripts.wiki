@@ -16,4 +16,4 @@ Then we run `#config save`
 
 At this point, if you have been very lucky... you should be able to `#lc` and everything should work as expect. 
 
-[Additional details in the Genie wiki](https://github.com/GenieClient/Genie4/wiki/02.-Connecting-and-Profiles#lich-connect)
+[Additional details about using Lich with Genie in the Genie wiki](https://github.com/GenieClient/Genie4/wiki/02.-Connecting-and-Profiles#lich-connect)
