@@ -147,8 +147,14 @@ training_list:
 
 At the end of your list of skills and skill groups you will want a catch-all.
 
-What do you want to do when all your skills in your list are mind locked?
+What do you want to do when all your skills in your list are 'done' training?  If you do not have a section like this T2 will spam you continuously (every 5 seconds) with the message:
+```
+Ran out of things to do - please read the T2 tutorial if you see this message.
+  https://github.com/rpherbig/dr-scripts/wiki/T2-Tutorial
+Sleeping 5 seconds.
+```
 
+This below sample works because the max a skill mindstate can be is 34. So if you're checking that a skill's mindstate is below 35, it _always_ will be. Since it is the last thing in the `training_list`, it won't be attempted unless everything above it is above their threshold **or**  cannot be run for some reason (moons, on timer cooldown, etc.)
 ```yaml
 training_list:
   - skill: Forging        # I want to train Forging!
