@@ -269,6 +269,41 @@ training_list:
 
 As you can see, you need a working understanding of all the scripts, what they do when they start, run, and complete, and how to control what your character needs. 
 
+# Advanced Concepts
+When listing a skill in the skill tag it does not need to be an actual skill that exists.  Using non-existent skills combined with the exp_timers functionality lets you bake into t2 only doing certain things every so many minutes.  Some examples for this are
+
+1. Only repairing every so often, without incurring the time overhead of `crossing-repair.lic` 
+1. Making use of items that have a cooldown, that aren't covered by other scripts (for example: Paladins and pilgrim badges) or you want to use them outside of the script that handles them (for example: Cleric's using pilgrim badges outside of theurgy.lic).
+1. Things you want to try to do often so they are at the start of your list, but don't want to get stuck in a loop doing over and over and over.
+
+These are **just** examples to illustrate what can be done, and give some idea of their uses.
+
+```yaml
+exp_timers: 
+  Burglary:   300   # Only run burgle check every 5 minutes
+# Badge:     1860   # Paladin badge timer is 31 minutes
+  Badge:     4800   # Cleric badge timer is 80 minutes
+  Repair:    7200   # Repair every 2 hours
+
+training_list:
+  - skill: Burglary        # burgle often!
+    start: 35
+    scripts:
+      # Check burgle often, and be sure to check for healing needs after
+      - burgle start
+      - safe-room
+  - skill: Badge           # raise devotion using a pilgrim badge
+    start: 35
+    scripts:
+      - pilgrim-badge      # custom script to use a badge
+#  [...] more training list here
+  - skill: Repair
+    start: 35
+    scripts:
+      - crossing-repair force
+#  [...] rest of training list here
+```
+
 # Example YAMLs
 
 Most classes can train the same basic way, and there are many styles to choose from. Simple single loop YAMLs like Chuno and Shagium, or more complex ones like Leustyin and Sseng.
