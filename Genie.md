@@ -1,16 +1,20 @@
 [Genie install instructions here](https://github.com/GenieClient/Genie4/wiki/01.-Installation)
 
-The easiest way to get Genie going the to get your `Lich Path` and `Ruby Path` from Wrayth when you install Lich for the first time.
+The easiest way to get Genie going the to get your `Lich Path` and `Ruby Path` from Wrayth when you install Lich for the first time by running `;version` as below:
 
-Your Ruby Path should be Something like `C:\Ruby4Lich5\3.3.0\bin\rubyw.exe` The `3.3.0` is the Ruby version included with Lich 5.8.1. Yours might vary. The way to find out the correct path is to navigate to `C:\Ruby4Lich5` and look for the highest version you have listed. See screenshot:
+![image](https://github.com/elanthia-online/lich-5/assets/93822896/80ee7b82-d3f1-4201-befd-99ce3fc5a510)
+
+Based on the screenshot above as an example, your Ruby Path would be our `Ruby Location` which is `C:/Ruby4Lich5/3.3.1/bin/rubyw.exe`
+
+The `3.3.1` is the Ruby version included with Lich 5.9.2. Yours might vary. The way to find out the correct path is to navigate to `C:\Ruby4Lich5` and look for the highest version you have listed. See screenshot:
 
 ![r4l](https://github.com/elanthia-online/lich-5/assets/93822896/c005cffd-f9ce-4ef2-a20b-8395db847a8f)
 
-In my example it is 3.3.0 so we set our Ruby Path to `#config rubypath C:/Ruby4Lich5/3.3.0/bin/rubyw.exe`
+In my example it is 3.3.1 so we set our Ruby Path to `#config rubypath C:/Ruby4Lich5/3.3.1/bin/rubyw.exe`
 
-Your Lich Path will look something like `C:\Ruby4Lich5\Lich5\lich.rbw` or if you're using lich on desktop, as the default installer does... `C:\Users\myself\Desktop\Lich5\lich.rbw`
+Based on the above `;version` screenshot again, your Lich Path would be our `Lich Location` which is `C:/Ruby4Lich5/Lich5/lich.rbw`
 
-In my example, my lich path is `C:/Ruby4Lich5/Lich5/lich.rbw` so we set our Lich Path to `#config lichpath C:/Ruby4Lich5/Lich5/lich.rbw`
+In our example, the lich path is `C:/Ruby4Lich5/Lich5/lich.rbw` so we set our Lich Path to `#config lichpath C:/Ruby4Lich5/Lich5/lich.rbw`
 
 Then we run `#config save`
 
