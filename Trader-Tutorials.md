@@ -1,8 +1,39 @@
 # Trading
-Training trading is slow-going but there are a number of different techniques at your disposal through dr-scripts. Among them are:
-1. Workorders
-2. Selling Gem Pouches
-3. Running Caravan Routes
+Training trading can be slow-going but there are a number of different techniques at your disposal through dr-scripts. Among them are:
+1. The TASK system
+2. Workorders
+3. Selling Gem Pouches
+4. Running Caravan Routes
+
+## The TASK system
+
+The task-forage script allows for quick hits of trading experience at frequent intervals. With the proper setup, task-forage will run to the NPC, get a task, perform the task if it can, and then move on, getting a bit of trading experience in a couple minutes at most. It is possible to earn enough experience from this approach that other sources of trading experience are not needed (although you will likely want to use workorders for crafting and bonus trading experience anyway). The script supports Crossing and Shard as possible locations. It will use your hometown unless run with an argument of crossing or shard.
+
+Below are the key settings needed for the script. The key to effectively running it is changing the never_wait option to true. This means that if the task is on cool-down or you get a task that doesn't work, it'll move on from the script. This allows for liberally dropping it into your T2.
+
+```
+task_forage_settings:
+  container: bag
+  collect: false
+  never_wait: true
+```
+
+Here is an example of using task-forage in your T2. The goal is to hit task-forage early and often.
+```
+training_list:
+  - skill:
+      - Athletics
+    start: 10
+    scripts:
+      - task-forage
+      - burgle start
+      - task-forage
+      - sell-loot
+      - athletics
+      - task-forage
+      - attunement sigil
+      - task-forage
+```
 
 ## Workorders
 Workorder training is done through the workorders script. Trading experience is affected by the number of items delivered in the workorder.
