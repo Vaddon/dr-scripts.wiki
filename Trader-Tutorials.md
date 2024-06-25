@@ -3,7 +3,8 @@ Training trading can be slow-going but there are a number of different technique
 1. The TASK system
 2. Workorders
 3. Selling Gem Pouches
-4. Running Caravan Routes
+4. Tessera
+5. Running Caravan Routes
 
 ## The TASK system
 
@@ -11,7 +12,7 @@ The task-forage script allows for quick hits of trading experience at frequent i
 
 Below are the key settings needed for the script. The key to effectively running it is changing the never_wait option to true. This means that if the task is on cool-down or you get a task that doesn't work, it'll move on from the script. This allows for liberally dropping it into your T2.
 
-```
+```yaml
 task_forage_settings:
   container: bag
   collect: false
@@ -19,7 +20,7 @@ task_forage_settings:
 ```
 
 Here is an example of using task-forage in your T2. The goal is to hit task-forage early and often.
-```
+```yaml
 training_list:
   - skill:
       - Athletics
@@ -39,7 +40,16 @@ training_list:
 Workorder training is done through the workorders script. Trading experience is affected by the number of items delivered in the workorder.
 
 ## Selling Pouches
-This is by far the quickest and easiest way to train trading, limited only by the number of pouches you have available to sell.
+This is by far the quickest and easiest way to train trading, limited only by the number of pouches you have available to sell. The [`sell-pouches`](https://elanthipedia.play.net/Lich_script_repository#sell-pouches) script can be used to sell pouches you have stored. Alternatively, the [`accept-sell`](https://elanthipedia.play.net/Lich_script_repository#accept-sell) script can be used to accept a GIVE offer from another player, sell it to a gemshop, and return the profits to the other player.
+
+## Tessera
+A [tessera](https://elanthipedia.play.net/Item:Clear_tessera) is a small magical device given out by the Negotiants in the Crossing Trader Guild (Lich Room 11994). You can use its INVEST function to convert your stored starlight aura into Trading experience. There are two main ways to automate this. The first is the [`tessera`](https://elanthipedia.play.net/Lich_script_repository#tessera) script, which can be added to your autostarts and kept running in the background during your training. 
+The second option is to incorporate it as a `combat-trainer` training ability:
+```yaml
+training_abilities:
+  Tessera: 1000
+```
+However, each time you use your tessera to train Trading, it will consume 100% of your stored starlight aura. That means that you will be unable to cast SLA-dependent spells until you regenerate enough starlight aura. You should avoid using it too much, and instead use it more as a last resort.
 
 ## Caravan Trading
 Caravan trading begins to be useful for training Trading around circles 5-10 at a minimum, though you may have trouble locking it until later.  It is not as effective as a full training regimen that includes selling pouches, but if you don't have a regular supply this can be a cheap way to level Trading and other skills.  
