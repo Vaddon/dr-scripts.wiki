@@ -43,13 +43,14 @@ Workorder training is done through the workorders script. Trading experience is 
 This is by far the quickest and easiest way to train trading, limited only by the number of pouches you have available to sell. The [`sell-pouches`](https://elanthipedia.play.net/Lich_script_repository#sell-pouches) script can be used to sell pouches you have stored. Alternatively, the [`accept-sell`](https://elanthipedia.play.net/Lich_script_repository#accept-sell) script can be used to accept a GIVE offer from another player, sell it to a gemshop, and return the profits to the other player.
 
 ## Tessera
-A [tessera](https://elanthipedia.play.net/Item:Clear_tessera) is a small magical device given out by the Negotiants in the Crossing Trader Guild (Lich Room 11994). You can use its INVEST function to convert your stored starlight aura into Trading experience. There are two main ways to automate this. The first is the [`tessera`](https://elanthipedia.play.net/Lich_script_repository#tessera) script, which can be added to your autostarts and kept running in the background during your training. 
+A [tessera](https://elanthipedia.play.net/Item:Clear_tessera) is a small magical device given out by the Negotiants in the Crossing Trader Guild (Lich Room 11994). You can use its INVEST function to convert your stored starlight aura into Trading experience. There are two main ways to automate this. The first is the [`tessera`](https://elanthipedia.play.net/Lich_script_repository#tessera) script, which can be added to your autostarts and kept running in the background during your training.
 The second option is to incorporate it as a `combat-trainer` training ability:
 ```yaml
 training_abilities:
   Tessera: 1000
 ```
 However, each time you use your tessera to train Trading, it will consume 100% of your stored starlight aura. That means that you will be unable to cast SLA-dependent spells until you regenerate enough starlight aura. You should avoid using it too much, and instead use it more as a last resort.
+You can control when to dip into your tessera by altering the `tessera_mindstates` YAML setting. The default is 3, meaning that you will only use it when your  Trading mindstates are at or below 3/34.
 
 ## Caravan Trading
 Caravan trading begins to be useful for training Trading around circles 5-10 at a minimum, though you may have trouble locking it until later.  It is not as effective as a full training regimen that includes selling pouches, but if you don't have a regular supply this can be a cheap way to level Trading and other skills.  
