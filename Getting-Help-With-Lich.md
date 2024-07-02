@@ -40,4 +40,4 @@ If you've done all of the above and need help:
 * If an actual Lich error has occurred, we need the entirety of the error. Please don't truncate or snip it.
 * We are very likely to need at least a snippet of your YAML file, and it's sometimes favorable to have your whole YAML file. You can share your YAML file in the following ways:
     - Drag and drop your YAML file into the Discord window
-    - In-game, type `;e help_me`, then copy and paste the link into Discord for us to access. If you get a message about offensive or questionable content, use the above method to share your YAML.
+    - In-game, type `;help-me`, then copy and paste the link into Discord for us to access. If you get a message about offensive or questionable content, use the above method to share your YAML.
