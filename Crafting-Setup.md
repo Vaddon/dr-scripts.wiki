@@ -46,6 +46,8 @@ crafting_items_in_container:
   - wood glue
   - wood stain
   - oil
+  - bone totem
+  - basic runestone
 ```
 
 **Crafting Rooms:**  If you have all the tools required for your chosen skill, it is highly advisable to set crafting rooms to free up public rooms for those less fortunate and potential avoid those of stick-fingered persuasions.  The only two exceptions are forging for obvious reasons and enchanting if you don't have your own brazier.  (_Getting your own brazier is enormously helpful._)  It is also possible to use anchors to make it easy to update all the rooms with one edit. 
