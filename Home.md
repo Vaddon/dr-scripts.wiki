@@ -7,7 +7,7 @@
 [[First Time Setup]] - step-by-step instructions for getting started with our scripts
 
 ### Script Settings
-[[Lich Script Respository on Elanthipedia|https://elanthipedia.play.net/mediawiki/index.php/Lich_script_repository]] - a listing of all the scripts and their associated settings
+[[Lich Script Respository on Elanthipedia|https://elanthipedia.play.net/index.php/Lich_script_repository]] - a listing of all the scripts and their associated settings
 
 ### YAMLs and Guides
 DR-Scripts uses YAML files for customizing the scripts to your character. Start here for where to put the settings you just learned about!
