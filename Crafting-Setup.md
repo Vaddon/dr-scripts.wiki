@@ -230,7 +230,7 @@ outfitting_tools:
   - detailed yardstick
 ```
 
-**Engineering:**  Engineering is both practical and well supported.  Shaping is the preferred discipline due to tinkering requiring a long list tools or materials and carving requires heavy stones.  If you really must use tinkering or carving, visit [base.yaml](https://github.com/rpherbig/dr-scripts/blob/134f3e6f4ee5bc6837f9e5c427aa7d9110bb5615/profiles/base.yaml) and search for tinkering_tools or carving_tools for the list additional items required.
+**Engineering:**  Engineering is both practical and well supported.  Shaping is the preferred discipline due to tinkering requiring a long list tools or materials and carving requires heavy stones.  If you really must use tinkering or carving, visit [base.yaml](https://github.com/elanthia-online/dr-scripts/blob/134f3e6f4ee5bc6837f9e5c427aa7d9110bb5615/profiles/base.yaml) and search for tinkering_tools or carving_tools for the list additional items required.
 ```yaml
 shaping_tools:
   - carving knife
@@ -378,7 +378,7 @@ enchanting_tools:
   :is_leather: false
 ```
 
-**Crafting Buffs:**  To put up buffs before each order, you will need to use [waggle sets.](https://github.com/rpherbig/dr-scripts/wiki/Waggle-Sets).  
+**Crafting Buffs:**  To put up buffs before each order, you will need to use [waggle sets.](https://github.com/elanthia-online/dr-scripts/wiki/Waggle-Sets).  
 ```yaml
 waggle_sets:
   sew:
