@@ -13,7 +13,7 @@
     - `;lnet` will start the script as a one-off
     - [Log of installing lnet, and using it.](https://pastebin.com/aM6MH96t)
   * `;setupaliases` this will set up common commands that you can use, such as typing `map` to bring up narost, and `cc` to check your circle requirements 
-  * We have some sample config files in [Samples](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples). They're named by class, and some folks have kindly shared the yamls they use. Use named yamls with care. The Samples are very good... They are intended to be reference material, not copy/paste and things will run perfectly.
+  * We have some sample config files in [Samples](https://github.com/elanthia-online/dr-scripts/tree/master/profiles/Samples). They're named by class, and some folks have kindly shared the yamls they use. Use named yamls with care. The Samples are very good... They are intended to be reference material, not copy/paste and things will run perfectly.
 
 5. You might want to add some scripts you download to run automatically when you log in:
     * `;e autostart('script-name')` will start it for all of your characters
@@ -24,5 +24,5 @@
     * [Detailed autostart documentation](https://elanthipedia.play.net/Lich_script_repository#Autostart)
 6. Type `;links` to see links to other helpful resources, including this guide.
 
-* [If you want to use genie ...](https://github.com/rpherbig/dr-scripts/wiki/Genie)
-* [If you want to use Frostbite...](https://github.com/rpherbig/dr-scripts/wiki/Frostbite)
+* [If you want to use genie ...](https://github.com/elanthia-online/dr-scripts/wiki/Genie)
+* [If you want to use Frostbite...](https://github.com/elanthia-online/dr-scripts/wiki/Frostbite)
