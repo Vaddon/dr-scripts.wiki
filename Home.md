@@ -20,7 +20,7 @@ DR-Scripts uses YAML files for customizing the scripts to your character. Start 
 
 [[YAML Basics: Part 3 - Intermediate Concepts]]
 
-[YAML Basics: Part 4 - Advanced Concepts](https://github.com/rpherbig/dr-scripts/wiki/YAML-Anchors) - Anchors - What's the deal with `&`, `*` and `<< : *`?
+[YAML Basics: Part 4 - Advanced Concepts](https://github.com/elanthia-online/dr-scripts/wiki/YAML-Anchors) - Anchors - What's the deal with `&`, `*` and `<< : *`?
 
 **YAML Setup**
 
@@ -30,7 +30,7 @@ DR-Scripts uses YAML files for customizing the scripts to your character. Start 
 
 ## Getting Help With Lich
 
-Read [this FIRST](https://github.com/rpherbig/dr-scripts/wiki/Getting-Help-With-Lich) before asking for help in Discord.
+Read [this FIRST](https://github.com/elanthia-online/dr-scripts/wiki/Getting-Help-With-Lich) before asking for help in Discord.
 
 ## Tutorials for DR-Scripts scripts
 [[DR-Scripts Tutorials]] - player written guides for using and making the most out of the Dependency suite's scripts
@@ -42,7 +42,7 @@ Read [this FIRST](https://github.com/rpherbig/dr-scripts/wiki/Getting-Help-With-
 
 [Guide to forking, branches, and pull requests in github!](https://gist.github.com/Chaser324/ce0505fbed06b947d962)
 
-[Guide with pictures on creating a branch through to filing a PR](https://github.com/rpherbig/dr-scripts/wiki/Creating-a-pull-request-with-GitHub-Desktop)
+[Guide with pictures on creating a branch through to filing a PR](https://github.com/elanthia-online/dr-scripts/wiki/Creating-a-pull-request-with-GitHub-Desktop)
 
 [Ruby Style Guide](https://github.com/bbatsov/ruby-style-guide) - Suggested reading
 
@@ -52,4 +52,4 @@ Read [this FIRST](https://github.com/rpherbig/dr-scripts/wiki/Getting-Help-With-
 
 ***
 
-If you have some feedback or suggestions, please contact us in-game or [open an issue](https://github.com/rpherbig/dr-scripts/issues). We look forward to hearing from you!
+If you have some feedback or suggestions, please contact us in-game or [open an issue](https://github.com/elanthia-online/dr-scripts/issues). We look forward to hearing from you!
