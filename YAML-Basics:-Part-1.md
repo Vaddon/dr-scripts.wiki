@@ -1,7 +1,7 @@
 ### YAML, Briefly
 [YAML](https://en.wikipedia.org/wiki/YAML), which stands for YAML Ain't Markup Language, is a file format that describes data in a human-friendly way. Using a YAML file specifies information about your DragonRealms character through the use of variables, lists, and arrays - although you don't need to know what those are to create your own YAML.
 
-While looking through example YAMLs in the Lich profile directory (or in the [profiles](https://github.com/rpherbig/dr-scripts/tree/master/profiles) section of the repository) can be a quick and informative way of understanding the usefulness of the YAML format, doing so can be overwhelming. We will begin with basic concepts, increasing in complexity over the course of this documentation.
+While looking through example YAMLs in the Lich profile directory (or in the [profiles](https://github.com/elanthia-online/dr-scripts/tree/master/profiles) section of the repository) can be a quick and informative way of understanding the usefulness of the YAML format, doing so can be overwhelming. We will begin with basic concepts, increasing in complexity over the course of this documentation.
 
 **N.B.** This document assumes a certain level of game knowledge. If you have questions pertaining to the game itself, please see [Elanthipedia](https://elanthipedia.play.net/Main_Page) and specifically the [new player guide](https://elanthipedia.play.net/Category:New_player_guides) for your chosen guild.
 
@@ -61,7 +61,7 @@ Most systems are documented in a manner that allows a user to find his or her ow
 Individual script documentation exists at the [Lich script repository](https://elanthipedia.play.net/Lich_script_repository) on Elanthipedia. Simply expand a particular script's section to see detailed (in progress) documentation. In our example so far, documentation for dance and retreat thresholds will be under `combat-trainer`.
 
 ### YAML Inheritance
-You may notice that the provided [guild example YAMLs](https://github.com/rpherbig/dr-scripts/wiki/DR-Scripts-Tutorials) (see section 5) do not include every value that is listed in `base.yaml`. Only values you want to change should be included in your Character-setup.yaml. For example, in base.yaml `stop_pick_on_mindlock` is set to true. If you want your character to simply pick through all boxes in your possession, in your Character-setup.yaml you would change that to `stop_pick_on_mindlock: false`. Again, only values you wish to change should be detailed in your character-specific YAML.
+You may notice that the provided [guild example YAMLs](https://github.com/elanthia-online/dr-scripts/wiki/DR-Scripts-Tutorials) (see section 5) do not include every value that is listed in `base.yaml`. Only values you want to change should be included in your Character-setup.yaml. For example, in base.yaml `stop_pick_on_mindlock` is set to true. If you want your character to simply pick through all boxes in your possession, in your Character-setup.yaml you would change that to `stop_pick_on_mindlock: false`. Again, only values you wish to change should be detailed in your character-specific YAML.
 
 ### Putting It All Together
 If you took the time to browse the [Lich script repository](https://elanthipedia.play.net/Lich_script_repository) and expanded a few script sections (e.g., combat-trainer, crossing-training, crossing-repair) you might notice that the script-specific arguments appear in YAML files. This point is key:
@@ -70,4 +70,4 @@ If you took the time to browse the [Lich script repository](https://elanthipedia
 
 So while a complete YAML might seem overwhelming, it is merely a collection of much smaller sections.
 
-[Continue to part 2](https://github.com/rpherbig/dr-scripts/wiki/YAML-Basics:-Part-2---Creating-Your-Own-YAML)
+[Continue to part 2](https://github.com/elanthia-online/dr-scripts/wiki/YAML-Basics:-Part-2---Creating-Your-Own-YAML)
