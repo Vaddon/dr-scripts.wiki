@@ -165,4 +165,4 @@ Thus, set `stop_on` to skills that train to mind lock quickly, but not so quickl
 
 This is on a character-by-character basis, and will require continual upkeep and maintenance to ensure optimal timings.
 
-[Continue to part 4](https://github.com/rpherbig/dr-scripts/wiki/YAML-Anchors)
+[Continue to part 4](https://github.com/elanthia-online/dr-scripts/wiki/YAML-Anchors)
