@@ -17,7 +17,7 @@ A list (or array) is a series of values. For example, this creates a list (named
 
 A comment is any line that starts with a `#`. They are ignored when our scripts read your settings file. Comments are entirely for your own benefit (e.g. to leave yourself a note).
 
-Don't worry, it'll make more sense if you go look at a YAML file. Try taking a look at [some of these](https://github.com/rpherbig/dr-scripts/tree/master/profiles/Samples).
+Don't worry, it'll make more sense if you go look at a YAML file. Try taking a look at [some of these](https://github.com/elanthia-online/dr-scripts/tree/master/profiles/Samples).
 
 ## Loading YAML files
 
@@ -25,11 +25,11 @@ YAML files are loaded in a predefined order. `base.yaml` is loaded first, then `
 
 If the same setting occurs in multiple YAML files, then the last version of that setting is used. For example, you could define `dance_threshold` to be 1 in `YourCharacterName-setup.yaml` and then redefine it to be 0 in `YourCharacterName-BacktrainWeapons.yaml`.
 
-`base.yaml` provides defaults for many (but not all) of the settings. You should never modify `base.yaml` directly; instead override settings in `YourCharacterName-setup.yaml` or `YourCharacterName-SomethingElse.yaml`. If you think something should be changed in `base.yaml`, please contact us in-game or [open a pull request](https://github.com/rpherbig/dr-scripts/pulls). We welcome all feedback and suggestions.
+`base.yaml` provides defaults for many (but not all) of the settings. You should never modify `base.yaml` directly; instead override settings in `YourCharacterName-setup.yaml` or `YourCharacterName-SomethingElse.yaml`. If you think something should be changed in `base.yaml`, please contact us in-game or [open a pull request](https://github.com/elanthia-online/dr-scripts/pulls). We welcome all feedback and suggestions.
 
 ## What if I want more help starting out?
 
-[YAML Basics: Part 1](https://github.com/rpherbig/dr-scripts/wiki/YAML-Basics:-Part-1)
+[YAML Basics: Part 1](https://github.com/elanthia-online/dr-scripts/wiki/YAML-Basics:-Part-1)
 
 ## What all can I configure?
 
