@@ -1,4 +1,4 @@
-The Lich Discord is our primary means of connecting with Lich users for support: https://discord.gg/QD5HVYyQ
+The Lich Discord is our primary means of connecting with Lich users for support: https://discord.gg/uxZWxuX
 
 Lich has a team of developers that give freely of their time for support. No one gets paid to develop Lich. Those who help do so out of the kindness of their hearts. We ask you to keep that in mind and, before requesting support, we want you to have read the documentation, tried to figure it out yourself, and then, if you still need help, to ask for help in a certain way that allows the developers to diagnose your issue and give proper guidance.
 
