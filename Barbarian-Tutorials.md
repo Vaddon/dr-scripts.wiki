@@ -123,9 +123,9 @@ buff_nonspells:
 This is helpful early until you get more skills, and late when skills don't teach as well. This section only trains when the skill associated with it is below 30. This does incur a good sized RT (like 4-8 seconds), but you can research any skill in the `training_abilities` section (Note: this applies only to combat-trainer training): 
 ```yaml
 training_abilities:
-  Barb Research Warding: 120
   Barb Research Augmentation: 120
-  Barb Research Debilitation: 120
+  Barb Research Utility: 120
+  Barb Research Warding: 120
 ```
 # General Advice
 If you feel like you are taking too much damage and having an issue climbing up, set `priority_defense: Parry Ability`, this should help. I actually run it all the time without an issue. Being a Weapons Primary, we drain quickly so this should be kept as capped as possible. 
