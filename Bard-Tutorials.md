@@ -24,7 +24,9 @@ You use screams:
 training_abilities:
   Scream: 60
 ```
-If needed, will scream every 60 seconds.
+If needed, will scream every 60 seconds in combat.
+
+Additionally, add `bard-whistle.lic` to your auto-starts. It's a passive-script (like play.lic) that will `whistle piercing` every 30 seconds when you're not in combat. It can cap Bardic Lore.
 
 # Performance
 For this, it's just straight time consuming and pointless. Strong guild, but this is a dumb skill. It's run automatically with `crossing training`:
