@@ -5,7 +5,9 @@ Anchors are an easy way to duplicate your content across your setup file. Use `&
 
 *Anchor reference:* `*my_anchor`
 
-The anchor MUST be on an earlier line than the reference. 
+The anchor MUST be on an earlier line than the reference.   
+
+Anchors do NOT work across different files (you cannot define an anchor in Foo-setup.yaml and reference it in Foo-backtrain.yaml
 
 ## Value Copying
 
