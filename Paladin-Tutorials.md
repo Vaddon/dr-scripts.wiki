@@ -116,7 +116,6 @@ crossing_training:
 - skill: Locksmithing
   start: 20
   scripts:
-  - burgle start
   - go2 ####
   - locksmithing
   - safe-room
@@ -164,7 +163,6 @@ crossing_training:
 - skill: Athletics
   start: 12
   scripts:
-  - burgle start
   - athletics
 ```
 You can make Athletics train higher once you get to larger ranks by holding items, Athletics.lic handles this with:
