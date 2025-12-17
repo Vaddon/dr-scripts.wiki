@@ -55,6 +55,44 @@ offensive_spells:
   cambrinth:
   - 10
 ```
+# Empathy through "Perceive Health" Walking
+Using CrossingTraining or T2, you can use "attunement health" script to train Empathy by walking around and "perc health"-ing. You can modify the rooms to travel to using the following YAML, with this example combining the rooms found in the lich "attunement health" script as well as the StormFront "CrossingPerc" script. You can update the room numbers if your hometown is not Crossing.
+
+```yaml
+perceive_health_rooms:
+- 16139 #dwarven saleswoman
+- 16138 #dulcinara
+- 8266 #Falken
+- 8268 #clerk shaefferty
+- 19125 #ragge
+- 19078 #music apprentice
+- 19073 #cleric shop
+- 16136 #lustre
+- 16135 #akhbar
+- 14654 #fenster
+- 19152 #herilo
+- 13442 #mebblec gumsroe
+- 8261 #cormyn
+- 19076 #Chizili
+- 8259 #mauriga
+- 6870 #martyr saedelthorp
+- 19077 #orielda, florist
+- 8263 #milgryms
+- 7904 #tembeg
+- 8265 #berolt
+- 4697 #grisgonda
+- 4652  #appraiser
+- 11755 #MAMAS
+- 19093 #catrox
+- 19386 #stitchery
+- 19388 #talmais cobblery
+- 850 #journeyman
+- 7902 #monk, fostra square
+- 815 #paladin guard
+- 793 # young student
+- 8265 #berolt
+- 5713 #empath's Guild
+```
 
 # Easy Empathy through Manipulation
 As an Empath, you can Manipulate creatures to fight for you if you meet the [requirements](https://elanthipedia.play.net/Manipulate_ability). They will turn on their friends! Not all mobs are manipulatable, almost or all living are, most undead and cursed are not. Bestiary listings on Elanthipedia usually contain whether the critter is manipulable. 
