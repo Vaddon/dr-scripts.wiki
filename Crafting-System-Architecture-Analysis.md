@@ -1,9 +1,9 @@
 # DragonRealms Lich Crafting System Architecture Analysis
 
-**Version:** 1.2
+**Version:** 1.3
 **Date:** December 2025
 **Target Audience:** Script Contributors
-**Last Updated:** Added craft.lic, alchemy.lic, terminology mapping
+**Last Updated:** Added spin.lic (fiber spinning utility)
 
 ---
 
@@ -28,7 +28,7 @@
 The Lich crafting system is a comprehensive automation framework for DragonRealms crafting disciplines. It consists of:
 
 - **3 Core Data Files:** `base-crafting.yaml`, `base-recipes.yaml`, `base-ingredients.yaml`
-- **14 Craft Scripts:** Discipline-specific automation scripts (`.lic` files)
+- **15 Scripts:** Discipline-specific automation scripts (`.lic` files)
 - **1 Orchestrator:** `workorders.lic` - coordinates work order completion
 - **1 Training Script:** `craft.lic` - skill training automation
 - **1 Common Library:** `common-crafting.rb` (DRCC module)
@@ -62,7 +62,7 @@ DragonRealms crafting is organized into **5 Skills**, each containing **Sub-disc
 |-------|-----------------|--------|
 | **Forging** | Blacksmithing, Armorsmithing, Weaponsmithing | Implemented |
 | **Engineering** | Shaping, Carving, Tinkering | Implemented |
-| **Outfitting** | Tailoring, Jewelry Making, Artistry | Partial (Tailoring only) |
+| **Outfitting** | Tailoring, Spinning, Jewelry Making, Artistry | Partial (Tailoring, Spinning) |
 | **Alchemy** | Remedies, Reactants, Cooking | Partial (Remedies only) |
 | **Enchanting** | Artificing, Binding, Invoking | Partial (Artificing only) |
 
@@ -80,6 +80,7 @@ DragonRealms crafting is organized into **5 Skills**, each containing **Sub-disc
 | Tinkering | - | `shaping` | `tinker.lic` | Uses shaping data |
 | **Outfitting** (skill) | `outfitting` | `outfitting_tools` | - | Parent skill |
 | Tailoring | `tailoring` | `tailoring` | `sew.lic` | Cloth, leather, knitting |
+| Spinning | - | - | `spin.lic` | Fiber → thread/yarn (utility) |
 | **Alchemy** (skill) | `alchemy` | `alchemy_tools` | - | Parent skill |
 | Remedies | `remedies` | `remedies` | `remedy.lic` | Potions, salves |
 | **Enchanting** (skill) | `enchanting` | `enchanting_tools` | - | Parent skill |
@@ -142,7 +143,7 @@ DragonRealms crafting is organized into **5 Skills**, each containing **Sub-disc
 |Forging|       |Outfit.|   | Engin.|   |Alchemy|       |Enchant|
 +-------+       +-------+   +-------+   +-------+       +-------+
 |forge  |       |sew    |   |shape  |   |remedy |       |enchant|
-|smith  |       |       |   |carve  |   |alchemy|       |       |
+|smith  |       |spin   |   |carve  |   |alchemy|       |       |
 |smelt  |       |       |   |tinker |   |       |       |       |
 +---+---+       +---+---+   +---+---+   +---+---+       +---+---+
     |               |           |           |               |
@@ -169,7 +170,7 @@ DragonRealms crafting is organized into **5 Skills**, each containing **Sub-disc
 | 1 | `workorders.lic` | Work order orchestration, NPC interaction, logistics |
 | 2 | `smith.lic` | Mid-level wrapper for Forging with enhancements |
 | 3 | `forge.lic`, `sew.lic`, `shape.lic`, `carve.lic`, `tinker.lic`, `remedy.lic`, `enchant.lic` | Low-level craft execution engines |
-| 4 | `smelt.lic`, `alchemy.lic` | Utility scripts (metal combining, ingredient prep) |
+| 4 | `smelt.lic`, `alchemy.lic`, `spin.lic` | Utility scripts (metal combining, ingredient prep, fiber spinning) |
 | Lib | `common-crafting.rb` | Shared functions (DRCC module) |
 
 ### Script by Discipline
@@ -180,6 +181,7 @@ DragonRealms crafting is organized into **5 Skills**, each containing **Sub-disc
 | Weaponsmithing | `forge.lic` | Forging | Weapons from metal |
 | Armorsmithing | `forge.lic` | Forging | Armor from metal |
 | Tailoring | `sew.lic` | Outfitting | Cloth/leather/knitting |
+| Spinning | `spin.lic` | Outfitting | Fiber → thread/yarn |
 | Shaping | `shape.lic` | Engineering | Wood items, bows |
 | Carving | `carve.lic` | Engineering | Stone/bone items |
 | Tinkering | `tinker.lic` | Engineering | Crossbows, mechanisms |
@@ -884,6 +886,100 @@ end
 
 ---
 
+### spin.lic (Fiber Spinning Utility)
+
+**Purpose:** Spin raw fibers into thread/yarn for Tailoring.
+
+**Note:** This is a material preparation utility for Outfitting, similar to how `alchemy.lic` prepares ingredients for Remedies.
+
+**Invocation:**
+```bash
+;spin <material> [weight]
+# Examples:
+;spin silk heavy      # Spin silk fibers into heavy thread
+;spin wool yarn       # Spin wool fibers into yarn
+;spin cotton          # Defaults to heavy weight
+```
+
+**Supported Materials:**
+
+| Material | Stock Index | Cost | Count | Notes |
+|----------|-------------|------|-------|-------|
+| silk | 1 | 187 | 14 | Requires cutting at 10 yards |
+| cotton | 2 | 185 | 8 | Standard processing |
+| linen | 3 | 167 | 8 | Standard processing |
+| wool | 4 | 133 | 8 | Standard processing |
+| burlap | 5 | 201 | 4 | Standard processing |
+
+**Weight Options:**
+- `fine` - Finest thread
+- `thin` - Thin thread
+- `average` - Medium weight
+- `thick` - Thick thread
+- `heavy` - Heavy thread (default)
+- `yarn` - Yarn weight
+
+**Workflow:**
+```ruby
+def initialize
+  # 1. Calculate cost and buy fibers
+  DRCM.ensure_copper_on_hand(data[:cost] * data[:count], @settings, @hometown)
+
+  # 2. Order and combine fibers
+  data[:count].times do |index|
+    DRCT.order_item(stock_room, data[:index])
+    if index == 0 && data[:name] == 'silk'
+      # Silk requires special handling - cut at 10 yards
+      DRC.bput('mark my fibers at 10', /mark it for cutting/)
+      # Cut with scissors, drop excess
+    else
+      fput('combine my fiber')
+    end
+  end
+
+  # 3. Find spinning wheel
+  until DRCC.find_wheel(@hometown)
+    move('go door')
+    pause 30
+  end
+
+  # 4. Spin the fiber
+  fput('put fiber on wheel')
+  fput("adjust wheel to #{args.weight || 'heavy'}")
+
+  # 5. State machine loop
+  until DRC.left_hand || DRC.right_hand
+    case DRC.bput('spin wheel', ...)
+    when 'shade'    then fput('clean wheel')
+    when 'twist'    then fput('turn wheel')
+    when 'bunch'    then fput('push wheel')
+    when 'slide'    then fput('push wheel')
+    end
+  end
+
+  # 6. Stow result
+  fput("stow my #{DRC.right_hand || DRC.left_hand}")
+end
+```
+
+**State Machine:**
+
+| Game Output | Action | Purpose |
+|-------------|--------|---------|
+| `shade` | `clean wheel` | Remove debris |
+| `twist` | `turn wheel` | Adjust tension |
+| `Individual strands...twisting` | `turn wheel` | Adjust tension |
+| `bunch` | `push wheel` | Even out fiber |
+| `slide` | `push wheel` | Even out fiber |
+| (other/roundtime) | wait | Continue spinning |
+
+**Dependencies:**
+- Uses `DRCC.find_wheel()` from common-crafting.rb
+- Reads `tailoring` stock room from `base-crafting.yaml`
+- Uses `outfitting_belt` for scissors
+
+---
+
 ## Common Library (DRCC)
 
 **Location:** `lib/dragonrealms/commons/common-crafting.rb`
@@ -1219,11 +1315,12 @@ end
 
 | Discipline | Current Support | Gap |
 |------------|----------------|-----|
-| Spinning | Partial (find_wheel) | No spinner.lic |
 | Weaving | Minimal | No weave.lic |
 | Tanning | None | No tan.lic |
+| Jewelry Making | None | No jewelry.lic (Outfitting sub-discipline) |
+| Artistry | None | No artistry.lic (Outfitting sub-discipline) |
 
-**Note:** Carving (`carve.lic`) and Tinkering (`tinker.lic`) are fully implemented.
+**Note:** Spinning (`spin.lic`), Carving (`carve.lic`), and Tinkering (`tinker.lic`) are fully implemented.
 
 ### Recipe Data Gaps
 
@@ -1309,6 +1406,7 @@ end
 | tinker.lic | Engine | Tinkering (crossbows, mechanisms) |
 | remedy.lic | Engine | Remedies (potions, salves) |
 | enchant.lic | Engine | Artificing (magic items) |
+| spin.lic | Utility | Fiber spinning (thread/yarn production) |
 | alchemy.lic | Utility | Ingredient prep (forage/process herbs) |
 | smelt.lic | Utility | Metal combining in crucible |
 | common-crafting.rb | Library | Shared functions (DRCC module) |
@@ -1390,6 +1488,7 @@ forage_override_town: null
 | Tailoring (sew) | sew.lic | Outfitting | outfitting | cloth |
 | Tailoring (knit) | sew.lic | Outfitting | outfitting | yarn |
 | Tailoring (leather) | sew.lic | Outfitting | outfitting | leather |
+| Spinning (material) | spin.lic | Outfitting | N/A | fibers |
 | Shaping | shape.lic | Engineering | engineering | lumber |
 | Carving (stone) | carve.lic | Engineering | engineering | deed/stone |
 | Carving (bone) | carve.lic | Engineering | engineering | stack |
@@ -1415,6 +1514,7 @@ forage_override_town: null
 | tinker.lic | `;tinker <chapter> <item> <material> <noun>` | Also: mechanisms <metal> [count], resume, laminate, lighten, cable |
 | remedy.lic | `;remedy <discipline> <chapter> <item> <herb1> <herb2> <catalyst> <container> <noun>` | discipline: remedies |
 | enchant.lic | `;enchant <chapter> <item> <noun>` | |
+| spin.lic | `;spin <material> [weight]` | material: silk, cotton, linen, wool, burlap; weight: fine, thin, average, thick, heavy, yarn |
 | alchemy.lic | `;alchemy <ingredient> [forage] [prepare] [quantity]` | forage = gather, prepare = process |
 | smelt.lic | `;smelt <metal>` | Combines ingots in crucible |
 
