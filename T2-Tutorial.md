@@ -350,7 +350,9 @@ hunting_info:
 
 ---
 
-## Ranger-Specific Configuration Example
+## Guild-Specific Configuration Examples
+
+### Ranger
 
 ```yaml
 training_list:
@@ -454,6 +456,124 @@ exp_timers:
   Outdoorsmanship: 600
   Skinning: 1200
 ```
+
+### Cleric
+
+Clerics have Theurgy as a guild-specific skill that requires dedicated training via the `theurgy` script. Magic skills are often capped early, so the focus shifts to survival and combat skills.
+
+```yaml
+training_list:
+  # Maintenance first
+  - skill: Chores
+    start: 1
+    scripts:
+      - gosafe
+      - crossing-repair
+      - pay-debt
+
+  # Theurgy - Cleric-specific skill
+  - skill: Theurgy
+    start: 10
+    scripts:
+      - checkfavors
+      - theurgy
+
+  # Survival skills - train before combat
+  - skill: Outdoorsmanship
+    start: 10
+    scripts:
+      - outdoorsmanship 34
+
+  - skill: Athletics
+    start: 10
+    scripts:
+      - checkfavors
+      - athletics max
+
+  - skill: Attunement
+    start: 10
+    scripts:
+      - checkfavors
+      - attunement
+
+  # First Aid and Skinning - if training separately
+  - skill: First Aid
+    start: 10
+    scripts:
+      - gosafe
+      - first-aid
+
+  - skill: Skinning
+    start: 10
+    scripts:
+      - gosafe
+      - first-aid
+
+  # Combat skills - grouped together
+  - skill:
+      - Bow
+      - Brawling
+      - Brigandine
+      - Chain Armor
+      - Crossbow
+      - Defending
+      - Evasion
+      - Heavy Thrown
+      - Large Blunt
+      - Large Edged
+      - Light Thrown
+      - Melee Mastery
+      - Missile Mastery
+      - Offhand Weapon
+      - Plate Armor
+      - Polearms
+      - Slings
+      - Small Blunt
+      - Small Edged
+      - Staves
+      - Twohanded Blunt
+      - Twohanded Edged
+    name: Threshold
+    start: 10
+    scripts:
+      - checkfavors
+      - hunting-buddy threshold
+      - gosafe
+      - sell-loot
+
+  # Performance
+  - skill: Performance
+    start: 10
+    scripts:
+      - checkfavors
+      - gosafe
+      - performance 34
+
+  # Fallthrough - prevents idle warnings
+  - skill: Evasion
+    name: fallthrough
+    start: 35
+    scripts:
+      - checkfavors
+      - hunting-buddy fallthrough
+      - gosafe
+      - sell-loot
+
+exp_timers:
+  Chores: 43200           # 12 hours
+  Attunement: 180
+  First Aid: 1200
+  Outdoorsmanship: 600
+  Skinning: 1200
+  Theurgy: 720            # 12 minutes - Cleric-specific
+```
+
+**Cleric-specific notes:**
+- **Magic-prime guild** - Magic skills train fastest for Clerics, so they often cap before other skills
+- **Theurgy** is trained via the `theurgy` script
+- **Capped skills** (rank 1750) are forced to mindstate 34 and won't trigger training blocks - remove them from your training_list or they become no-ops
+- **First Aid/Skinning** can be trained together via hunting or separately via `first-aid` script
+- Consider adding a `stop_on_low` for Theurgy in your hunting profiles
 
 ---
 
