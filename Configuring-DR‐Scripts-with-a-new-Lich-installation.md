@@ -7,7 +7,7 @@
 3. **THIS IS IMPORTANT** - Make sure monsterbold is set. run `SET MONSTERBOLD`
 
 4. When the above is all done... These are optional, but most players find these useful.  
-  * `;repository download lnet --author=elanthia-online --game=gs` (yes, we use the GS version of lnet) Will install the lnet script, which allows you to use `;chat` in game 
+  * `;lich5-update --script=lnet.lic` - Will install the lnet script, which allows you to use `;chat` in game 
     - `;autostart add lnet` Will add lnet to that character's autostart list 
     - `;autostart add --global lnet` Will add lnet to all character's autostart lists
     - `;lnet` will start the script as a one-off
