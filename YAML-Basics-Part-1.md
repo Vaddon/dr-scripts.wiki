@@ -70,4 +70,4 @@ If you took the time to browse the [Lich script repository](https://elanthipedia
 
 So while a complete YAML might seem overwhelming, it is merely a collection of much smaller sections.
 
-[Continue to part 2](https://github.com/elanthia-online/dr-scripts/wiki/YAML-Basics:-Part-2---Creating-Your-Own-YAML)
+[Continue to part 2](https://github.com/elanthia-online/dr-scripts/wiki/YAML-Basics-Part-2---Creating-Your-Own-YAML)

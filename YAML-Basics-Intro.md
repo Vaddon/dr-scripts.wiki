@@ -29,7 +29,7 @@ If the same setting occurs in multiple YAML files, then the last version of that
 
 ## What if I want more help starting out?
 
-[YAML Basics: Part 1](https://github.com/elanthia-online/dr-scripts/wiki/YAML-Basics:-Part-1)
+[YAML Basics: Part 1](https://github.com/elanthia-online/dr-scripts/wiki/YAML-Basics-Part-1)
 
 ## What all can I configure?
 

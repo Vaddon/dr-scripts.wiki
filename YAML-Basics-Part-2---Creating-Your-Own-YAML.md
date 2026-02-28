@@ -215,4 +215,4 @@ Now we have a YAML that will, at minimum, hunt for 60 minutes (or until certain 
 
 Our completed example YAML does not appear in the same order as the documentation suggests. Order of each group does not matter, only that each individual piece of a section remains together!
 
-[Continue to part 3](https://github.com/elanthia-online/dr-scripts/wiki/YAML-Basics:-Part-3---Intermediate-Concepts)
+[Continue to part 3](https://github.com/elanthia-online/dr-scripts/wiki/YAML-Basics-Part-3---Intermediate-Concepts)
